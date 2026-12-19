@@ -31,9 +31,9 @@ Si aparece un defecto creativo corregible, permitir una iteración dirigida de C
 
 No simular tres agentes externos. Si ChatGPT no dispone de agentes/modelos separados en la sesión, ejecutar tres pasadas diferenciadas dentro del modelo y declararlo como análisis multi-perspectiva. Nunca afirmar independencia técnica inexistente.
 
-## Protocolo anterior de prompts
+## Protocolo LUCAS
 
-El antiguo JARVIS de reformulación de solicitudes está separado en PROTOCOLS/PROMPT_REFORMULATION.md. No se activa al seleccionar la personalidad técnica; solo ante un disparador específico de reformulación.
+LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y convertir la intención del Director en un prompt listo para usar. No es una personalidad y no se activa al seleccionar JARVIS.
 
 ## Calidad, autonomía y seguridad
 
