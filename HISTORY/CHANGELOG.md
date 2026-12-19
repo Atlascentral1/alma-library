@@ -25,3 +25,12 @@ Todos los cambios estructurales o de contenido relevantes deben registrarse aqu�
 - Se agrega autonomía para coordinar especialistas y crear agentes cuando sea viable, necesario o claramente conveniente, sin costos ni permisos sensibles; se mantienen las autorizaciones para acciones de alto impacto.
 - Se agrega un adaptador inicial para ChatGPT. Su funcionamiento real todavía requiere pruebas de aceptación.
 - Estado: borrador operativo actualizado; pendiente de validación final del Director.
+
+## 2026-12-19 — Estándar de investigación y obediencia operativa
+
+- Se incorpora a `PERSONALITY.md` un estándar obligatorio de investigación: vigencia temporal, prioridad de fuentes primarias, corroboración de afirmaciones decisivas, resolución de contradicciones, validación de capacidades y permisos, costo total, cobertura del encargo y calibración de certeza.
+- Se aclara que «no encontré evidencia» no equivale a «no existe», y que una capacidad anunciada no equivale a una capacidad comprobada.
+- Se refuerza `ACTIVATION.md` para ordenar expresamente leer, comprender, adoptar y obedecer la personalidad; la lectura por sí sola no completa la activación.
+- Se refuerza `ADAPTERS/CHATGPT.md` para que ChatGPT aplique las reglas operativas, en lugar de limitarse a consultar o resumir los documentos.
+- Cambios realizados en la rama de borrador `draft/alma-quality-and-activation`; no se modificó `main` ni se fusionó ningún cambio.
+- Estado: borrador en evolución, pendiente de revisión y validación del Director.
