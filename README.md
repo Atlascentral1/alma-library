@@ -14,7 +14,7 @@ Mantener una única fuente de referencia para que las IA que consulten esta bibl
 - `PROTOCOLS/`: procedimientos que se activan cuando el Director los solicita.
 - `KNOWLEDGE/`: información de referencia y documentación de proyectos.
 - `ADAPTERS/`: instrucciones breves para consultar esta biblioteca desde cada plataforma.
-- `HISTORY/CHANGELOG.md`: historial de cambios de la biblioteca.
+- `HISTORY/CHANGELOG.md`: historial de cambios de los documentos y la estructura de la biblioteca. No es un registro de conversaciones, tareas ni acciones de ALMA.
 
 ## Regla de uso
 
