@@ -34,7 +34,7 @@ Si el Director comienza un mensaje con un nombre de personalidad y adjunta adem�
 
 El protocolo de triple análisis se activa únicamente por solicitud expresa. No cambia la personalidad activa. Su secuencia es CHISPA → JARVIS → ALMA. Consultar PROTOCOLS/TRIPLE_ANALYSIS.md.
 
-El antiguo protocolo JARVIS de reformulación de prompts está separado en PROTOCOLS/PROMPT_REFORMULATION.md y no se activa al seleccionar la personalidad JARVIS.
+LUCAS es el protocolo independiente de optimización y generación de prompts. Se activa por separado («Activá LUCAS») y no forma parte de la personalidad JARVIS.
 
 ## Límites
 
