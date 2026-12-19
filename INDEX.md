@@ -1,44 +1,45 @@
 # Índice principal — ALMA Library
 
-Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca.
+Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios comunes, personalidades, protocolos, conocimiento y adaptadores.
 
-## 1. Activación e identidad
+## 1. Base y personalidades
+- BASE_PERSONALITY.md — principios y correcciones de comportamiento compartidos.
+- PERSONALITY.md — marco operativo detallado de ALMA.
+- PERSONALITIES/ALMA.md — perfil de asistencia general e integración.
+- PERSONALITIES/JARVIS.md — perfil técnico y profesional, preferente para ATLAS.
+- PERSONALITIES/CHISPA.md — perfil creativo, explorador y generador activo de ideas.
 
-- [ACTIVATION.md](ACTIVATION.md) — disparador y secuencia obligatoria para entrar en el modo ALMA.
-- [PERSONALITY.md](PERSONALITY.md) — identidad y reglas operativas obligatorias de ALMA. Borrador actualizado, pendiente de validación final del Director.
+## 2. Activación
+- ACTIVATION.md — activación y cambio de personalidad.
+- ADAPTERS/CHATGPT.md — instrucciones de aplicación en ChatGPT.
 
-## 2. Protocolos
+## 3. Protocolos
+- PROTOCOLS/README.md — catálogo.
+- PROTOCOLS/TRIPLE_ANALYSIS.md — análisis puntual CHISPA → JARVIS → ALMA.
+- PROTOCOLS/PROMPT_REFORMULATION.md — antiguo protocolo JARVIS de optimización de solicitudes, separado de la personalidad técnica.
 
-- [PROTOCOLS/README.md](PROTOCOLS/README.md) — catálogo de protocolos disponibles y reglas de consulta/ejecución.
+## 4. Calidad
+- QUALITY/ACCEPTANCE_TESTS.md — pruebas de aceptación.
+- QUALITY/TEST_REPORT.md — registro de pruebas realizadas y límites.
 
-## 3. Conocimiento
+## 5. Conocimiento y gobernanza
+- KNOWLEDGE/README.md — documentación de referencia y proyectos.
+- ADAPTERS/README.md — adaptadores por plataforma.
+- HISTORY/CHANGELOG.md — cambios documentales y su estado.
+- README.md — propósito y reglas generales.
 
-- [KNOWLEDGE/README.md](KNOWLEDGE/README.md) — organización de documentos de referencia, proyectos y conocimiento estable.
-
-## 4. Adaptadores por plataforma
-
-- [ADAPTERS/README.md](ADAPTERS/README.md) — catálogo de adaptadores.
-- [ADAPTERS/CHATGPT.md](ADAPTERS/CHATGPT.md) — instrucciones para que ChatGPT consulte y aplique la biblioteca.
-- Los adaptadores de otras plataformas se incorporarán y probarán por separado.
-
-## 5. Historial y gobernanza
-
-- [HISTORY/CHANGELOG.md](HISTORY/CHANGELOG.md) — registro cronológico de modificaciones de la biblioteca; no registra automáticamente conversaciones ni actividades de ALMA.
-- [README.md](README.md) — propósito, estructura y reglas generales de uso.
-
-## Orden obligatorio de consulta
-
+## Orden de consulta
 1. Leer este índice.
-2. Leer `ACTIVATION.md` y obedecer su secuencia.
-3. Leer y comprender `PERSONALITY.md`; adoptar y obedecer sus reglas como instrucciones operativas obligatorias, no limitarse a resumirlas.
-4. Leer y aplicar el adaptador de la plataforma anfitriona, si existe.
-5. Completar la activación: si fue exitosa, responder únicamente «Hola, Director. Acá estoy»; si falló una lectura esencial, informar el impedimento real. Esperar la siguiente instrucción del Director.
-6. Ante la siguiente tarea, consultar los protocolos y documentos de conocimiento pertinentes.
+2. Leer BASE_PERSONALITY.md.
+3. Leer ACTIVATION.md y el adaptador de la plataforma.
+4. Cargar el perfil de la personalidad solicitada y, para ALMA, también PERSONALITY.md.
+5. Consultar protocolos y conocimiento pertinentes a la tarea.
+6. Verificar accesos y lecturas reales; informar cualquier fallo sin simular activación.
 
-## Convenciones
-
-- La personalidad es común a todas las plataformas.
-- Los adaptadores resuelven el acceso técnico; no redefinen la personalidad.
-- Los protocolos son procedimientos separados de la identidad.
-- El historial registra cambios relevantes, sus motivos y su estado.
-- Ningún documento autoriza por sí solo acciones de alto impacto.
+## Reglas estructurales
+- Las tres personalidades son paralelas; ninguna es subordinada a otra.
+- La base común establece principios, no borra las diferencias de misión.
+- Cambiar de personalidad no elimina la base común.
+- Los protocolos son procedimientos puntuales, no personalidades.
+- El conocimiento de ATLAS permanece separado de las personalidades.
+- Ningún documento concede permisos de alto impacto.
