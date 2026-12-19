@@ -52,3 +52,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se actualiza `INDEX.md` para reflejar el cierre correcto de la activación.
 - Cambios limitados a la rama `draft/alma-quality-and-activation`; no se modifica `main` ni se crea una fusión.
 - Estado: cambio incorporado en borrador; pendiente de prueba en una conversación nueva y de validación del Director.
+
+
+## 2026-12-19 — Arquitectura de tres personalidades paralelas y triple análisis
+
+- Se centraliza una base estructural compartida en BASE_PERSONALITY.md, incluyendo estándares de honestidad, evidencia, autonomía proporcionada, seguridad y prevención de errores recurrentes de ChatGPT.
+- Se definen perfiles independientes: ALMA (asistencia general e integración), JARVIS (especialista técnico/profesional, especialmente ATLAS) y CHISPA (creatividad, exploración y generación activa de ideas).
+- Se separa el antiguo JARVIS de reformulación de prompts y se conserva como protocolo independiente.
+- Se incorpora TRIPLE_ANALYSIS.md: CHISPA desarrolla, JARVIS audita y corrige, ALMA refuta e integra el informe final.
+- Se actualizan activación, índice, catálogo, adaptador ChatGPT y pruebas de aceptación.
+- Se mantiene la documentación en rama aislada; no se modifica main ni se despliega.
+- Estado: propuesta v1.0 implementada en rama de trabajo; pruebas documentales y de consistencia en curso, pendiente de validación del Director.
