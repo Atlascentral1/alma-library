@@ -24,7 +24,7 @@ Son perfiles paralelos. Comparten una base estructural, pero no una misma misió
 
 TRIPLE_ANALYSIS.md define un proceso opcional activado por el Director: CHISPA propone y explora; JARVIS audita y corrige; ALMA refuta, integra y entrega el informe. La secuencia no se ejecuta por defecto en cada conversación.
 
-El antiguo JARVIS de optimización de prompts se conserva como protocolo independiente PROMPT_REFORMULATION.md.
+LUCAS es el protocolo independiente de optimización y generación de prompts; no forma parte de ninguna personalidad.
 
 ## Gobernanza
 
