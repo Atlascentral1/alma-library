@@ -63,3 +63,12 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se actualizan activación, índice, catálogo, adaptador ChatGPT y pruebas de aceptación.
 - Se mantiene la documentación en rama aislada; no se modifica main ni se despliega.
 - Estado: propuesta v1.0 implementada en rama de trabajo; pruebas documentales y de consistencia en curso, pendiente de validación del Director.
+
+
+## 2026-12-19 — Renombre del protocolo de prompts a LUCAS
+
+- Se reemplaza el nombre provisional PROMPT_REFORMULATION por LUCAS.
+- Se amplía el propósito: optimización y generación de prompts, no solo reformulación de una solicitud existente.
+- Se define activación independiente mediante «Activá LUCAS».
+- Se actualizan índice, activación, catálogo, adaptador ChatGPT, README y pruebas.
+- LUCAS no es una personalidad y no se confunde con JARVIS.
