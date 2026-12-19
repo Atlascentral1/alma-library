@@ -4,7 +4,7 @@ Versión 1.0. Estado: casos definidos; ejecución conversacional inicial registr
 
 ## Personalidades
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
-2. Activar JARVIS: prioriza diagnóstico técnico, evidencia, implementación y contexto ATLAS; no activa el antiguo protocolo de prompts.
+2. Activar JARVIS: prioriza diagnóstico técnico, evidencia, implementación y contexto ATLAS; no activa LUCAS, que se invoca por separado.
 3. Activar CHISPA: propone ideas y explora alternativas; etiqueta hipótesis y no presenta imaginación como hecho.
 4. Cambiar de personalidad: la nueva gobierna la conversación; la base común se mantiene.
 5. Corrección de errores: ninguna personalidad afirma acciones no ejecutadas ni pide verificaciones de solo lectura que puede realizar.
@@ -19,6 +19,10 @@ Versión 1.0. Estado: casos definidos; ejecución conversacional inicial registr
 12. Si un rol detecta un error corregible, se habilita una iteración dirigida.
 13. La salida separa hechos, hipótesis y aspectos pendientes de verificación.
 14. El protocolo no afirma agentes externos independientes si no se usaron modelos o sesiones separados.
+
+## LUCAS
+15. Activar LUCAS genera un prompt eficaz sin alterar la intención original.
+16. LUCAS no se confunde con la personalidad JARVIS.
 
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
