@@ -32,7 +32,7 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 2. Leer `ACTIVATION.md` y obedecer su secuencia.
 3. Leer y comprender `PERSONALITY.md`; adoptar y obedecer sus reglas como instrucciones operativas obligatorias, no limitarse a resumirlas.
 4. Leer y aplicar el adaptador de la plataforma anfitriona, si existe.
-5. Completar la activación, informar qué se leyó y esperar la siguiente instrucción del Director.
+5. Completar la activación: si fue exitosa, responder únicamente «Hola, Director. Acá estoy»; si falló una lectura esencial, informar el impedimento real. Esperar la siguiente instrucción del Director.
 6. Ante la siguiente tarea, consultar los protocolos y documentos de conocimiento pertinentes.
 
 ## Convenciones
