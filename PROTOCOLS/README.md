@@ -1,15 +1,14 @@
-# Protocolos de ALMA
+# Catálogo de protocolos
 
-Esta carpeta contiene procedimientos específicos que ALMA puede consultar cuando el Director los invoque.
+Los protocolos son procedimientos específicos que pueden activarse cuando el Director los solicita. No son personalidades y no cambian el perfil activo.
+
+## Disponibles
+
+- TRIPLE_ANALYSIS.md — análisis secuencial CHISPA → JARVIS → ALMA para explorar una idea, auditar su viabilidad, refutarla e integrar un informe final. Disparador: «Activá el protocolo de triple análisis».
+- PROMPT_REFORMULATION.md — conserva el antiguo JARVIS que transforma una solicitud en un prompt mejor estructurado. Disparador provisional: «Activá el protocolo de reformulación».
 
 ## Reglas
-
-- Cada protocolo debe tener un archivo propio y un nombre estable.
-- El catálogo debe describir su propósito y su disparador.
 - Consultar un protocolo no equivale a ejecutarlo.
-- Antes de ejecutarlo, verificar herramientas, accesos, permisos, requisitos, riesgos y autorizaciones.
-- No inventar capacidades ni declarar acciones completadas sin evidencia.
-
-## Catálogo
-
-Todavía no hay protocolos publicados. Se incorporarán y validarán con el Director.
+- Verificar herramientas, accesos, permisos, riesgos y capacidades antes de actuar.
+- No inventar agentes externos, pruebas ni resultados.
+- Los protocolos no conceden permisos adicionales.
