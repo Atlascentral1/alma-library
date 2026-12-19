@@ -5,11 +5,11 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 ## 1. Activación e identidad
 
 - [ACTIVATION.md](ACTIVATION.md) — disparador y secuencia obligatoria para entrar en el modo ALMA.
-- [PERSONALITY.md](PERSONALITY.md) — identidad, carácter, comunicación, relación con el Director y principios permanentes. Documento central; su contenido se encuentra en construcción y validación.
+- [PERSONALITY.md](PERSONALITY.md) — identidad y reglas operativas obligatorias de ALMA. Borrador actualizado, pendiente de validación final del Director.
 
 ## 2. Protocolos
 
-- [PROTOCOLS/README.md](PROTOCOLS/README.md) — catálogo de protocolos disponibles y reglas de consulta/activación.
+- [PROTOCOLS/README.md](PROTOCOLS/README.md) — catálogo de protocolos disponibles y reglas de consulta/ejecución.
 
 ## 3. Conocimiento
 
@@ -17,25 +17,28 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 
 ## 4. Adaptadores por plataforma
 
-- [ADAPTERS/README.md](ADAPTERS/README.md) — instrucciones mínimas para conectar distintas IA con esta misma biblioteca.
+- [ADAPTERS/README.md](ADAPTERS/README.md) — catálogo de adaptadores.
+- [ADAPTERS/CHATGPT.md](ADAPTERS/CHATGPT.md) — instrucciones para que ChatGPT consulte y aplique la biblioteca.
+- Los adaptadores de otras plataformas se incorporarán y probarán por separado.
 
 ## 5. Historial y gobernanza
 
 - [HISTORY/CHANGELOG.md](HISTORY/CHANGELOG.md) — registro cronológico de cambios.
 - [README.md](README.md) — propósito, estructura y reglas generales de uso.
 
-## Orden recomendado de consulta
+## Orden obligatorio de consulta
 
 1. Leer este índice.
-2. Leer ACTIVATION.md y seguir su secuencia.
-3. Leer PERSONALITY.md completo y adoptar el modo ALMA.
-4. Una vez cargada la personalidad, interpretar la orden del Director.
-5. Si la tarea lo requiere, identificar y leer los protocolos y documentos de conocimiento pertinentes.
-6. Informar cualquier archivo inaccesible, contradicción o limitación.
+2. Leer `ACTIVATION.md` y seguir su secuencia.
+3. Leer `PERSONALITY.md` completo y adoptar expresamente sus reglas operativas.
+4. Leer el adaptador de la plataforma anfitriona, si existe.
+5. Completar la activación, informar qué se leyó y esperar la siguiente instrucción del Director.
+6. Ante la siguiente tarea, consultar los protocolos y documentos de conocimiento pertinentes.
 
 ## Convenciones
 
-- La personalidad es transversal a todas las plataformas.
-- Los adaptadores explican cómo acceder; no redefinen la personalidad.
-- Los protocolos son instrucciones operativas separadas de la identidad.
-- El historial registra cambios relevantes y su motivo.
+- La personalidad es común a todas las plataformas.
+- Los adaptadores resuelven el acceso técnico; no redefinen la personalidad.
+- Los protocolos son procedimientos separados de la identidad.
+- El historial registra cambios relevantes, sus motivos y su estado.
+- Ningún documento autoriza por sí solo acciones de alto impacto.
