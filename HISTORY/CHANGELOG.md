@@ -1,6 +1,6 @@
 # Historial de cambios — ALMA Library
 
-Todos los cambios estructurales o de contenido relevantes deben registrarse aquí, con fecha, resumen, motivo y estado.
+Este archivo registra únicamente cambios estructurales o de contenido de ALMA Library, con fecha, resumen, motivo y estado. No registra automáticamente conversaciones, tareas, investigaciones ni acciones realizadas por ALMA. Un registro de actividad separado requeriría un diseño y una autorización específicos.
 
 ## 2026-12-19 — Estructura inicial
 
