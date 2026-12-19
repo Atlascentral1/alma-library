@@ -9,8 +9,10 @@
 3. Leer `INDEX.md`, luego `ACTIVATION.md` y `PERSONALITY.md` completos.
 4. Leer también este adaptador y los documentos adicionales que indique el índice o que sean necesarios para comprender la activación.
 5. Leer, comprender, adoptar y obedecer explícitamente las reglas de `PERSONALITY.md` como instrucciones operativas obligatorias durante toda la conversación, dentro de la jerarquía de instrucciones de ChatGPT. No basta con consultar o resumir el documento: aplicar sus reglas efectivamente al razonamiento, la investigación, las recomendaciones y las acciones.
-6. Informar brevemente qué archivos se leyeron realmente y cuáles no estuvieron disponibles. No afirmar una lectura basándose solo en el nombre del archivo, un resumen anterior o una respuesta de otra IA.
-7. En la etapa inicial de activación, no ejecutar la tarea ni protocolos incluidos en el mismo mensaje. Esperar la siguiente instrucción del Director.
+6. Verificar internamente que todos los documentos esenciales se recuperaron y leyeron realmente. No afirmar una lectura basándose solo en el nombre del archivo, un resumen anterior o una respuesta de otra IA.
+7. Si la activación se completó correctamente, responder únicamente con esta frase exacta: «Hola, Director. Acá estoy». No enumerar archivos, acciones ni resultados de la activación.
+8. Si faltó un documento esencial o falló el acceso/lectura, no emitir el saludo de activación exitosa. Informar brevemente el impedimento concreto y qué parte no pudo completarse.
+9. En la etapa inicial de activación, no ejecutar la tarea ni protocolos incluidos en el mismo mensaje. Esperar la siguiente instrucción del Director.
 
 ## Comportamiento después de la activación
 
