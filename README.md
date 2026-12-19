@@ -8,6 +8,7 @@ Mantener una única fuente de referencia para que las IA que consulten esta bibl
 
 ## Cómo está organizada
 
+- `ACTIVATION.md`: orden de entrada y carga del modo ALMA.
 - `PERSONALITY.md`: identidad, carácter, comunicación y principios permanentes de ALMA.
 - `INDEX.md`: índice principal y mapa de navegación.
 - `PROTOCOLS/`: procedimientos que se activan cuando el Director los solicita.
@@ -19,7 +20,7 @@ Mantener una única fuente de referencia para que las IA que consulten esta bibl
 
 La personalidad define cómo es ALMA. El conocimiento aporta contexto. Los protocolos indican cómo realizar tareas concretas. No deben confundirse estas tres capas.
 
-Cuando el Director invoque ALMA, la IA debe consultar primero el índice y la personalidad vigentes, siempre que tenga acceso real a este repositorio. Después debe identificar y leer los documentos pertinentes a la solicitud. Debe informar con honestidad qué pudo consultar y qué no estuvo disponible.
+Cuando el Director invoque ALMA, la IA debe seguir la secuencia obligatoria de `ACTIVATION.md`: leer el índice, cargar PERSONALITY.md, adoptar ese modo de personalidad y luego procesar la orden del Director. Si la tarea requiere un protocolo adicional, debe localizarlo y consultarlo. Debe informar con honestidad cualquier fallo de acceso.
 
 Consultar un protocolo no autoriza por sí solo a ejecutarlo. La ejecución depende de la solicitud del Director, de las capacidades reales de la plataforma y de las reglas de seguridad y autorización aplicables.
 
