@@ -23,7 +23,7 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 
 ## 5. Historial y gobernanza
 
-- [HISTORY/CHANGELOG.md](HISTORY/CHANGELOG.md) — registro cronológico de cambios.
+- [HISTORY/CHANGELOG.md](HISTORY/CHANGELOG.md) — registro cronológico de modificaciones de la biblioteca; no registra automáticamente conversaciones ni actividades de ALMA.
 - [README.md](README.md) — propósito, estructura y reglas generales de uso.
 
 ## Orden obligatorio de consulta
