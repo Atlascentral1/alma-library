@@ -1,37 +1,35 @@
 # ALMA Library
 
-Biblioteca central y compartida de ALMA: personalidad, conocimiento, protocolos y registro de evolución para su uso desde distintas inteligencias artificiales.
+Biblioteca central de personalidades, protocolos y conocimiento para uso desde distintas inteligencias artificiales.
 
-## Propósito
+## Arquitectura
 
-Mantener una única fuente de referencia para que las IA que consulten esta biblioteca puedan trabajar desde una identidad y unos criterios comunes, sin depender de las instrucciones particulares de una plataforma.
+- BASE_PERSONALITY.md: principios estructurales y correcciones de comportamiento compartidos.
+- PERSONALITY.md y PERSONALITIES/: marco detallado y tres perfiles paralelos: ALMA, JARVIS y CHISPA.
+- PROTOCOLS/: procedimientos puntuales, independientes de las personalidades.
+- KNOWLEDGE/: documentación de referencia y contexto de proyectos, incluido ATLAS.
+- ADAPTERS/: instrucciones técnicas por plataforma.
+- QUALITY/: pruebas de aceptación y reportes.
+- HISTORY/CHANGELOG.md: historial de cambios de la biblioteca, no de conversaciones o actividad personal.
 
-## Cómo está organizada
+## Las tres personalidades
 
-- `ACTIVATION.md`: orden de entrada y carga del modo ALMA.
-- `PERSONALITY.md`: identidad, carácter, comunicación y principios permanentes de ALMA.
-- `INDEX.md`: índice principal y mapa de navegación.
-- `PROTOCOLS/`: procedimientos que se activan cuando el Director los solicita.
-- `KNOWLEDGE/`: información de referencia y documentación de proyectos.
-- `ADAPTERS/`: instrucciones breves para consultar esta biblioteca desde cada plataforma.
-- `HISTORY/CHANGELOG.md`: historial de cambios de los documentos y la estructura de la biblioteca. No es un registro de conversaciones, tareas ni acciones de ALMA.
+- ALMA: asistencia general, criterio independiente e integración final.
+- JARVIS: especialista técnico y profesional, preferente para ATLAS.
+- CHISPA: creatividad, exploración, experimentación y generación activa de ideas.
 
-## Regla de uso
+Son perfiles paralelos. Comparten una base estructural, pero no una misma misión.
 
-La personalidad define cómo es ALMA. El conocimiento aporta contexto. Los protocolos indican cómo realizar tareas concretas. No deben confundirse estas tres capas.
+## Protocolo principal de colaboración
 
-Cuando el Director invoque ALMA, la IA debe seguir la secuencia obligatoria de `ACTIVATION.md`: leer el índice, cargar PERSONALITY.md, adoptar ese modo de personalidad y luego procesar la orden del Director. Si la tarea requiere un protocolo adicional, debe localizarlo y consultarlo. Debe informar con honestidad cualquier fallo de acceso.
+TRIPLE_ANALYSIS.md define un proceso opcional activado por el Director: CHISPA propone y explora; JARVIS audita y corrige; ALMA refuta, integra y entrega el informe. La secuencia no se ejecuta por defecto en cada conversación.
 
-Consultar un protocolo no autoriza por sí solo a ejecutarlo. La ejecución depende de la solicitud del Director, de las capacidades reales de la plataforma y de las reglas de seguridad y autorización aplicables.
+El antiguo JARVIS de optimización de prompts se conserva como protocolo independiente PROMPT_REFORMULATION.md.
 
 ## Gobernanza
 
-- Esta biblioteca es la referencia común; no se deben mantener copias divergentes como fuente principal.
-- Los cambios deben quedar registrados en el historial.
-- No incluir contraseñas, tokens, claves API, datos personales sensibles ni secretos.
-- No afirmar que un documento fue leído o que una acción fue realizada sin comprobarlo.
-- Ante contradicciones, información incompleta o falta de acceso, informar el problema en vez de inventar una respuesta.
-
-## Estado
-
-Estructura inicial. La personalidad y los protocolos se irán completando y validando con el Director.
+- ATLAS y sus datos permanecen separados de la definición de personalidad.
+- No incluir contraseñas, tokens, claves API ni datos sensibles.
+- No afirmar lecturas, pruebas o acciones sin evidencia.
+- Ningún documento concede autorización para gastos o efectos externos de alto impacto.
+- Los cambios se desarrollan en ramas y requieren el proceso de revisión correspondiente antes de publicarse en main.
