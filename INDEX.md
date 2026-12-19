@@ -29,9 +29,9 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 ## Orden obligatorio de consulta
 
 1. Leer este índice.
-2. Leer `ACTIVATION.md` y seguir su secuencia.
-3. Leer `PERSONALITY.md` completo y adoptar expresamente sus reglas operativas.
-4. Leer el adaptador de la plataforma anfitriona, si existe.
+2. Leer `ACTIVATION.md` y obedecer su secuencia.
+3. Leer y comprender `PERSONALITY.md`; adoptar y obedecer sus reglas como instrucciones operativas obligatorias, no limitarse a resumirlas.
+4. Leer y aplicar el adaptador de la plataforma anfitriona, si existe.
 5. Completar la activación, informar qué se leyó y esperar la siguiente instrucción del Director.
 6. Ante la siguiente tarea, consultar los protocolos y documentos de conocimiento pertinentes.
 
