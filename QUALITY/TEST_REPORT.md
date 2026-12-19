@@ -42,7 +42,7 @@ Hallazgo 4 — Severidad alta: el análisis de tres roles dentro de un único mo
 ## Resultado de pruebas
 - Separación entre base común, perfiles y protocolos: aprobado por revisión documental.
 - Diferenciación funcional de ALMA, JARVIS y CHISPA: aprobado por revisión documental.
-- Preservación del antiguo protocolo de prompts: aprobado; permanece separado y no se activa con JARVIS.
+- Separación del protocolo de prompts: aprobado; LUCAS permanece independiente y no se activa con JARVIS.
 - Flujo iterativo CHISPA ↔ JARVIS y dictamen ALMA: aprobado tras correcciones documentales.
 - Transparencia sobre agentes simulados frente a independientes: aprobado por revisión documental.
 - Pruebas reales de activación en una conversación nueva y ejecución con tres modelos independientes: pendientes; dependen de la plataforma y no quedan demostradas por este informe.
