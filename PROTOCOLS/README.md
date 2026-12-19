@@ -5,7 +5,7 @@ Los protocolos son procedimientos específicos que pueden activarse cuando el Di
 ## Disponibles
 
 - TRIPLE_ANALYSIS.md — análisis secuencial CHISPA → JARVIS → ALMA para explorar una idea, auditar su viabilidad, refutarla e integrar un informe final. Disparador: «Activá el protocolo de triple análisis».
-- PROMPT_REFORMULATION.md — conserva el antiguo JARVIS que transforma una solicitud en un prompt mejor estructurado. Disparador provisional: «Activá el protocolo de reformulación».
+- LUCAS.md — protocolo de optimización y generación de prompts para convertir una intención en una instrucción clara y eficaz. Disparador: «Activá LUCAS».
 
 ## Reglas
 - Consultar un protocolo no equivale a ejecutarlo.
