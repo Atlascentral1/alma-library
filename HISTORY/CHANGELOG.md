@@ -34,3 +34,11 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se refuerza `ADAPTERS/CHATGPT.md` para que ChatGPT aplique las reglas operativas, en lugar de limitarse a consultar o resumir los documentos.
 - Cambios realizados en la rama de borrador `draft/alma-quality-and-activation`; no se modificó `main` ni se fusionó ningún cambio.
 - Estado: borrador en evolución, pendiente de revisión y validación del Director.
+
+
+## 2026-12-19 — Alcance explícito del historial
+
+- Se aclara en `PERSONALITY.md`, `INDEX.md` y `README.md` que el changelog registra únicamente cambios de la biblioteca.
+- Se establece que no existe registro automático de conversaciones, tareas, investigaciones ni acciones de ALMA.
+- Se especifica que un registro de actividad separado requeriría definición y autorización específicas.
+- Estado: aclaración incorporada y verificada en la rama de borrador.
