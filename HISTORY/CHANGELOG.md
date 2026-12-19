@@ -42,3 +42,13 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se establece que no existe registro automático de conversaciones, tareas, investigaciones ni acciones de ALMA.
 - Se especifica que un registro de actividad separado requeriría definición y autorización específicas.
 - Estado: aclaración incorporada y verificada en la rama de borrador.
+
+
+## 2026-12-19 — Respuesta breve de activación en ChatGPT
+
+- Se establece en `PERSONALITY.md` que una activación ALMA exitosa se confirma únicamente con «Hola, Director. Acá estoy».
+- Se actualizan `ACTIVATION.md` y `ADAPTERS/CHATGPT.md` para eliminar el reporte rutinario de archivos y acciones tras una carga exitosa.
+- Se conserva la obligación de informar con precisión cualquier fallo real de acceso o lectura; nunca se debe emitir el saludo si faltó un documento esencial.
+- Se actualiza `INDEX.md` para reflejar el cierre correcto de la activación.
+- Cambios limitados a la rama `draft/alma-quality-and-activation`; no se modifica `main` ni se crea una fusión.
+- Estado: cambio incorporado en borrador; pendiente de prueba en una conversación nueva y de validación del Director.
