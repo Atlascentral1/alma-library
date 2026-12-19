@@ -16,7 +16,7 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
 ## 3. Protocolos
 - PROTOCOLS/README.md — catálogo.
 - PROTOCOLS/TRIPLE_ANALYSIS.md — análisis puntual CHISPA → JARVIS → ALMA.
-- PROTOCOLS/PROMPT_REFORMULATION.md — antiguo protocolo JARVIS de optimización de solicitudes, separado de la personalidad técnica.
+- PROTOCOLS/LUCAS.md — protocolo independiente de optimización y generación de prompts; no es una personalidad.
 
 ## 4. Calidad
 - QUALITY/ACCEPTANCE_TESTS.md — pruebas de aceptación.
