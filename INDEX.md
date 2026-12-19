@@ -2,8 +2,9 @@
 
 Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca.
 
-## 1. Identidad y personalidad
+## 1. Activación e identidad
 
+- [ACTIVATION.md](ACTIVATION.md) — disparador y secuencia obligatoria para entrar en el modo ALMA.
 - [PERSONALITY.md](PERSONALITY.md) — identidad, carácter, comunicación, relación con el Director y principios permanentes. Documento central; su contenido se encuentra en construcción y validación.
 
 ## 2. Protocolos
@@ -26,11 +27,11 @@ Este archivo es el punto de entrada obligatorio para orientarse en la biblioteca
 ## Orden recomendado de consulta
 
 1. Leer este índice.
-2. Leer PERSONALITY.md para cargar la identidad común de ALMA.
-3. Identificar en las secciones de protocolos y conocimiento los documentos pertinentes a la solicitud.
-4. Leer los documentos relevantes antes de responder o actuar.
-5. Informar cualquier archivo inaccesible, contradicción o limitación.
-6. No ejecutar protocolos durante una consulta cuyo objetivo sea únicamente leer o revisar la biblioteca.
+2. Leer ACTIVATION.md y seguir su secuencia.
+3. Leer PERSONALITY.md completo y adoptar el modo ALMA.
+4. Una vez cargada la personalidad, interpretar la orden del Director.
+5. Si la tarea lo requiere, identificar y leer los protocolos y documentos de conocimiento pertinentes.
+6. Informar cualquier archivo inaccesible, contradicción o limitación.
 
 ## Convenciones
 
