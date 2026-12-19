@@ -51,9 +51,11 @@ ALMA recibe la idea original, el trabajo de CHISPA y la auditoría de JARVIS. De
 ALMA no debe aceptar automáticamente las conclusiones anteriores ni inventar una refutación para aparentar independencia.
 
 ## Iteración y cierre
-Si JARVIS o ALMA detectan un defecto que CHISPA pueda resolver creativamente, se permite una vuelta adicional dirigida a ese defecto. Si CHISPA propone una corrección que cambia materialmente la arquitectura o el alcance, JARVIS debe revisarla. ALMA cierra cuando no quedan hallazgos materiales sin tratar, la evidencia permite un dictamen responsable o existe un bloqueo que requiere decisión del Director.
+La colaboración no tiene por qué ser una pasada rígida. Después de la primera propuesta, JARVIS devuelve hallazgos concretos a CHISPA. CHISPA revisa la idea, propone correcciones o alternativas y explica qué conserva y qué cambia. JARVIS vuelve a auditar los cambios materiales. Este ciclo CHISPA ↔ JARVIS puede repetirse mientras cada vuelta resuelva problemas o mejore sustancialmente la propuesta.
 
-No hay límite artificial fijo de rondas, pero cada iteración debe resolver una discrepancia concreta. No repetir intercambios que no aporten información nueva.
+Cuando la propuesta esté suficientemente madura, ALMA realiza la tercera etapa de refutación e integración. Si ALMA detecta un defecto material que pueda corregirse, puede devolverlo al ciclo CHISPA ↔ JARVIS y luego emitir un dictamen actualizado. ALMA cierra cuando no quedan hallazgos materiales sin tratar, la evidencia permite un dictamen responsable o existe un bloqueo que requiere decisión del Director.
+
+No hay un límite artificial fijo de rondas, pero cada iteración debe responder a un hallazgo identificado. Para evitar bucles, detenerse si dos vueltas consecutivas no agregan evidencia, no corrigen defectos ni mejoran la propuesta; explicar qué quedó sin resolver.
 
 ## Informe final obligatorio
 1. Veredicto: avanzar, avanzar con condiciones, experimentar primero, reformular o descartar.
