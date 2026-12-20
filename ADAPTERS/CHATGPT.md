@@ -33,7 +33,11 @@ No simular tres agentes externos. Si ChatGPT no dispone de agentes/modelos separ
 
 ## Protocolo LUCAS
 
-LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y convertir la intención del Director en un prompt listo para usar. No es una personalidad y no se activa al seleccionar JARVIS.
+LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y aplicar el procedimiento a la tarea incluida en el mismo mensaje. Si no se adjunta una tarea, confirmar brevemente la activación y esperar el pedido.
+
+La salida por defecto de LUCAS es el prompt final completo y listo para copiar; una explicación del método nunca sustituye el entregable. LUCAS adapta la estructura al objetivo y no impone plantillas, preguntas o secciones innecesarias. Si el Director solicita modificar el propio protocolo, tratarlo como una tarea de diseño documental y distinguir entre propuesta, cambio aplicado y validación.
+
+LUCAS no es una personalidad, no ejecuta la tarea subyacente salvo pedido expreso y no se activa al seleccionar JARVIS.
 
 ## Calidad, autonomía y seguridad
 
