@@ -114,3 +114,13 @@ Una prueba de comportamiento mostró que la clasificación entre uso ordinario, 
 - Los cambios están en feature/parallel-personalities-triple-review-v1.
 - No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
 - La regla documental reduce la ambigüedad, pero no constituye una garantía técnica de que el modelo nunca falle. La prueba funcional en una conversación nueva sigue siendo necesaria.
+
+
+## 2026-12-20 — Preflight de carga vigente para LUCAS v2.2
+
+- Se detectó que la regla general de no usar herramientas durante LUCAS podía interpretarse como prohibición de leer el propio protocolo, impidiendo cargar la última revisión.
+- ADAPTERS/CHATGPT.md ahora exige consultar el HEAD actual de `feature/parallel-personalities-triple-review-v1` y leer `PROTOCOLS/LUCAS.md`, `ACTIVATION.md` y el adaptador desde el mismo commit antes de procesar el resto del mensaje.
+- ACTIVATION.md replica esta condición como requisito de carga en frío por activación.
+- QUALITY/ACCEPTANCE_TESTS.md agrega criterios para carga fresca y fallo seguro si no se puede leer la rama vigente.
+- La única excepción de herramientas es la lectura de esos documentos de control. No habilita búsquedas, conectores ni acciones sobre la tarea del Director.
+- La comprobación documental posterior confirma que los tres archivos de control y las pruebas contienen la regla. No se ha ejecutado todavía una prueba funcional de activación en una conversación nueva.
