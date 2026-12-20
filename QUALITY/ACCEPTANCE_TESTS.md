@@ -54,7 +54,7 @@ Versión 1.3. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 41. **Cancelación separada:** si el Director retira inequívocamente la invocación en un mensaje posterior antes de que se procese, no activar LUCAS para esa solicitud cancelada.
 42. Una contradicción dentro del mensaje no se usa como excusa para omitir el prompt ni para despachar la tarea a ejecución ordinaria.
 
-39. El diagnóstico de prompt se limita al texto, respuesta y contexto proporcionados; no investiga ni ejecuta el tema subyacente.\n40. Una mención incidental de «Lucas» no activa el protocolo.\n\n## Antipatrones
+43. El diagnóstico de prompt se limita al texto, respuesta y contexto proporcionados; no investiga ni ejecuta el tema subyacente.\n44. Una mención incidental de «Lucas» no activa el protocolo.\n\n## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
 - CHISPA que solo critica en vez de proponer.
 - JARVIS que se limita a decir «no es viable» sin ofrecer correcciones.
