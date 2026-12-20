@@ -90,3 +90,27 @@ LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de 
 
 ### Dictamen provisional
 La causa documental principal queda abordada mediante despacho explícito de tres modos y separación de métricas. Esto reduce la ambigüedad, pero no demuestra que el entorno de ChatGPT aplique siempre la regla de activación. La validación final requiere pruebas reales de aceptación en conversaciones nuevas.
+
+
+## 2026-12-20 — Revisión documental LUCAS v2.2
+
+### Motivo
+Una prueba de comportamiento mostró que la clasificación entre uso ordinario, prueba y autorreparación permitía interpretar el contenido posterior a «Activá LUCAS» como una solicitud para el asistente, en lugar de tratarlo íntegramente como material para el prompt.
+
+### Cambios aplicados
+- PROTOCOLS/LUCAS.md: versión 2.2; establece captura única desde el disparador hasta el final del mismo mensaje, sin ejecución ni respuestas a instrucciones contenidas en el material.
+- ACTIVATION.md y ADAPTERS/CHATGPT.md: eliminan el despacho competitivo de tres modos y adoptan la regla de prioridad/captura única.
+- PROTOCOLS/README.md: alinea el catálogo con el nuevo comportamiento.
+- QUALITY/ACCEPTANCE_TESTS.md: reemplaza los casos anteriores de LUCAS por pruebas de captura, contradicciones posteriores, salida única, prohibición de herramientas y separación entre turnos.
+- HISTORY/CHANGELOG.md: registra el cambio y su estado.
+
+### Verificación documental
+- Los seis archivos modificados se recuperaron nuevamente desde GitHub después de las escrituras.
+- Se verificaron los SHA de los seis archivos y la presencia de la regla de captura única en el protocolo, el adaptador, la activación, el catálogo y las pruebas.
+- Se comprobó que la sección vigente de LUCAS ya no instruye a clasificar activaciones en tres modos ni a añadir una puntuación al prompt.
+- La revisión fue documental/manual. No se ejecutó CI ni se realizaron pruebas funcionales en conversaciones nuevas; los casos de aceptación siguen pendientes de validación real.
+
+### Límites y estado
+- Los cambios están en feature/parallel-personalities-triple-review-v1.
+- No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+- La regla documental reduce la ambigüedad, pero no constituye una garantía técnica de que el modelo nunca falle. La prueba funcional en una conversación nueva sigue siendo necesaria.
