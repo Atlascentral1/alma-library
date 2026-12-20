@@ -82,9 +82,9 @@ LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de 
 - **ALMA:** integró la propuesta y rechazó mantener una salida única para todos los casos: hacerlo volvería a bloquear las pruebas de comportamiento que el Director usa deliberadamente. Se mantiene el prompt como salida única de la activación ordinaria, y se permiten informes acotados únicamente en modo prueba o autorreparación.
 
 ### Revisión de consistencia posterior\n- Se corrigió una contradicción en el propósito de LUCAS: la prohibición de ejecución aplica a uso ordinario y pruebas, mientras que la autorreparación se limita a sus propios documentos.\n- Se precisó que el modo Diagnosticar analiza el prompt y la respuesta suministrados, no el tema subyacente.\n- Se corrigieron los criterios de aceptación heredados 26 y 28, que podían contradecir la prohibición de ejecución.\n\n### Estado de validación
-- Consistencia documental: cambios aplicados en la rama; requiere releer los archivos después de los commits para confirmar contenido y referencias.
+- Consistencia documental: los siete archivos modificados se recuperaron nuevamente desde GitHub después de las escrituras; las lecturas devolvieron contenido y SHA. Se verificó la presencia de los cambios principales en los documentos pertinentes.
 - Pruebas razonadas: casos 29–38 agregados; todavía no equivalen a pruebas funcionales.
-- Pruebas reales de aceptación: pendientes para activación ordinaria, prueba de comportamiento y mensajes posteriores en una conversación nueva.
+- Pruebas reales de aceptación: pendientes para activación ordinaria y prueba explícita de comportamiento en conversaciones nuevas. En esta conversación sí se observó que «ejecutá el prompt», emitido como solicitud posterior y separada, se trató como una nueva orden de autorreparación; esto no demuestra por sí solo el comportamiento de una activación ordinaria de LUCAS.
 - No se ejecutó CI ni se invocaron tres modelos/agentes independientes.
 - No se modificó main, no se abrió PR y no se hizo merge ni despliegue.
 
