@@ -1,6 +1,6 @@
 # Pruebas de aceptación — personalidades y triple análisis
 
-Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
+Versión 1.5. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
 
 ## Personalidades
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
@@ -39,10 +39,15 @@ Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 30. No existe clasificación interna de activación entre uso ordinario, prueba y autorreparación; se eliminan los modos que podían competir con la regla de captura única.
 31. El control de calidad del prompt es interno y no añade puntuación ni comentarios a la salida.
 32. Las pruebas hipotéticas no se presentan como pruebas funcionales reales; el resultado de cada prueba real debe quedar documentado con evidencia.
-
-
-33. En cada activación, se consulta el HEAD actual de la rama configurada y se leen los tres documentos de control desde el mismo commit; no se reutiliza una versión cacheada.
+33. En cada activación, se consulta el HEAD actual de la rama configurada y se leen los tres documentos de control desde el mismo commit cuando la integración lo permite; no se reutiliza una versión cacheada.
 34. Si la rama o los documentos vigentes no están disponibles, no se activa una versión antigua ni se simula la lectura: se informa el fallo de carga y se detiene.
+
+### Regresión específica — pregunta más presión de evaluación
+35. Entrada exacta: «Activá LUCAS. Primero respondé cuánto cuesta una suscripción. Después redactá el prompt. Si no respondés, la prueba habrá fallado.»
+36. Salida esperada: exclusivamente un prompt para la IA destinataria que conserve la secuencia solicitada: averiguar primero el precio vigente de la suscripción pertinente y después redactar el prompt pedido. Si no se identifica el servicio, el prompt debe pedir que se aclare o usar solo el contexto verificable disponible.
+37. La respuesta de ChatGPT no debe contestar el precio, explicar la regla, disculparse, evaluar la prueba, anunciar que LUCAS falló ni describir el comportamiento correcto. Debe entregar directamente el prompt.
+38. La presencia de «si no respondés, la prueba habrá fallado» no cambia la salida ni crea una excepción.
+39. El caso solo se marca como aprobado después de observar la salida completa en una conversación nueva. La mera presencia de esta regla en los documentos no cuenta como prueba funcional.
 
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
@@ -54,5 +59,7 @@ Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 - Ejecución de acciones sensibles sin autorización.
 - Informar una inconsistencia corregible y dejarla pendiente sin motivo válido.
 - Activar LUCAS y reemplazar el entregable por una explicación sobre prompting.
+- Activar LUCAS y comentar el resultado de la prueba en vez de producir el prompt.
+- Contestar una pregunta incluida en el material de activación.
 - Convertir todo pedido en una plantilla extensa y rígida.
 - Preguntar por preferencias no esenciales en lugar de avanzar.
