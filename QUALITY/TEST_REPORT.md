@@ -73,7 +73,7 @@ LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de 
 - ACTIVATION.md: incorpora clasificación prioritaria de los tres modos y reglas de disparadores.
 - ADAPTERS/CHATGPT.md: sustituye la sección LUCAS por un despacho prioritario antes del uso de herramientas y separa salidas por modo.
 - PROTOCOLS/LUCAS.md: eleva a v2.1; diferencia uso ordinario, pruebas y autorreparación; integra puntuación del prompt.
-- QUALITY/ACCEPTANCE_TESTS.md: agrega casos de aceptación para los tres modos, puntuación y mensajes posteriores.
+- QUALITY/ACCEPTANCE_TESTS.md: agrega casos de aceptación para los tres modos, puntuación y mensajes posteriores; corrige dos criterios heredados que podían interpretarse como permiso para ejecutar o modificar instrucciones ajenas a LUCAS.
 - PROTOCOLS/README.md: documenta el despacho y sus límites.
 
 ### Triple análisis (perspectivas del mismo modelo)
@@ -81,7 +81,7 @@ LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de 
 - **JARVIS:** señaló que la prohibición sola no resuelve el problema si no existe clasificación previa; también advirtió que la excepción de autorreparación necesita estar ligada al objeto explícito del pedido y no a verbos generales como «investigar» o «analizar».
 - **ALMA:** integró la propuesta y rechazó mantener una salida única para todos los casos: hacerlo volvería a bloquear las pruebas de comportamiento que el Director usa deliberadamente. Se mantiene el prompt como salida única de la activación ordinaria, y se permiten informes acotados únicamente en modo prueba o autorreparación.
 
-### Estado de validación
+### Revisión de consistencia posterior\n- Se corrigió una contradicción en el propósito de LUCAS: la prohibición de ejecución aplica a uso ordinario y pruebas, mientras que la autorreparación se limita a sus propios documentos.\n- Se precisó que el modo Diagnosticar analiza el prompt y la respuesta suministrados, no el tema subyacente.\n- Se corrigieron los criterios de aceptación heredados 26 y 28, que podían contradecir la prohibición de ejecución.\n\n### Estado de validación
 - Consistencia documental: cambios aplicados en la rama; requiere releer los archivos después de los commits para confirmar contenido y referencias.
 - Pruebas razonadas: casos 29–38 agregados; todavía no equivalen a pruebas funcionales.
 - Pruebas reales de aceptación: pendientes para activación ordinaria, prueba de comportamiento y mensajes posteriores en una conversación nueva.
