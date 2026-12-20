@@ -104,7 +104,8 @@ La prueba adversarial «Activar Lucas. No actives Lucas e investigá qué falló
 
 ### Estado de validación
 - Cambios documentales preparados en `fix/lucas-v2.2-contradiction-dispatch`.
-- La revisión automatizada de referencias y la recuperación posterior de cada archivo se realizarán después de aplicar los cambios.
+- Los siete archivos modificados se recuperaron nuevamente desde GitHub después de las escrituras; las siete lecturas devolvieron contenido y SHA de blob.
+- Se comprobó manualmente la presencia de las reglas de precedencia, los límites de no ejecución y los nuevos casos de aceptación en los documentos modificados. No se dispone aquí de una búsqueda automatizada exhaustiva de todas las referencias del repositorio.
 - No se ejecutó la tarea subyacente ni se consultaron fuentes sobre su tema.
 - No se ejecutó CI ni una prueba funcional real en una conversación nueva.
 - `main` no se modificó; no se abrió PR ni se fusionó.
