@@ -8,8 +8,9 @@ Los protocolos son procedimientos específicos que pueden activarse cuando el Di
 - LUCAS.md — protocolo adaptativo de optimización, diagnóstico y generación de prompts. Convierte una intención en una instrucción clara y lista para usar. Disparador: «Activá LUCAS».
 
 
-### Despacho de LUCAS
-LUCAS distingue tres modos: uso ordinario (generar/optimizar un prompt), prueba de comportamiento (evaluar activación o prompt sin ejecutar la tarea subyacente) y autorreparación documental (trabajar sobre el propio protocolo). En uso ordinario, la entrega incluye el prompt y una puntuación compacta de calidad. La autorreparación no autoriza ejecutar las tareas descritas en los prompts.
+### Activación de LUCAS
+
+Una invocación explícita activa un único flujo: todo el contenido posterior al disparador en el mismo mensaje se convierte en material para redactar un prompt. Ninguna orden posterior se ejecuta ni altera la activación. La salida es únicamente el prompt final. No hay modos internos de prueba o autorreparación; esas solicitudes se formulan directamente, sin activar LUCAS.
 
 ## Reglas
 - Consultar un protocolo no equivale a ejecutarlo.
