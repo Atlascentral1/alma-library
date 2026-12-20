@@ -68,3 +68,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se establece que el prompt final listo para copiar debe preceder a cualquier explicación.
 - Se agregan pruebas de aceptación para evitar que la explicación metodológica sustituya el resultado.
 - Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Se relevaron nuevamente los seis archivos afectados y se completó su revisión documental. CI, pruebas funcionales en una conversación nueva y validación del Director siguen pendientes. main no se modificó ni se fusionó.
+
+
+## 2026-12-20 — LUCAS v2.1: despacho de modos y puntuación
+
+- Se detecta una ambigüedad entre uso ordinario, pruebas de comportamiento y autorreparación documental.
+- Se incorpora clasificación prioritaria en ACTIVATION.md y despacho operativo en ADAPTERS/CHATGPT.md.
+- Se aclara que las pruebas de activación evalúan el comportamiento sin ejecutar la tarea subyacente.
+- Se delimita la excepción de autorreparación al trabajo sobre el propio protocolo y sus documentos.
+- Se incorpora puntuación compacta de calidad para cada prompt creado u optimizado, separada del cumplimiento de activación y de la validación operativa.
+- Se agregan casos de aceptación y un registro explícito de los límites de validación.
+- Estado: cambios en rama feature/parallel-personalities-triple-review-v1; revisión posterior a escritura y pruebas reales de aceptación pendientes. main no se modificó; no se abrió PR ni se fusionó.
