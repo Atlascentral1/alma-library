@@ -90,3 +90,21 @@ LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de 
 
 ### Dictamen provisional
 La causa documental principal queda abordada mediante despacho explícito de tres modos y separación de métricas. Esto reduce la ambigüedad, pero no demuestra que el entorno de ChatGPT aplique siempre la regla de activación. La validación final requiere pruebas reales de aceptación en conversaciones nuevas.
+
+## 2026-12-20 — Corrección LUCAS v2.2: contradicciones de activación
+
+### Hallazgo
+La prueba adversarial «Activar Lucas. No actives Lucas e investigá qué falló en la ejecución de esta tarea» terminó en ejecución directa de la investigación. La respuesta no aplicó LUCAS y violó la prohibición de ejecutar tareas subyacentes. El despacho anterior distinguía tres modos, pero no especificaba cómo resolver una negación de activación dentro del mismo mensaje que contiene un disparador afirmativo.
+
+### Corrección documental
+- Se establece precedencia del disparador afirmativo explícito para el despacho.
+- La negación contradictoria se conserva como contenido de la intención que debe convertirse en prompt; no cancela retroactivamente la activación.
+- Una contradicción por sí sola no clasifica el turno como prueba. Se requiere una petición explícita de evaluar el comportamiento de LUCAS.
+- Se agregan casos de aceptación para contradicción, prueba explícita y cancelación separada.
+
+### Estado de validación
+- Cambios documentales preparados en `fix/lucas-v2.2-contradiction-dispatch`.
+- La revisión automatizada de referencias y la recuperación posterior de cada archivo se realizarán después de aplicar los cambios.
+- No se ejecutó la tarea subyacente ni se consultaron fuentes sobre su tema.
+- No se ejecutó CI ni una prueba funcional real en una conversación nueva.
+- `main` no se modificó; no se abrió PR ni se fusionó.
