@@ -78,4 +78,4 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se delimita la excepción de autorreparación al trabajo sobre el propio protocolo y sus documentos.
 - Se incorpora puntuación compacta de calidad para cada prompt creado u optimizado, separada del cumplimiento de activación y de la validación operativa.
 - Se agregan casos de aceptación y un registro explícito de los límites de validación.
-- Estado: cambios en rama feature/parallel-personalities-triple-review-v1; revisión posterior a escritura y pruebas reales de aceptación pendientes. main no se modificó; no se abrió PR ni se fusionó.
+- Estado: cambios en rama feature/parallel-personalities-triple-review-v1; los siete archivos modificados se recuperaron nuevamente desde GitHub y se verificó la presencia de los cambios. Las pruebas reales de aceptación de activación ordinaria siguen pendientes. main no se modificó; no se abrió PR ni se fusionó.
