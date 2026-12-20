@@ -88,5 +88,5 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se define una única salida: el prompt completo, sin confirmaciones, explicaciones, puntuaciones ni ofertas de ejecución.
 - Las contradicciones posteriores al disparador se conservan como conflictos que el prompt debe explicitar; no cancelan ni reemplazan la activación.
 - Las solicitudes de auditoría o modificación documental de LUCAS deben formularse directamente, sin activar LUCAS.
-- Se actualizan ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md y QUALITY/ACCEPTANCE_TESTS.md para eliminar reglas incompatibles.
+- Se actualizan ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md, QUALITY/ACCEPTANCE_TESTS.md y QUALITY/TEST_REPORT.md para eliminar reglas incompatibles y documentar el alcance de la verificación.
 - Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Pendiente de verificación documental posterior y validación funcional en conversaciones nuevas. main no se modificó; no se abrió PR ni se fusionó.
