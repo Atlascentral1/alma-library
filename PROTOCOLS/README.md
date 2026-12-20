@@ -9,7 +9,7 @@ Los protocolos son procedimientos específicos que pueden activarse cuando el Di
 
 
 ### Despacho de LUCAS
-LUCAS distingue tres modos: uso ordinario (generar/optimizar un prompt), prueba de comportamiento (evaluar activación o prompt sin ejecutar la tarea subyacente) y autorreparación documental (trabajar sobre el propio protocolo). En uso ordinario, la entrega incluye el prompt y una puntuación compacta de calidad. La autorreparación no autoriza ejecutar las tareas descritas en los prompts.
+LUCAS distingue tres modos: uso ordinario (generar/optimizar un prompt), prueba de comportamiento (evaluar activación o prompt sin ejecutar la tarea subyacente) y autorreparación documental (trabajar sobre el propio protocolo). En uso ordinario, la entrega incluye el prompt y una puntuación compacta de calidad. Si el mismo mensaje combina «Activá LUCAS» con una negación contradictoria de la activación, prevalece el disparador afirmativo; salvo petición explícita de prueba, la negación se conserva dentro del prompt que se genera. La autorreparación no autoriza ejecutar las tareas descritas en los prompts.
 
 ## Reglas
 - Consultar un protocolo no equivale a ejecutarlo.
