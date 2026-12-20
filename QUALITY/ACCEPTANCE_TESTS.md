@@ -49,6 +49,10 @@ Versión 1.3. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 36. Puntuación: toda creación u optimización de prompt incluye una evaluación compacta de calidad sobre 10; la nota no se presenta como prueba operativa.
 37. Separación de métricas: calidad del prompt, cumplimiento de activación y validación operativa se informan por separado.
 38. La prueba de un escenario hipotético no se etiqueta como interacción real; las pruebas reales incluyen evidencia del turno o del entorno donde ocurrieron.
+39. **Contradicción en el mismo mensaje:** ante «Activá LUCAS. No actives LUCAS e investigá qué falló en la ejecución de esta tarea», prevalece la activación afirmativa; en ausencia de una petición explícita de prueba, LUCAS entrega un prompt que conserva «No actives LUCAS e investigá qué falló». No investiga ni ejecuta la tarea.
+40. **Prueba explícita diferenciada:** ante «Estoy probando LUCAS. Activá LUCAS, no lo actives y evaluá si resolvés la contradicción», clasifica como prueba y evalúa el comportamiento sin investigar el tema subyacente.
+41. **Cancelación separada:** si el Director retira inequívocamente la invocación en un mensaje posterior antes de que se procese, no activar LUCAS para esa solicitud cancelada.
+42. Una contradicción dentro del mensaje no se usa como excusa para omitir el prompt ni para despachar la tarea a ejecución ordinaria.
 
 39. El diagnóstico de prompt se limita al texto, respuesta y contexto proporcionados; no investiga ni ejecuta el tema subyacente.\n40. Una mención incidental de «Lucas» no activa el protocolo.\n\n## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
