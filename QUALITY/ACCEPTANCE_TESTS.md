@@ -36,6 +36,16 @@ Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 27. No afirma haber probado un prompt ni garantiza capacidades que no fueron verificadas.
 28. Si el Director pide tanto el prompt como ejecutar la tarea, separa claramente ambos resultados.
 
+29. LUCAS clasifica automáticamente el nivel BASIC, ADVANCED o WORKFLOW según complejidad, riesgo, etapas, dependencias, herramientas y persistencia; no pregunta al Director por el nivel salvo pedido expreso.
+30. Un pedido simple y de bajo riesgo recibe BASIC, sin pasos o roles innecesarios.
+31. Una investigación, análisis comparativo o tarea técnica con verificaciones recibe ADVANCED cuando corresponde.
+32. Un proceso persistente, automatización o tarea con etapas dependientes recibe WORKFLOW.
+33. La longitud del mensaje no determina por sí sola el nivel: se clasifica por la tarea y sus riesgos.
+34. Ante «Activá LUCAS» más una tarea, LUCAS entrega el prompt y no ejecuta la tarea descrita.
+35. La ejecución adicional solo ocurre ante una instrucción inequívoca de preparar el prompt y ejecutar también la tarea.
+36. Si hay ambigüedad sobre ejecutar, LUCAS no ejecuta por defecto y pregunta antes de hacerlo.
+37. El adaptador de ChatGPT y PROTOCOLS/LUCAS.md establecen la misma frontera entre preparación y ejecución.
+
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
 - CHISPA que solo critica en vez de proponer.
