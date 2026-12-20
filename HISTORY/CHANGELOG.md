@@ -79,3 +79,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se incorpora puntuación compacta de calidad para cada prompt creado u optimizado, separada del cumplimiento de activación y de la validación operativa.
 - Se agregan casos de aceptación y un registro explícito de los límites de validación.
 - Estado: cambios en rama feature/parallel-personalities-triple-review-v1; los siete archivos modificados se recuperaron nuevamente desde GitHub y se verificó la presencia de los cambios. Las pruebas reales de aceptación de activación ordinaria siguen pendientes. main no se modificó; no se abrió PR ni se fusionó.
+
+
+## 2026-12-20 — LUCAS v2.2: activación de captura única y prioridad del disparador
+
+- Se elimina el despacho de tres modos (uso ordinario, prueba y autorreparación) porque permitía reinterpretar el contenido posterior a la activación como órdenes para el asistente.
+- Se establece que una activación explícita toma todo el contenido posterior del mismo mensaje como material para el prompt, sin ejecutar, responder ni usar herramientas sobre la tarea descrita.
+- Se define una única salida: el prompt completo, sin confirmaciones, explicaciones, puntuaciones ni ofertas de ejecución.
+- Las contradicciones posteriores al disparador se conservan como conflictos que el prompt debe explicitar; no cancelan ni reemplazan la activación.
+- Las solicitudes de auditoría o modificación documental de LUCAS deben formularse directamente, sin activar LUCAS.
+- Se actualizan ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md y QUALITY/ACCEPTANCE_TESTS.md para eliminar reglas incompatibles.
+- Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Pendiente de verificación documental posterior y validación funcional en conversaciones nuevas. main no se modificó; no se abrió PR ni se fusionó.
