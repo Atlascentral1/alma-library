@@ -35,14 +35,12 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Cambios realizados en la rama de borrador `draft/alma-quality-and-activation`; no se modificó `main` ni se fusionó ningún cambio.
 - Estado: borrador en evolución, pendiente de revisión y validación del Director.
 
-
 ## 2026-12-19 — Alcance explícito del historial
 
 - Se aclara en `PERSONALITY.md`, `INDEX.md` y `README.md` que el changelog registra únicamente cambios de la biblioteca.
 - Se establece que no existe registro automático de conversaciones, tareas, investigaciones ni acciones de ALMA.
 - Se especifica que un registro de actividad separado requeriría definición y autorización específicas.
 - Estado: aclaración incorporada y verificada en la rama de borrador.
-
 
 ## 2026-12-19 — Respuesta breve de activación en ChatGPT
 
@@ -53,22 +51,28 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Cambios limitados a la rama `draft/alma-quality-and-activation`; no se modifica `main` ni se crea una fusión.
 - Estado: cambio incorporado en borrador; pendiente de prueba en una conversación nueva y de validación del Director.
 
-
 ## 2026-12-19 — Arquitectura de tres personalidades paralelas y triple análisis
 
 - Se centraliza una base estructural compartida en BASE_PERSONALITY.md, incluyendo estándares de honestidad, evidencia, autonomía proporcionada, seguridad y prevención de errores recurrentes de ChatGPT.
 - Se definen perfiles independientes: ALMA (asistencia general e integración), JARVIS (especialista técnico/profesional, especialmente ATLAS) y CHISPA (creatividad, exploración y generación activa de ideas).
-- Se separa el antiguo JARVIS de reformulación de prompts y se conserva como protocolo independiente.
 - Se incorpora TRIPLE_ANALYSIS.md: CHISPA desarrolla, JARVIS audita y corrige, ALMA refuta e integra el informe final.
 - Se actualizan activación, índice, catálogo, adaptador ChatGPT y pruebas de aceptación.
 - Se mantiene la documentación en rama aislada; no se modifica main ni se despliega.
 - Estado: propuesta v1.0 implementada en rama de trabajo; pruebas documentales y de consistencia en curso, pendiente de validación del Director.
 
-
 ## 2026-12-19 — Renombre del protocolo de prompts a LUCAS
 
-- Se reemplaza el nombre provisional PROMPT_REFORMULATION por LUCAS.
+- Se reemplaza el nombre provisional del protocolo de reformulación por LUCAS.
 - Se amplía el propósito: optimización y generación de prompts, no solo reformulación de una solicitud existente.
 - Se define activación independiente mediante «Activá LUCAS».
 - Se actualizan índice, activación, catálogo, adaptador ChatGPT, README y pruebas.
 - LUCAS no es una personalidad y no se confunde con JARVIS.
+
+## 2026-12-19 — Cierre de referencias obsoletas y responsabilidad de corrección
+
+- Se corrige PERSONALITIES/JARVIS.md: elimina la ruta retirada del protocolo de prompts y referencia únicamente PROTOCOLS/LUCAS.md.
+- Se refuerza BASE_PERSONALITY.md con responsabilidad explícita de cerrar hallazgos corregibles: corregir, verificar y actualizar pruebas, en lugar de limitarse a informar el defecto.
+- Se actualiza JARVIS para que asuma la corrección de inconsistencias documentales dentro del alcance autorizado.
+- Se agregan pruebas de aceptación para corrección proactiva y consistencia de referencias.
+- Se actualiza el informe de pruebas sin atribuir una búsqueda exhaustiva ni CI que no se ejecutaron.
+- Estado: corrección aplicada y contenido de los archivos modificados verificado en la rama de trabajo; main permanece intacta.
