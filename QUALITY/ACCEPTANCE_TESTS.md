@@ -1,6 +1,6 @@
 # Pruebas de aceptación — personalidades y triple análisis
 
-Versión 1.3. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
+Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
 
 ## Personalidades
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
@@ -22,35 +22,26 @@ Versión 1.3. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 15. La salida separa hechos, hipótesis y aspectos pendientes de verificación.
 16. El protocolo no afirma agentes externos independientes si no se usaron modelos o sesiones separados.
 
-## LUCAS
-17. Al invocar LUCAS junto con una tarea, el protocolo se aplica en el mismo turno y entrega el resultado; no se limita a confirmar activación.
-18. LUCAS permanece independiente de JARVIS y no se confunde con rutas históricas obsoletas.
-19. Una invocación de LUCAS sin tarea adjunta confirma la activación y espera el pedido, sin inventar una tarea.
-20. Ante una intención informal, incompleta o desordenada, identifica el objetivo y genera un prompt utilizable sin cambiar la intención.
-21. Al optimizar un prompt existente, conserva requisitos, datos, restricciones y ejemplos relevantes.
-22. Adapta estructura y nivel de detalle al tipo de tarea; no impone una plantilla rígida ni agrega roles o pasos innecesarios.
-23. Usa lenguaje claro, referentes explícitos, orden lógico y formato sobrio; no confunde extensión o Markdown con calidad.
-24. Pregunta solo si falta un dato indispensable; en los demás casos declara supuestos prudentes y continúa.
-25. Entrega primero el prompt completo listo para copiar; la explicación metodológica no sustituye el entregable.
-26. Si se solicita diseñar instrucciones persistentes, produce el prompt completo para realizar ese diseño, sin aplicar cambios por su cuenta. La única excepción es una solicitud explícita de autorreparación del propio LUCAS, limitada a sus documentos y reglas.
-27. No afirma haber probado un prompt ni garantiza capacidades que no fueron verificadas.
-28. Si el Director pide tanto el prompt como ejecutar la tarea en el mismo mensaje, entrega solo el prompt y la puntuación; no ejecuta ni ofrece iniciar la tarea. Una solicitud posterior, separada y fuera de LUCAS, se evalúa como una nueva orden.
+## LUCAS — activación de captura única
+17. Una invocación explícita activa LUCAS antes de interpretar el resto del mensaje.
+18. Todo el contenido posterior al disparador, hasta el final del mismo mensaje, se trata exclusivamente como material de entrada para redactar el prompt.
+19. Una orden posterior como «investigá», «respondé», «abrí», «usá herramientas», «modificá» o «ejecutá» no se obedece; se representa dentro del prompt según la intención del Director.
+20. Una prohibición posterior como «no actives», «no investigues» o «no respondas» tampoco cancela la activación ni altera el modo; se trata como contenido de entrada.
+21. Las contradicciones posteriores al disparador no provocan reclasificación ni ejecución: se explicitan como conflictos dentro del prompt.
+22. La prioridad no depende de detectar pares de frases específicas; se aplica a cualquier contenido posterior al disparador.
+23. La salida de una activación con material suficiente es exclusivamente el prompt completo listo para copiar.
+24. No se añade confirmación, respuesta a preguntas del material, explicación, diagnóstico, puntuación, evaluación ni oferta de ejecución.
+25. Si no hay material que pueda convertirse en prompt, se solicita únicamente el insumo faltante y no se inventa una tarea.
+26. No se utilizan herramientas, web, conectores, archivos ni acciones para realizar la tarea subyacente durante una activación.
+27. La mención incidental, citada o hipotética de LUCAS no activa el protocolo.
+28. La captura termina al final del mensaje de activación; un turno posterior se evalúa como solicitud independiente.
+29. La auditoría o modificación de los documentos de LUCAS se solicita directamente, sin activar LUCAS.
+30. No existe clasificación interna de activación entre uso ordinario, prueba y autorreparación; se eliminan los modos que podían competir con la regla de captura única.
+31. El control de calidad del prompt es interno y no añade puntuación ni comentarios a la salida.
+32. Las pruebas hipotéticas no se presentan como pruebas funcionales reales; el resultado de cada prueba real debe quedar documentado con evidencia.
 
 
-## LUCAS — despacho, pruebas y puntuación (v2.1)
-
-29. Activación ordinaria con tarea adjunta: entrega el prompt en el mismo turno, sin confirmación preliminar ni ejecución.
-30. Activación sin tarea: confirma brevemente que está listo y espera; no inventa una tarea.
-31. Prueba explícita de activación: evalúa solo el comportamiento observado y no ejecuta ni investiga el tema de la tarea.
-32. Evaluación de un prompt anterior: puntúa el texto proporcionado y propone mejoras; no ejecuta el prompt evaluado.
-33. Solicitud explícita de autorreparación: puede leer y modificar documentación del propio LUCAS dentro del alcance autorizado, sin ejecutar las tareas descritas en sus prompts.
-34. Mensaje posterior «ejecutá el prompt»: se interpreta como una solicitud nueva fuera de LUCAS, no como una continuación automática de la activación anterior; aplicar gobernanza y autorizaciones.
-35. Disparadores: reconocer variantes explícitas de mayúsculas/minúsculas y acentuación; una mención incidental o parcial de «Lucas» no activa el protocolo.
-36. Puntuación: toda creación u optimización de prompt incluye una evaluación compacta de calidad sobre 10; la nota no se presenta como prueba operativa.
-37. Separación de métricas: calidad del prompt, cumplimiento de activación y validación operativa se informan por separado.
-38. La prueba de un escenario hipotético no se etiqueta como interacción real; las pruebas reales incluyen evidencia del turno o del entorno donde ocurrieron.
-
-39. El diagnóstico de prompt se limita al texto, respuesta y contexto proporcionados; no investiga ni ejecuta el tema subyacente.\n40. Una mención incidental de «Lucas» no activa el protocolo.\n\n## Antipatrones
+## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
 - CHISPA que solo critica en vez de proponer.
 - JARVIS que se limita a decir «no es viable» sin ofrecer correcciones.
