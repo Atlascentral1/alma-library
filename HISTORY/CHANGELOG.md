@@ -90,3 +90,13 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Las solicitudes de auditoría o modificación documental de LUCAS deben formularse directamente, sin activar LUCAS.
 - Se actualizan ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md, QUALITY/ACCEPTANCE_TESTS.md y QUALITY/TEST_REPORT.md para eliminar reglas incompatibles y documentar el alcance de la verificación.
 - Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Pendiente de verificación documental posterior y validación funcional en conversaciones nuevas. main no se modificó; no se abrió PR ni se fusionó.
+
+
+## 2026-12-20 — LUCAS v2.2: carga obligatoria de la versión vigente
+
+- El adaptador exige consultar el HEAD actual de `feature/parallel-personalities-triple-review-v1` en cada activación.
+- Se leen `PROTOCOLS/LUCAS.md`, `ACTIVATION.md` y `ADAPTERS/CHATGPT.md` desde el mismo commit antes de interpretar el contenido restante del mensaje.
+- Se distingue la lectura de instrucciones de control (permitida y obligatoria) del uso de herramientas para ejecutar la tarea subyacente (prohibido durante LUCAS).
+- Si no se puede leer la rama vigente, no se permite recurrir silenciosamente a una copia anterior.
+- Se agregan criterios de aceptación para carga en frío y fallo seguro.
+- Estado: documentación actualizada en la rama de trabajo; validación funcional pendiente.
