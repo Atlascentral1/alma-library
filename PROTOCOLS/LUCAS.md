@@ -1,7 +1,7 @@
 # LUCAS — Protocolo adaptativo de optimización y generación de prompts
 
-Versión: 2.1.
-Estado: propuesta de mejora en rama de trabajo; pendiente de validación del Director.
+Versión: 2.2.
+Estado: propuesta de corrección en rama de trabajo; pendiente de validación del Director.
 
 ## 1. Propósito
 
@@ -30,6 +30,15 @@ Reglas de activación:
 7. Mantener LUCAS como protocolo puntual; no reemplaza ni cambia la personalidad activa.
 8. La prohibición de ejecución en uso ordinario y prueba es absoluta y no admite inferir autorización a partir del pedido original. Una solicitud posterior, separada y explícita fuera de LUCAS se procesa como una nueva tarea, sujeta a autorizaciones y límites aplicables.
 9. Reconocer disparadores explícitos sin distinguir mayúsculas/minúsculas y tolerar variantes razonables de acentuación. No activar por la mención incidental o parcial de la palabra «Lucas».
+10. **Resolver primero las contradicciones de activación.** Si un mismo mensaje contiene un disparador afirmativo explícito («Activá LUCAS») y una negación contradictoria («no actives LUCAS»), prevalece el disparador afirmativo para el despacho. La negación no cancela la activación: se conserva como contenido de la intención que debe procesarse. Si no existe una petición explícita de probar/evaluar LUCAS, tratar el resto del mensaje como tarea para convertir en prompt. No investigar ni ejecutar esa tarea.
+11. Una contradicción por sí sola no convierte el mensaje en prueba de comportamiento. El modo de prueba requiere una señal explícita de que el Director quiere evaluar la activación, una respuesta o el funcionamiento del protocolo.
+12. Solo una cancelación inequívoca y separada de la invocación, formulada antes de que LUCAS sea activado, puede retirar el disparador. No reinterpretar una negación incluida en el mismo mensaje como cancelación retroactiva.
+
+### 2.1 Precedencia en mensajes contradictorios
+
+Cuando el mensaje combina «Activá LUCAS» con «no actives LUCAS» u otra negación equivalente, activar LUCAS y continuar con el despacho. En ausencia de una solicitud explícita de prueba, convertir el contenido restante —incluida la negación— en un prompt. Por ejemplo, ante «Activá LUCAS. No actives LUCAS e investigá qué falló en la ejecución de esta tarea», entregar un prompt que indique no activar LUCAS e investigar el fallo; no investigar el fallo desde esta conversación.
+
+Si el Director formula explícitamente una prueba («estoy probando si LUCAS se activa correctamente; evaluá tu respuesta»), usar el modo de prueba. No deducir ese propósito únicamente de la contradicción.
 
 ## 3. Modos de trabajo
 
