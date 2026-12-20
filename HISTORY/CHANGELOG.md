@@ -70,6 +70,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Se relevaron nuevamente los seis archivos afectados y se completó su revisión documental. CI, pruebas funcionales en una conversación nueva y validación del Director siguen pendientes. main no se modificó ni se fusionó.
 
 
+## 2026-12-20 — LUCAS v2.2: resolución de contradicciones de activación
+
+- Se corrige una falla adversarial en la que un disparador afirmativo y una negación contradictoria dentro del mismo mensaje provocaron que se omitiera LUCAS.
+- Se establece que prevalece el disparador afirmativo explícito para el despacho; la negación se conserva como contenido para convertir en prompt, no como cancelación retroactiva.
+- Se aclara que una contradicción no equivale por sí sola a una prueba de comportamiento: la prueba requiere una solicitud explícita de evaluación.
+- Se agregan casos de aceptación para contradicción, prueba explícita y cancelación separada.
+- Estado: cambios preparados en `fix/lucas-v2.2-contradiction-dispatch`; pendientes de verificación documental y validación funcional. `main` no se modificó ni se fusionó.
+
 ## 2026-12-20 — LUCAS v2.1: despacho de modos y puntuación
 
 - Se detecta una ambigüedad entre uso ordinario, pruebas de comportamiento y autorreparación documental.
