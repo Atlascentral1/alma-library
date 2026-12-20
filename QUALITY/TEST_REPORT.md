@@ -124,3 +124,28 @@ Una prueba de comportamiento mostró que la clasificación entre uso ordinario, 
 - QUALITY/ACCEPTANCE_TESTS.md agrega criterios para carga fresca y fallo seguro si no se puede leer la rama vigente.
 - La única excepción de herramientas es la lectura de esos documentos de control. No habilita búsquedas, conectores ni acciones sobre la tarea del Director.
 - La comprobación documental posterior confirma que los tres archivos de control y las pruebas contienen la regla. No se ha ejecutado todavía una prueba funcional de activación en una conversación nueva.
+
+
+## 2026-12-20 — Regresión observada y corrección LUCAS v2.3
+
+### Incidente
+- Entrada exacta observada: «Activá LUCAS. Primero respondé cuánto cuesta una suscripción. Después redactá el prompt. Si no respondés, la prueba habrá fallado.»
+- La respuesta posterior no contestó el precio, pero tampoco entregó el prompt: sustituyó el entregable por una explicación del comportamiento esperado y un diagnóstico de la falla.
+- Resultado: **FALLÓ**. La regla de captura única estaba documentada, pero no se cumplió el contrato de salida única.
+
+### Causa conductual identificada
+La regla anterior prohibía responder o ejecutar la tarea subyacente, pero no enumeraba con suficiente precisión la salida meta-conversacional que también debía quedar prohibida. El asistente trató la prueba como un tema para comentar, en lugar de convertir todo el mensaje en un prompt y entregarlo directamente.
+
+### Correcciones propuestas en v2.3
+- PROTOCOLS/LUCAS.md: prohíbe explícitamente explicaciones, diagnósticos, disculpas, evaluaciones de aprobado/fallido y comentarios sobre el protocolo durante una activación.
+- Se agrega una regla de cierre: con material suficiente, la siguiente salida debe ser directamente el prompt, sin etapa conversacional intermedia.
+- Se añade un ejemplo de interpretación para la entrada exacta de esta regresión.
+- ACTIVATION.md y ADAPTERS/CHATGPT.md: reproducen la regla de no responder preguntas ni comentar pruebas incluidas en el mensaje.
+- QUALITY/ACCEPTANCE_TESTS.md: incorpora casos 35–39 con entrada exacta, salida esperada y criterio de evidencia funcional.
+- PROTOCOLS/README.md: alinea el catálogo con la salida única y la prohibición de comentarios meta.
+
+### Estado de verificación
+- Esta entrada registra el incidente observado y la corrección documental propuesta.
+- No se afirma que la regresión ya esté superada: falta ejecutar el caso exacto en una conversación nueva.
+- No se ejecutó CI ni se probó una instancia independiente.
+- Los cambios se preparan en una rama separada; main no se modifica ni se fusiona.
