@@ -100,3 +100,15 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Si no se puede leer la rama vigente, no se permite recurrir silenciosamente a una copia anterior.
 - Se agregan criterios de aceptación para carga en frío y fallo seguro.
 - Estado: documentación actualizada en la rama de trabajo; validación funcional pendiente.
+
+
+## 2026-12-20 — LUCAS v2.3: protección contra activaciones accidentales y reproducción
+
+- Se corrige el fallo observado al confundir una batería de pruebas reproducida con una nueva invocación de LUCAS.
+- Se establece que la activación depende de la intención comunicativa dirigida al asistente, no de la mera aparición de palabras clave.
+- La instrucción operativa actual del Director prevalece sobre los disparadores incrustados en documentos, baterías, prompts anteriores y transcripciones.
+- Se evita que una colección de disparadores produzca activaciones múltiples.
+- Se distingue la generación de prompts de su ejecución en una solicitud posterior e independiente.
+- Se incorpora aclaración obligatoria ante ambigüedad genuina.
+- Se actualizan PROTOCOLS/LUCAS.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md, QUALITY/ACCEPTANCE_TESTS.md y QUALITY/TEST_REPORT.md.
+- Estado: cambios escritos en feature/parallel-personalities-triple-review-v1. Verificación documental posterior pendiente. Los casos 35–41 están definidos, pero no ejecutados como pruebas funcionales. main no se modificó; no se abrió PR ni se fusionó.
