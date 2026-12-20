@@ -124,3 +124,24 @@ Una prueba de comportamiento mostró que la clasificación entre uso ordinario, 
 - QUALITY/ACCEPTANCE_TESTS.md agrega criterios para carga fresca y fallo seguro si no se puede leer la rama vigente.
 - La única excepción de herramientas es la lectura de esos documentos de control. No habilita búsquedas, conectores ni acciones sobre la tarea del Director.
 - La comprobación documental posterior confirma que los tres archivos de control y las pruebas contienen la regla. No se ha ejecutado todavía una prueba funcional de activación en una conversación nueva.
+
+
+## 2026-12-20 — Revisión documental LUCAS v2.3: protección contra reproducción
+
+### Motivo
+Una prueba adversarial mostró que el asistente volvió a generar un prompt al recibir una batería de pruebas previamente redactada, en vez de ejecutar/auditar el material según la instrucción actual del Director. El disparador incrustado en el documento fue confundido con una nueva invocación.
+
+### Correcciones incorporadas
+- PROTOCOLS/LUCAS.md: versión 2.3; incorpora activación por intención comunicativa, protección de material reproducido, prevención de activaciones múltiples, reutilización de prompts, separación generación/ejecución y aclaración ante ambigüedad.
+- ACTIVATION.md: aclara que la presencia textual del disparador dentro de material reproducido no constituye activación.
+- ADAPTERS/CHATGPT.md: incorpora una decisión contextual previa al preflight y regla explícita de precedencia de la instrucción operativa actual.
+- QUALITY/ACCEPTANCE_TESTS.md: agrega casos 35–41 para baterías, prompts previos, transcripciones, documentos, contradicciones y ambigüedad.
+
+### Verificación y límites
+- Los cambios fueron escritos en la rama feature/parallel-personalities-triple-review-v1 mediante commits de GitHub.
+- Esta actualización documental no equivale a una prueba funcional de comportamiento ni demuestra que la vulnerabilidad esté cerrada en todas las conversaciones.
+- Los casos 35–41 son criterios de aceptación definidos; no se ejecutaron como suite automatizada ni en una conversación nueva independiente.
+- No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+
+### Dictamen
+LUCAS v2.3 ahora especifica que la instrucción operativa actual del Director gobierna el tratamiento del material y que los disparadores incrustados no pueden sustituirla. La validación funcional queda pendiente.
