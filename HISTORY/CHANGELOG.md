@@ -68,3 +68,12 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se establece que el prompt final listo para copiar debe preceder a cualquier explicación.
 - Se agregan pruebas de aceptación para evitar que la explicación metodológica sustituya el resultado.
 - Estado: cambios aplicados en feature/parallel-personalities-triple-review-v1. Se relevaron nuevamente los seis archivos afectados y se completó su revisión documental. CI, pruebas funcionales en una conversación nueva y validación del Director siguen pendientes. main no se modificó ni se fusionó.
+
+
+## 2026-12-19 — LUCAS v2.1: selección de nivel y frontera de ejecución
+
+- Se incorporan tres niveles automáticos: BASIC, ADVANCED y WORKFLOW, con criterios observables de complejidad, riesgo, etapas, dependencias, herramientas y persistencia.
+- Se separa la selección del nivel de profundidad del modo de operación del protocolo.
+- Se establece como regla inequívoca que LUCAS entrega el prompt y no ejecuta la tarea descrita, salvo solicitud expresa de hacer ambas cosas.
+- Se actualiza el adaptador de ChatGPT y se agregan pruebas de aceptación para evitar que una intención de investigación sea ejecutada accidentalmente.
+- Estado: propuesta en rama de trabajo; pendiente de CI, pruebas funcionales y validación del Director. No se modifica main ni se fusiona.
