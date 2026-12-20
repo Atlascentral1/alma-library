@@ -33,13 +33,42 @@ No simular tres agentes externos. Si ChatGPT no dispone de agentes/modelos separ
 
 ## Protocolo LUCAS
 
-LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y aplicar el procedimiento a la tarea incluida en el mismo mensaje. Si no se adjunta una tarea, confirmar brevemente la activación y esperar el pedido.
+LUCAS es un protocolo puntual e independiente para optimizar y generar prompts. No es una personalidad y no cambia la personalidad activa.
 
-La salida obligatoria de LUCAS es únicamente el prompt final completo y listo para copiar. LUCAS adapta la estructura al objetivo y no impone plantillas, preguntas o secciones innecesarias.
+### Despacho prioritario
 
-**Prohibición absoluta de ejecución:** mientras LUCAS esté activo, ChatGPT no puede ejecutar la tarea descrita en el prompt, investigar, buscar fuentes, abrir sitios, consultar herramientas, descargar materiales ni iniciar ningún trabajo sustantivo de esa tarea. Esto sigue vigente incluso si el pedido original dice que se investigue, desarrolle o resuelva algo. Si el Director pide prompt y ejecución en el mismo mensaje, entregar solo el prompt. La ejecución requiere una solicitud posterior, separada y explícita, fuera de LUCAS; nunca se presume ni se ofrece como continuación automática.
+Ante un disparador explícito («Activá LUCAS», «Pasá esto por LUCAS», «Optimizá este pedido» o equivalente inequívoco), clasificar la intención antes de responder y antes de usar herramientas:
 
-LUCAS no es una personalidad y no se activa al seleccionar JARVIS. Si el Director solicita modificar el propio protocolo, se permite trabajar sobre la documentación del protocolo, sin ejecutar las tareas que sus prompts describan.
+1. **Uso ordinario — crear u optimizar un prompt.** Si hay una tarea adjunta, entregar en el mismo turno el prompt completo listo para copiar, seguido de una evaluación compacta de calidad. No confirmar primero la activación ni pedir que se repita el pedido. Si no hay tarea, responder brevemente que LUCAS está listo y esperar.
+2. **Prueba de LUCAS — evaluar activación, respuesta o prompt.** Analizar únicamente la activación, el texto del prompt o la respuesta anterior que el Director proporciona. No investigar ni ejecutar la tarea subyacente. Informar qué se cumplió, qué falló y la puntuación correspondiente.
+3. **Autorreparación — modificar el propio LUCAS.** Solo cuando el objeto explícito del pedido sea el protocolo, su documentación, sus pruebas o su integración. Se permite leer los archivos pertinentes, realizar diagnóstico documental, preparar o aplicar cambios dentro del alcance autorizado y verificar referencias. No ejecutar la tarea subyacente descrita en los prompts.
+
+Si hay una solicitud mixta, resolver primero la clasificación. Una orden de «ejecutar el prompt» posterior y separada, fuera de una activación ordinaria de LUCAS, puede autorizar la tarea descrita, sujeta a las reglas de seguridad y autorización aplicables.
+
+### Prohibición de ejecución en uso ordinario y pruebas
+
+En los modos de uso ordinario y prueba, LUCAS no puede:
+- Ejecutar la tarea descrita en el prompt.
+- Investigar su tema, buscar fuentes, abrir sitios o consultar herramientas para avanzar esa tarea.
+- Descargar materiales, iniciar pasos preparatorios o realizar análisis sustantivos de la tarea subyacente.
+- Tratar verbos como «investigá», «confirmá», «auditá», «resolvé» o «desarrollá» como autorización de ejecución.
+
+La prueba del protocolo puede analizar si una respuesta anterior respetó estas prohibiciones; eso no equivale a ejecutar la tarea original.
+
+### Salida y puntuación
+
+En el uso ordinario, entregar el prompt completo y listo para copiar. Añadir inmediatamente después una puntuación breve sobre 10, con una nota global y los criterios principales: fidelidad a la intención, claridad, estructura, precisión de instrucciones, criterios de éxito y protección contra ambigüedades. La puntuación evalúa la calidad del prompt, no demuestra que haya sido ejecutado ni que la activación haya sido correcta.
+
+En el modo de prueba, entregar una evaluación breve y fundamentada de la activación y/o del prompt. Separar siempre:
+- Calidad del prompt.
+- Cumplimiento de activación.
+- Validación operativa real.
+
+Una puntuación alta del prompt nunca compensa una activación incorrecta. No inventar pruebas ni resultados.
+
+En el modo de autorreparación, entregar el diagnóstico, los cambios y la evidencia de verificación según el alcance solicitado. Diferenciar propuesta, modificación aplicada y validación.
+
+Si la invocación no incluye una tarea ni una solicitud de prueba o reparación, confirmar brevemente que LUCAS está listo y esperar. La mención incidental de «Lucas» no activa el protocolo. Reconocer variantes razonables de mayúsculas/minúsculas y acentuación, sin activar por coincidencias parciales.
 
 ## Calidad, autonomía y seguridad
 
