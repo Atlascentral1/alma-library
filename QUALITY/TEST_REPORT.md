@@ -59,3 +59,34 @@ Las etapas CHISPA, JARVIS y ALMA se ejecutaron como perspectivas diferenciadas d
 ## Dictamen provisional
 
 LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de una tarea debe producir el entregable, no una descripción de la metodología. La versión también evita la rigidez de una plantilla universal y agrega controles concretos de sintaxis, legibilidad, fidelidad y calidad. La revisión documental de los seis archivos modificados está completada. La validación funcional en uso real, CI y aprobación del Director siguen pendientes.
+
+
+## 2026-12-20 — Auditoría documental LUCAS v2.1
+
+### Alcance efectivamente realizado
+- Lectura de INDEX.md, BASE_PERSONALITY.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/LUCAS.md, PROTOCOLS/TRIPLE_ANALYSIS.md, PERSONALITY.md, PERSONALITIES/ALMA.md, PERSONALITIES/JARVIS.md, PERSONALITIES/CHISPA.md, QUALITY/ACCEPTANCE_TESTS.md, PROTOCOLS/README.md y HISTORY/CHANGELOG.md en la rama feature/parallel-personalities-triple-review-v1.
+- Se detectó que el adaptador y LUCAS describían la prohibición de ejecución, pero no establecían un despacho explícito y ordenado entre uso ordinario, prueba de comportamiento y autorreparación.
+- Se detectó que la puntuación acordada no estaba incorporada al protocolo vigente.
+- Se identificó una ambigüedad entre «salida exclusivamente el prompt» y las solicitudes explícitas de prueba/diagnóstico de LUCAS.
+
+### Correcciones documentales preparadas/aplicadas
+- ACTIVATION.md: incorpora clasificación prioritaria de los tres modos y reglas de disparadores.
+- ADAPTERS/CHATGPT.md: sustituye la sección LUCAS por un despacho prioritario antes del uso de herramientas y separa salidas por modo.
+- PROTOCOLS/LUCAS.md: eleva a v2.1; diferencia uso ordinario, pruebas y autorreparación; integra puntuación del prompt.
+- QUALITY/ACCEPTANCE_TESTS.md: agrega casos de aceptación para los tres modos, puntuación y mensajes posteriores.
+- PROTOCOLS/README.md: documenta el despacho y sus límites.
+
+### Triple análisis (perspectivas del mismo modelo)
+- **CHISPA:** propuso tratar LUCAS como un pequeño despachador de tres modos, con salida distinta para creación, prueba y autorreparación. La puntuación debe ser visible pero breve.
+- **JARVIS:** señaló que la prohibición sola no resuelve el problema si no existe clasificación previa; también advirtió que la excepción de autorreparación necesita estar ligada al objeto explícito del pedido y no a verbos generales como «investigar» o «analizar».
+- **ALMA:** integró la propuesta y rechazó mantener una salida única para todos los casos: hacerlo volvería a bloquear las pruebas de comportamiento que el Director usa deliberadamente. Se mantiene el prompt como salida única de la activación ordinaria, y se permiten informes acotados únicamente en modo prueba o autorreparación.
+
+### Estado de validación
+- Consistencia documental: cambios aplicados en la rama; requiere releer los archivos después de los commits para confirmar contenido y referencias.
+- Pruebas razonadas: casos 29–38 agregados; todavía no equivalen a pruebas funcionales.
+- Pruebas reales de aceptación: pendientes para activación ordinaria, prueba de comportamiento y mensajes posteriores en una conversación nueva.
+- No se ejecutó CI ni se invocaron tres modelos/agentes independientes.
+- No se modificó main, no se abrió PR y no se hizo merge ni despliegue.
+
+### Dictamen provisional
+La causa documental principal queda abordada mediante despacho explícito de tres modos y separación de métricas. Esto reduce la ambigüedad, pero no demuestra que el entorno de ChatGPT aplique siempre la regla de activación. La validación final requiere pruebas reales de aceptación en conversaciones nuevas.
