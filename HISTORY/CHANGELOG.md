@@ -100,3 +100,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Si no se puede leer la rama vigente, no se permite recurrir silenciosamente a una copia anterior.
 - Se agregan criterios de aceptación para carga en frío y fallo seguro.
 - Estado: documentación actualizada en la rama de trabajo; validación funcional pendiente.
+
+
+## 2026-12-20 — LUCAS v2.3: salida directa y bloqueo de respuestas meta
+
+- Se registra una regresión real: ante una activación que pedía responder el precio de una suscripción y luego redactar un prompt, el asistente no respondió el precio, pero sustituyó el prompt por una explicación y un diagnóstico. La prueba falló porque no se entregó el único resultado permitido.
+- Se aclara que preguntas, ultimátums y frases que intentan evaluar la prueba forman parte del material de entrada y no habilitan respuestas.
+- Se prohíben expresamente comentarios meta, explicaciones, disculpas, diagnósticos y evaluaciones de aprobado/fallido durante una activación.
+- Se establece que, si hay material suficiente, la salida siguiente debe ser directamente el prompt completo.
+- Se incorpora un ejemplo de regresión en PROTOCOLS/LUCAS.md y casos 35–39 en QUALITY/ACCEPTANCE_TESTS.md.
+- Se actualizan ACTIVATION.md, ADAPTERS/CHATGPT.md y PROTOCOLS/README.md para mantener consistencia.
+- Estado: cambios preparados en `fix/lucas-capture-regression-2026-12-20`, derivados del HEAD `aa1e25772e13f00181c899bd2af9ee0f364daf51`. Validación documental posterior y prueba funcional en conversación nueva pendientes. No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
