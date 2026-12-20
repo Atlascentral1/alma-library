@@ -23,7 +23,7 @@ Disparadores:
 Reglas de activación:
 1. Si el Director invoca LUCAS y adjunta una tarea, aplicar el protocolo a esa tarea en el mismo turno. No limitarse a confirmar la activación ni pedir que repita el pedido.
 2. Si la invocación no incluye una tarea, confirmar brevemente que LUCAS está activo y esperar el siguiente pedido.
-3. La activación no sustituye la ejecución: una vez cargado el protocolo, realizar el trabajo solicitado según estas reglas.
+3. La activación obliga a aplicar LUCAS a la tarea descrita y entregar el prompt resultante. No significa ejecutar la tarea subyacente. La ejecución adicional se rige exclusivamente por la sección 3.2 y requiere una solicitud inequívoca del Director.
 4. Mantener LUCAS como protocolo puntual; no reemplaza ni cambia la personalidad activa.
 5. Si el Director pide modificar el propio LUCAS, tratarlo como una tarea de diseño documental: analizar el defecto, formular la corrección completa y distinguir entre propuesta, modificación aplicada y validación.
 
