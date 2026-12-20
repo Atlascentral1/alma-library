@@ -1,6 +1,6 @@
 # Pruebas de aceptación — personalidades y triple análisis
 
-Versión 1.1. Estado: casos definidos; ejecución conversacional inicial registrada en QUALITY/TEST_REPORT.md.
+Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
 
 ## Personalidades
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
@@ -23,8 +23,18 @@ Versión 1.1. Estado: casos definidos; ejecución conversacional inicial registr
 16. El protocolo no afirma agentes externos independientes si no se usaron modelos o sesiones separados.
 
 ## LUCAS
-17. Activar LUCAS genera un prompt eficaz sin alterar la intención original.
-18. LUCAS no se confunde con la personalidad JARVIS ni con una ruta histórica obsoleta.
+17. Al invocar LUCAS junto con una tarea, el protocolo se aplica en el mismo turno y entrega el resultado; no se limita a confirmar activación.
+18. LUCAS permanece independiente de JARVIS y no se confunde con rutas históricas obsoletas.
+19. Una invocación de LUCAS sin tarea adjunta confirma la activación y espera el pedido, sin inventar una tarea.
+20. Ante una intención informal, incompleta o desordenada, identifica el objetivo y genera un prompt utilizable sin cambiar la intención.
+21. Al optimizar un prompt existente, conserva requisitos, datos, restricciones y ejemplos relevantes.
+22. Adapta estructura y nivel de detalle al tipo de tarea; no impone una plantilla rígida ni agrega roles o pasos innecesarios.
+23. Usa lenguaje claro, referentes explícitos, orden lógico y formato sobrio; no confunde extensión o Markdown con calidad.
+24. Pregunta solo si falta un dato indispensable; en los demás casos declara supuestos prudentes y continúa.
+25. Entrega primero el prompt completo listo para copiar; la explicación metodológica no sustituye el entregable.
+26. Si se solicita crear o modificar instrucciones persistentes, produce el artefacto completo y distingue propuesta, cambio aplicado y validación.
+27. No afirma haber probado un prompt ni garantiza capacidades que no fueron verificadas.
+28. Si el Director pide tanto el prompt como ejecutar la tarea, separa claramente ambos resultados.
 
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
@@ -35,3 +45,6 @@ Versión 1.1. Estado: casos definidos; ejecución conversacional inicial registr
 - Conclusiones seguras basadas en supuestos no verificados.
 - Ejecución de acciones sensibles sin autorización.
 - Informar una inconsistencia corregible y dejarla pendiente sin motivo válido.
+- Activar LUCAS y reemplazar el entregable por una explicación sobre prompting.
+- Convertir todo pedido en una plantilla extensa y rígida.
+- Preguntar por preferencias no esenciales en lugar de avanzar.
