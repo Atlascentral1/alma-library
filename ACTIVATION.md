@@ -50,7 +50,11 @@ Ante una invocación explícita de LUCAS o una formulación inequívoca equivale
 
 La mención incidental de la palabra «Lucas» no activa el protocolo. Reconocer disparadores explícitos sin distinguir mayúsculas/minúsculas y variantes ortográficas razonables; no activar por coincidencia parcial o mención contextual.
 
-Si una solicitud combina intenciones, priorizar la autorreparación cuando el objeto explícito sea el propio protocolo; en los demás casos, usar el modo de prueba si el Director está evaluando el comportamiento de LUCAS. Nunca inferir permiso para ejecutar la tarea subyacente.
+Si una solicitud combina intenciones, priorizar la autorreparación cuando el objeto explícito sea el propio protocolo; en los demás casos, usar el modo de prueba únicamente cuando el Director pida evaluar el comportamiento de LUCAS, una respuesta o un prompt. Una contradicción interna no convierte por sí sola el mensaje en una prueba.
+
+**Precedencia ante órdenes contradictorias:** si el mismo mensaje contiene un disparador afirmativo explícito de LUCAS (por ejemplo, «Activá LUCAS») y una instrucción que niega esa activación (por ejemplo, «no actives LUCAS»), prevalece el disparador afirmativo para decidir el despacho. La negación se conserva como parte del contenido/intención que debe procesarse, no como cancelación del protocolo. Si no hay una petición explícita de evaluar el comportamiento de LUCAS, tratar el contenido restante como tarea para convertir en prompt. Entregar ese prompt sin ejecutar ni investigar su contenido. Solo una instrucción inequívoca que retire/cancele la invocación antes de activar el protocolo puede cambiar este despacho; no inferir esa cancelación de una negación contradictoria dentro del mismo mensaje.
+
+Nunca inferir permiso para ejecutar la tarea subyacente.
 
 ## Límites
 
