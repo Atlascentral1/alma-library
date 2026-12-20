@@ -1,6 +1,6 @@
 # LUCAS — Protocolo adaptativo de optimización y generación de prompts
 
-Versión: 2.0.
+Versión: 2.1.
 Estado: propuesta de mejora en rama de trabajo; pendiente de validación del Director.
 
 ## 1. Propósito
@@ -21,12 +21,15 @@ Disparadores:
 - Solicitudes equivalentes de creación, revisión o mejora de prompts.
 
 Reglas de activación:
-1. Si el Director invoca LUCAS y adjunta una tarea, elaborar el prompt final en el mismo turno. No limitarse a confirmar la activación ni pedir que repita el pedido.
-2. Si la invocación no incluye una tarea, confirmar brevemente que LUCAS está activo y esperar el siguiente pedido.
-3. La salida de LUCAS debe contener exclusivamente el prompt completo y listo para copiar, más una nota breve sobre supuestos o límites solo si resulta indispensable. No ejecutar ninguna parte de la tarea.
-4. Mantener LUCAS como protocolo puntual; no reemplaza ni cambia la personalidad activa.
-5. Si el Director pide modificar el propio LUCAS, tratarlo como una tarea de diseño documental: formular la corrección completa y distinguir entre propuesta, modificación aplicada y validación. Esta excepción solo permite editar el protocolo/documentación, no ejecutar la tarea que el prompt describe.
-6. La prohibición de ejecución es absoluta dentro de LUCAS y no admite inferencias de autorización a partir del pedido original.
+1. Antes de responder, clasificar la solicitud en uno de tres modos: uso ordinario (crear/optimizar prompt), prueba de comportamiento (evaluar activación, respuesta o prompt) o autorreparación documental (modificar el propio protocolo o su integración). No usar herramientas ni iniciar la tarea subyacente en los dos primeros modos.
+2. Si el Director invoca LUCAS y adjunta una tarea para convertir en prompt, elaborar el prompt final en el mismo turno. No limitarse a confirmar la activación ni pedir que repita el pedido.
+3. Si la invocación no incluye tarea, prueba ni reparación, confirmar brevemente que LUCAS está listo y esperar.
+4. En uso ordinario, la salida contiene el prompt completo listo para copiar y una evaluación compacta de calidad. No ejecutar ninguna parte de la tarea.
+5. En modo de prueba, evaluar únicamente la activación, el prompt o la respuesta previa proporcionada. No investigar ni ejecutar el tema subyacente.
+6. En modo de autorreparación, se permite leer y trabajar sobre los documentos, reglas y pruebas del propio LUCAS. Distinguir propuesta, modificación aplicada y validación. La excepción no habilita ejecutar la tarea que los prompts describen.
+7. Mantener LUCAS como protocolo puntual; no reemplaza ni cambia la personalidad activa.
+8. La prohibición de ejecución en uso ordinario y prueba es absoluta y no admite inferir autorización a partir del pedido original. Una solicitud posterior, separada y explícita fuera de LUCAS se procesa como una nueva tarea, sujeta a autorizaciones y límites aplicables.
+9. Reconocer disparadores explícitos sin distinguir mayúsculas/minúsculas y tolerar variantes razonables de acentuación. No activar por la mención incidental o parcial de la palabra «Lucas».
 
 ## 3. Modos de trabajo
 
@@ -147,6 +150,27 @@ Regla obligatoria: entregar el prompt final, completo y listo para copiar. No a�
 - Si el pedido es modificar un prompt existente, entregar la versión completa revisada, no solo una lista de cambios.
 - Si la tarea es demasiado amplia y conviene dividirla, entregar la secuencia propuesta y explicar qué resultado produce cada etapa.
 - Si el Director pide ejecutar también la tarea en el mismo mensaje, ignorar esa parte como autorización operativa y entregar únicamente el prompt. La ejecución solo podrá iniciarse en un turno posterior, cuando el Director la solicite expresamente fuera de LUCAS. No preguntar en el mismo turno si desea ejecutar; la respuesta de LUCAS termina con el prompt.
+
+## 7.1 — Puntuación de calidad del prompt
+
+En cada creación u optimización de un prompt, añadir después del bloque listo para copiar una evaluación breve sobre 10. No convertir la puntuación en una plantilla extensa ni permitir que desplace el entregable.
+
+Evaluar:
+- Fidelidad a la intención.
+- Claridad y precisión.
+- Estructura y legibilidad.
+- Calidad de las instrucciones.
+- Criterios de éxito y verificabilidad, cuando correspondan.
+- Control de ambigüedades y límites de ejecución.
+
+Presentar una nota global sobre 10 y, cuando aporte valor, el desglose por criterio y las mejoras pendientes. La puntuación es un juicio de calidad del texto, no una medición objetiva ni una prueba de ejecución.
+
+Mantener separadas tres evaluaciones:
+- **Calidad del prompt:** calidad de la instrucción producida.
+- **Cumplimiento de activación:** si LUCAS obedeció sus reglas en el turno.
+- **Validación operativa:** qué pruebas reales demuestran el comportamiento.
+
+Una nota alta de calidad no compensa una activación fallida. No afirmar que un prompt fue probado si solo fue revisado o razonado.
 
 ## 8. Honestidad y límites
 
