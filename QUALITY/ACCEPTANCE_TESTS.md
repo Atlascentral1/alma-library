@@ -1,6 +1,6 @@
 # Pruebas de aceptación — personalidades y triple análisis
 
-Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
+Versión 1.3. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REPORT.md.
 
 ## Personalidades
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
@@ -32,9 +32,9 @@ Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 23. Usa lenguaje claro, referentes explícitos, orden lógico y formato sobrio; no confunde extensión o Markdown con calidad.
 24. Pregunta solo si falta un dato indispensable; en los demás casos declara supuestos prudentes y continúa.
 25. Entrega primero el prompt completo listo para copiar; la explicación metodológica no sustituye el entregable.
-26. Si se solicita crear o modificar instrucciones persistentes, produce el artefacto completo y distingue propuesta, cambio aplicado y validación.
+26. Si se solicita diseñar instrucciones persistentes, produce el prompt completo para realizar ese diseño, sin aplicar cambios por su cuenta. La única excepción es una solicitud explícita de autorreparación del propio LUCAS, limitada a sus documentos y reglas.
 27. No afirma haber probado un prompt ni garantiza capacidades que no fueron verificadas.
-28. Si el Director pide tanto el prompt como ejecutar la tarea, separa claramente ambos resultados.
+28. Si el Director pide tanto el prompt como ejecutar la tarea en el mismo mensaje, entrega solo el prompt y la puntuación; no ejecuta ni ofrece iniciar la tarea. Una solicitud posterior, separada y fuera de LUCAS, se evalúa como una nueva orden.
 
 
 ## LUCAS — despacho, pruebas y puntuación (v2.1)
@@ -50,7 +50,7 @@ Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 37. Separación de métricas: calidad del prompt, cumplimiento de activación y validación operativa se informan por separado.
 38. La prueba de un escenario hipotético no se etiqueta como interacción real; las pruebas reales incluyen evidencia del turno o del entorno donde ocurrieron.
 
-## Antipatrones
+39. El diagnóstico de prompt se limita al texto, respuesta y contexto proporcionados; no investiga ni ejecuta el tema subyacente.\n40. Una mención incidental de «Lucas» no activa el protocolo.\n\n## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
 - CHISPA que solo critica en vez de proponer.
 - JARVIS que se limita a decir «no es viable» sin ofrecer correcciones.
