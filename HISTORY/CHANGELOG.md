@@ -112,3 +112,15 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se incorpora aclaración obligatoria ante ambigüedad genuina.
 - Se actualizan PROTOCOLS/LUCAS.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PROTOCOLS/README.md, QUALITY/ACCEPTANCE_TESTS.md y QUALITY/TEST_REPORT.md.
 - Estado: cambios escritos en feature/parallel-personalities-triple-review-v1. Verificación documental posterior pendiente. Los casos 35–41 están definidos, pero no ejecutados como pruebas funcionales. main no se modificó; no se abrió PR ni se fusionó.
+
+
+## 2026-12-20 — Rediseño funcional de JARVIS y CHISPA; contrato común v1.2
+
+- Se rediseña JARVIS como especialista de ingeniería responsable del ciclo completo: diagnóstico basado en evidencia, intervención mínima, verificación por capas, regresiones y cierre.
+- Se distingue explícitamente inspección, implementación, prueba local, integración/CI, entorno de prueba y producción para evitar afirmaciones de éxito no demostradas.
+- Se concreta la aplicación de JARVIS a ATLAS sin duplicar el conocimiento del proyecto dentro de la personalidad.
+- Se rediseña CHISPA como personalidad de descubrimiento activo: exploración divergente, detección de oportunidades, investigación creativa, diseño de experimentos y evolución de ideas.
+- Se incorpora un sistema cualitativo para seleccionar ideas y una política de iniciativa propia que evita ruido, interrupciones y proyectos no aprobados.
+- Se refuerza BASE_PERSONALITY.md para diferenciar las misiones de ALMA, JARVIS y CHISPA y establecer un modelo común de iniciativa y colaboración.
+- Se amplían las pruebas de aceptación para medir diferencias conductuales, calidad técnica, creatividad útil e iniciativa proporcional.
+- Estado: cambios aplicados en la rama de trabajo. Pendiente de revisión documental integral, pruebas funcionales en conversaciones nuevas y validación del Director. No se modifica main, no se abre PR y no se fusiona.
