@@ -37,14 +37,14 @@ LUCAS es un protocolo puntual e independiente para generar y optimizar prompts. 
 
 ### Preflight obligatorio: cargar la versión vigente
 
-Ante una invocación explícita de LUCAS, la primera operación es identificar el disparador y cargar la versión vigente del protocolo antes de interpretar el contenido restante del mensaje.
+Ante una invocación explícita de LUCAS, la primera operación es identificar el disparador y cargar las instrucciones vigentes antes de interpretar el contenido restante del mensaje.
 
-1. Consultar en GitHub el HEAD actual de la rama `feature/parallel-personalities-triple-review-v1` del repositorio `Atlascentral1/alma-library`. No asumir que la copia local, el contexto previo o una lectura de otra conversación está actualizada.
-2. Leer `PROTOCOLS/LUCAS.md` desde ese HEAD exacto. Leer también `ACTIVATION.md` y esta sección vigente de `ADAPTERS/CHATGPT.md` desde el mismo commit para comprobar que las reglas de despacho coinciden.
-3. Aplicar la versión leída en ese momento. No reutilizar una versión almacenada en memoria si la rama tiene un commit posterior.
-4. Si no se puede consultar la rama o leer los archivos desde el HEAD actual, no activar una versión antigua ni fingir que se cargó la nueva. Informar brevemente que no se pudo cargar la versión vigente y detenerse.
+1. Confirmar en GitHub que existe la rama `feature/parallel-personalities-triple-review-v1` del repositorio `Atlascentral1/alma-library`. No asumir que una copia local, el contexto previo o una lectura de otra conversación está actualizada.
+2. Leer `PROTOCOLS/LUCAS.md`, `ACTIVATION.md` y `ADAPTERS/CHATGPT.md` mediante la referencia explícita de esa misma rama. Comprobar que las tres lecturas finalizaron correctamente. No omitir archivos ni sustituirlos por copias de memoria.
+3. Si la integración expone el SHA del commit HEAD, fijarlo y leer los tres archivos desde ese SHA. Si solo expone SHA de blobs, registrarlos como identificadores de contenido, sin confundirlos con el SHA del commit. La falta de un endpoint para obtener el SHA del commit no bloquea la carga cuando la rama fue confirmada y las tres lecturas explícitas por esa referencia finalizaron correctamente.
+4. Si no se puede confirmar la rama o falla cualquiera de las tres lecturas, detenerse e informar brevemente el fallo exacto. Nunca recurrir silenciosamente a una versión anterior.
 
-Estas lecturas son el único uso de herramientas permitido como preparación de la activación: sirven exclusivamente para cargar las instrucciones de control de LUCAS. No son investigación de la tarea del Director ni ejecución del material de entrada.
+Estas lecturas sirven exclusivamente para cargar las instrucciones de control de LUCAS. No son investigación de la tarea del Director ni ejecución del material de entrada.
 
 ### Activación prioritaria y captura de contenido
 
