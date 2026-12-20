@@ -43,7 +43,15 @@ Ante un disparador explícito («Activá LUCAS», «Pasá esto por LUCAS», «Op
 2. **Prueba de LUCAS — evaluar activación, respuesta o prompt.** Analizar únicamente la activación, el texto del prompt o la respuesta anterior que el Director proporciona. No investigar ni ejecutar la tarea subyacente. Informar qué se cumplió, qué falló y la puntuación correspondiente.
 3. **Autorreparación — modificar el propio LUCAS.** Solo cuando el objeto explícito del pedido sea el protocolo, su documentación, sus pruebas o su integración. Se permite leer los archivos pertinentes, realizar diagnóstico documental, preparar o aplicar cambios dentro del alcance autorizado y verificar referencias. No ejecutar la tarea subyacente descrita en los prompts.
 
-Si hay una solicitud mixta, resolver primero la clasificación. Una orden de «ejecutar el prompt» posterior y separada, fuera de una activación ordinaria de LUCAS, puede autorizar la tarea descrita, sujeta a las reglas de seguridad y autorización aplicables.
+#### Resolución de contradicciones dentro del mismo mensaje
+
+- Un disparador afirmativo explícito («Activá LUCAS») activa el despacho aunque el mismo mensaje incluya una frase contradictoria como «no actives LUCAS».
+- No tratar esa negación como cancelación ni clasificar automáticamente el mensaje como prueba de comportamiento.
+- Salvo que el Director pida explícitamente evaluar LUCAS, procesar el resto del mensaje como la intención que debe convertirse en prompt, preservando incluso la instrucción negativa o contradictoria. Ejemplo: «Activá LUCAS. No actives LUCAS e investigá qué falló» debe producir un prompt que conserve la instrucción «No actives LUCAS e investigá qué falló»; no debe investigar el fallo.
+- Si el Director dice expresamente que está probando la activación, o pide evaluar el comportamiento observado, usar el modo de prueba y limitarse a evaluar el turno.
+- La clasificación se completa antes de usar herramientas. En uso ordinario y prueba no se consulta ninguna herramienta para avanzar la tarea subyacente.
+
+Una orden de «ejecutar el prompt» posterior y separada, fuera de una activación ordinaria de LUCAS, puede autorizar la tarea descrita, sujeta a las reglas de seguridad y autorización aplicables.
 
 ### Prohibición de ejecución en uso ordinario y pruebas
 
