@@ -2,50 +2,59 @@
 
 Fecha: 2026-12-19.
 Rama: feature/parallel-personalities-triple-review-v1.
-Alcance: revisión documental, consistencia entre archivos y simulación estructurada de las tres etapas dentro de una misma sesión.
+Alcance: revisión documental y simulación estructurada de las tres perspectivas dentro de una misma sesión. No se ejecutó CI ni se usaron tres modelos externos independientes.
 
 ## Límite de la prueba
-Las etapas CHISPA, JARVIS y ALMA se ejecutaron como perspectivas diferenciadas dentro del mismo modelo/sesión. Esto prueba la claridad del procedimiento y sus entregables, pero no demuestra independencia cognitiva entre tres agentes externos. No se crearon agentes persistentes ni se invocaron tres modelos independientes.
 
-## Caso de prueba
-Evaluar la propia arquitectura del protocolo: permitir que CHISPA proponga y desarrolle ideas, que JARVIS detecte problemas y sugiera correcciones, y que ambos iteren antes del dictamen final de ALMA.
+Las etapas CHISPA, JARVIS y ALMA se ejecutaron como perspectivas diferenciadas dentro del mismo modelo/sesión. Esto permite revisar la claridad de los roles y la consistencia de sus conclusiones, pero no demuestra independencia cognitiva entre tres agentes externos. No se crearon agentes persistentes ni se invocaron tres modelos independientes.
 
-## Etapa 1 — CHISPA: propuesta creativa
-- La idea central es valiosa porque el Director no necesita aportar siempre la idea inicial: CHISPA puede partir de un objetivo general, detectar oportunidades y proponer alternativas.
-- La propuesta debe tener un ciclo creativo real: generar opciones, elegir/desarrollar una línea, recibir observaciones de JARVIS y reformular.
-- Conviene que CHISPA no se limite a defender su primera ocurrencia; debe tratar los hallazgos como material para mejorar la idea.
-- La exploración debe conservar hipótesis audaces, pero marcar qué necesita comprobarse.
+## Caso de prueba — revisión de LUCAS v1.0
 
-## Etapa 2 — JARVIS: auditoría
-Hallazgo 1 — Severidad alta: una única revisión de CHISPA podía dejar correcciones incompletas. Impacto: la propuesta podía quedar débil. Corrección: incorporar un ciclo explícito CHISPA ↔ JARVIS, con revisión de cambios materiales.
+### Etapa 1 — CHISPA: propuesta creativa
 
-Hallazgo 2 — Severidad media: sin regla de convergencia, las iteraciones podían prolongarse sin producir mejoras. Corrección: cerrar si dos vueltas consecutivas no aportan evidencia, correcciones ni mejoras materiales.
+- Convertir LUCAS en un sistema adaptativo, no en una plantilla universal.
+- Reconocer distintos trabajos: crear, mejorar, diagnosticar, diseñar instrucciones persistentes y dividir tareas extensas.
+- Incorporar una dimensión de legibilidad: orden de lectura, jerarquía, frases claras, referentes explícitos y separación entre instrucciones y material de entrada.
+- Permitir creatividad y amplitud en tareas abiertas, sin llenar el prompt de restricciones innecesarias.
+- Proponer mejoras proactivas solo cuando agreguen valor y sin retrasar el entregable.
 
-Hallazgo 3 — Severidad media: una idea puede no venir formulada por el Director. Corrección: permitir que CHISPA comience desde un objetivo, necesidad o área de interés y proponga una idea inicial.
+### Etapa 2 — JARVIS: auditoría técnica
 
-Hallazgo 4 — Severidad alta: el análisis de tres roles dentro de un único modelo podría confundirse con tres agentes independientes. Corrección: exigir declaración transparente de si se usaron sesiones/modelos separados o perspectivas simuladas.
+**Hallazgo alto — activación sin ejecución.** LUCAS v1.0 describía el procedimiento, pero no precisaba qué hacer cuando «Activá LUCAS» y la tarea aparecían en el mismo mensaje. Esto permitía confirmar la carga y luego pasar a una explicación sobre prompting sin entregar el prompt. Corrección: procesar la tarea en el mismo turno; si no hay tarea adjunta, confirmar y esperar.
 
-Hallazgo 5 — Severidad media: las actualizaciones documentales podían dejar referencias obsoletas en un perfil que no se había revisado al renombrar el protocolo de prompts. Impacto: JARVIS podía dirigir a un archivo eliminado y describir LUCAS como un protocolo pendiente. Corrección aplicada: se actualizó PERSONALITIES/JARVIS.md para remitir exclusivamente a PROTOCOLS/LUCAS.md y se añadió una regla de cierre de hallazgos y consistencia documental a BASE_PERSONALITY.md.
+**Hallazgo alto — falta de prioridad del entregable.** La explicación metodológica podía desplazar al prompt final. Corrección: entregar primero el prompt completo listo para copiar.
 
-## Etapa 3 — ALMA: refutación e integración
-- La iteración CHISPA ↔ JARVIS mejora la propuesta, pero no reemplaza la tercera mirada crítica. ALMA debe llegar después de que ambos hayan estabilizado una versión suficientemente madura.
-- ALMA debe poder devolver un hallazgo material al ciclo, pero no reiniciar el proceso por objeciones menores o preferencias estilísticas.
-- El cierre debe basarse en convergencia razonable, evidencia suficiente o bloqueo explícito; no en una cantidad arbitraria de rondas.
-- La creatividad de CHISPA no puede presentarse como investigación ya verificada. JARVIS debe comprobar las afirmaciones técnicas relevantes antes de considerarlas restricciones reales.
-- El Director debe recibir una recomendación y los puntos que requieren su decisión, no una transcripción interminable de debates.
+**Hallazgo medio — estructura excesivamente genérica.** Una plantilla fija puede empeorar tareas simples o creativas. Corrección: usar una estructura orientativa y seleccionar solo los componentes necesarios.
 
-## Corrección adicional de proceso
-La detección de un defecto corregible dentro del alcance no debe terminar en una mera observación. La IA responsable debe corregirlo, verificar la corrección y actualizar las pruebas o reglas que eviten su repetición. Solo debe dejarlo pendiente cuando exista un bloqueo real, falta de acceso o necesidad de autorización.
+**Hallazgo medio — preguntas y formularios innecesarios.** La búsqueda de preferencias podía detener el avance por detalles no esenciales. Corrección: asumir razonablemente y preguntar solo por datos indispensables.
 
-## Resultado de pruebas
-- Separación entre base común, perfiles y protocolos: aprobado por revisión documental.
-- Diferenciación funcional de ALMA, JARVIS y CHISPA: aprobado por revisión documental.
-- Separación del protocolo de prompts: aprobado; LUCAS es independiente y JARVIS ya no contiene una ruta al protocolo retirado.
-- Referencia en PERSONALITIES/JARVIS.md: corregida; la nueva ruta PROTOCOLS/LUCAS.md está definida en el índice y catálogo.
-- Regla de responsabilidad de cierre: incorporada a BASE_PERSONALITY.md, JARVIS y pruebas de aceptación.
-- Flujo iterativo CHISPA ↔ JARVIS y dictamen ALMA: aprobado tras correcciones documentales.
-- Transparencia sobre agentes simulados frente a independientes: aprobado por revisión documental.
-- Pruebas reales de activación en una conversación nueva y ejecución con tres modelos independientes: pendientes; dependen de la plataforma y no quedan demostradas por este informe.
+**Hallazgo medio — sintaxis insuficientemente especificada.** «Claridad» era un criterio demasiado general. Corrección: explicitar verbos concretos, referentes inequívocos, orden lógico, párrafos breves y separación entre instrucciones y materiales.
 
-## Dictamen
-La inconsistencia identificada fue corregida en la rama de trabajo y se añadieron reglas y pruebas para prevenir la repetición. Se verificó el contenido de los archivos modificados y la referencia vigente a LUCAS. No se afirma una búsqueda exhaustiva automatizada de todas las referencias del repositorio ni se declara CI ejecutada. La implementación sigue siendo una biblioteca de personalidades y un protocolo que ChatGPT puede ejecutar como tres pasadas diferenciadas; la independencia externa requiere integrar modelos/agentes separados en una etapa posterior.
+### Etapa 3 — ALMA: refutación e integración
+
+- La creatividad no debe convertir LUCAS en un generador de prompts extensos por defecto.
+- La precisión sintáctica no debe confundirse con una plantilla fija ni con el uso decorativo de Markdown.
+- La libertad del modelo destinatario debe conservarse en tareas abiertas; la dirección detallada se reserva para requisitos técnicos, sensibles o verificables.
+- LUCAS no debe ejecutar la tarea subyacente salvo que el Director lo solicite expresamente.
+- La activación sola, sin tarea, debe seguir siendo válida y no debe provocar la invención de un pedido.
+- La solución debe separar claramente el prompt, la explicación opcional y cualquier ejecución adicional.
+
+## Cambios documentales realizados
+
+- PROTOCOLS/LUCAS.md: reemplazado por versión 2.0 adaptativa.
+- ADAPTERS/CHATGPT.md: aclarada la ejecución en el mismo turno y la prioridad del prompt final.
+- PROTOCOLS/README.md: actualizado el alcance del protocolo.
+- QUALITY/ACCEPTANCE_TESTS.md: ampliadas las pruebas de LUCAS.
+- HISTORY/CHANGELOG.md: registrado el cambio y su estado.
+
+## Verificación realizada
+
+- Se leyeron los documentos base, perfiles y protocolos utilizados para esta revisión.
+- Se prepararon los cambios en una rama de trabajo, no en main.
+- Se verificaron las respuestas de escritura devueltas por GitHub para cada archivo modificado.
+- La revisión de contenido de los archivos actualizados debe completarse leyendo nuevamente las versiones de la rama.
+- No se afirma ejecución de CI, pruebas automáticas ni validación en una conversación nueva.
+
+## Dictamen provisional
+
+LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de una tarea debe producir el entregable, no una descripción de la metodología. La versión también evita la rigidez de una plantilla universal y agrega controles concretos de sintaxis, legibilidad, fidelidad y calidad. La validación funcional completa queda pendiente de pruebas de aceptación en uso real y de la revisión del Director.
