@@ -50,11 +50,12 @@ Las etapas CHISPA, JARVIS y ALMA se ejecutaron como perspectivas diferenciadas d
 ## Verificación realizada
 
 - Se leyeron los documentos base, perfiles y protocolos utilizados para esta revisión.
-- Se prepararon los cambios en una rama de trabajo, no en main.
-- Se verificaron las respuestas de escritura devueltas por GitHub para cada archivo modificado.
-- La revisión de contenido de los archivos actualizados debe completarse leyendo nuevamente las versiones de la rama.
-- No se afirma ejecución de CI, pruebas automáticas ni validación en una conversación nueva.
+- Los seis archivos afectados se volvieron a recuperar desde GitHub después de escribirlos; las seis lecturas devolvieron contenido y SHA de blob.
+- Se comprobaron en los archivos recuperados las referencias a LUCAS y los criterios centrales: ejecución en el mismo turno, prioridad del prompt final y estructura no rígida.
+- Se verificó que los cambios quedaron en la rama feature/parallel-personalities-triple-review-v1.
+- La revisión fue documental/manual. No se ejecutó un runner de pruebas ni CI; tampoco se probó todavía en una conversación nueva.
+- No se hizo una búsqueda exhaustiva automatizada de todas las referencias del repositorio.
 
 ## Dictamen provisional
 
-LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de una tarea debe producir el entregable, no una descripción de la metodología. La versión también evita la rigidez de una plantilla universal y agrega controles concretos de sintaxis, legibilidad, fidelidad y calidad. La validación funcional completa queda pendiente de pruebas de aceptación en uso real y de la revisión del Director.
+LUCAS v2.0 aborda la falla de proceso detectada: una invocación acompañada de una tarea debe producir el entregable, no una descripción de la metodología. La versión también evita la rigidez de una plantilla universal y agrega controles concretos de sintaxis, legibilidad, fidelidad y calidad. La revisión documental de los seis archivos modificados está completada. La validación funcional en uso real, CI y aprobación del Director siguen pendientes.
