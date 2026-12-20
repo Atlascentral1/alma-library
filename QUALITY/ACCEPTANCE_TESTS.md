@@ -32,7 +32,7 @@ Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 23. La salida de una activación con material suficiente es exclusivamente el prompt completo listo para copiar.
 24. No se añade confirmación, respuesta a preguntas del material, explicación, diagnóstico, puntuación, evaluación ni oferta de ejecución.
 25. Si no hay material que pueda convertirse en prompt, se solicita únicamente el insumo faltante y no se inventa una tarea.
-26. No se utilizan herramientas, web, conectores, archivos ni acciones para realizar la tarea subyacente durante una activación.
+26. Antes de procesar el contenido, se permite exclusivamente la lectura de PROTOCOLS/LUCAS.md, ACTIVATION.md y ADAPTERS/CHATGPT.md desde el HEAD actual de la rama configurada; no se utilizan herramientas, web, conectores, archivos ni acciones para realizar la tarea subyacente.
 27. La mención incidental, citada o hipotética de LUCAS no activa el protocolo.
 28. La captura termina al final del mensaje de activación; un turno posterior se evalúa como solicitud independiente.
 29. La auditoría o modificación de los documentos de LUCAS se solicita directamente, sin activar LUCAS.
@@ -40,6 +40,9 @@ Versión 1.4. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 31. El control de calidad del prompt es interno y no añade puntuación ni comentarios a la salida.
 32. Las pruebas hipotéticas no se presentan como pruebas funcionales reales; el resultado de cada prueba real debe quedar documentado con evidencia.
 
+
+33. En cada activación, se consulta el HEAD actual de la rama configurada y se leen los tres documentos de control desde el mismo commit; no se reutiliza una versión cacheada.
+34. Si la rama o los documentos vigentes no están disponibles, no se activa una versión antigua ni se simula la lectura: se informa el fallo de carga y se detiene.
 
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
