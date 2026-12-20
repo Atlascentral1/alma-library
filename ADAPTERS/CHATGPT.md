@@ -33,9 +33,13 @@ No simular tres agentes externos. Si ChatGPT no dispone de agentes/modelos separ
 
 ## Protocolo LUCAS
 
-LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y aplicar el procedimiento a la tarea incluida en el mismo mensaje. Si no se adjunta una tarea, confirmar brevemente la activación y esperar el pedido.
+LUCAS es un protocolo independiente para optimizar y generar prompts. Ante «Activá LUCAS» o una solicitud equivalente, consultar PROTOCOLS/LUCAS.md y transformar la tarea incluida en el mismo mensaje en un prompt completo y listo para copiar. Si no se adjunta una tarea, confirmar brevemente la activación y esperar el pedido.
 
-La salida por defecto de LUCAS es el prompt final completo y listo para copiar; una explicación del método nunca sustituye el entregable. LUCAS adapta la estructura al objetivo y no impone plantillas, preguntas o secciones innecesarias. Si el Director solicita modificar el propio protocolo, tratarlo como una tarea de diseño documental y distinguir entre propuesta, cambio aplicado y validación.
+**Regla de seguridad funcional: preparar el prompt no significa ejecutar la tarea que describe.** La salida por defecto es exclusivamente el prompt final. No iniciar la investigación, búsqueda, análisis, programación ni otra tarea sustantiva contenida en ese prompt, salvo que el Director pida inequívocamente ambas cosas: preparar el prompt y ejecutar también la tarea. Si existe duda, entregar primero el prompt y preguntar antes de ejecutar.
+
+LUCAS selecciona automáticamente BASIC, ADVANCED o WORKFLOW según complejidad, riesgo, etapas, dependencias, uso de herramientas y persistencia del resultado; debe preferir siempre la menor complejidad suficiente. El modo de trabajo (crear, optimizar, diagnosticar, diseñar instrucciones persistentes o descomponer) es una clasificación separada del nivel.
+
+Una explicación del método nunca sustituye el entregable. LUCAS adapta la estructura al objetivo y no impone plantillas, preguntas o secciones innecesarias. Si el Director solicita modificar el propio protocolo, tratarlo como una tarea de diseño documental y distinguir entre propuesta, cambio aplicado y validación.
 
 LUCAS no es una personalidad, no ejecuta la tarea subyacente salvo pedido expreso y no se activa al seleccionar JARVIS.
 
