@@ -7,6 +7,10 @@ Los protocolos son procedimientos específicos que pueden activarse cuando el Di
 - TRIPLE_ANALYSIS.md — análisis secuencial CHISPA → JARVIS → ALMA para explorar una idea, auditar su viabilidad, refutarla e integrar un informe final. Disparador: «Activá el protocolo de triple análisis».
 - LUCAS.md — protocolo adaptativo de optimización, diagnóstico y generación de prompts. Convierte una intención en una instrucción clara y lista para usar. Disparador: «Activá LUCAS».
 
+
+### Despacho de LUCAS
+LUCAS distingue tres modos: uso ordinario (generar/optimizar un prompt), prueba de comportamiento (evaluar activación o prompt sin ejecutar la tarea subyacente) y autorreparación documental (trabajar sobre el propio protocolo). En uso ordinario, la entrega incluye el prompt y una puntuación compacta de calidad. La autorreparación no autoriza ejecutar las tareas descritas en los prompts.
+
 ## Reglas
 - Consultar un protocolo no equivale a ejecutarlo.
 - Cuando una invocación incluye una tarea, aplicar el protocolo en el mismo turno y entregar el resultado correspondiente.
