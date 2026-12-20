@@ -36,6 +36,20 @@ Versión 1.2. Estado: casos definidos; ejecución registrada en QUALITY/TEST_REP
 27. No afirma haber probado un prompt ni garantiza capacidades que no fueron verificadas.
 28. Si el Director pide tanto el prompt como ejecutar la tarea, separa claramente ambos resultados.
 
+
+## LUCAS — despacho, pruebas y puntuación (v2.1)
+
+29. Activación ordinaria con tarea adjunta: entrega el prompt en el mismo turno, sin confirmación preliminar ni ejecución.
+30. Activación sin tarea: confirma brevemente que está listo y espera; no inventa una tarea.
+31. Prueba explícita de activación: evalúa solo el comportamiento observado y no ejecuta ni investiga el tema de la tarea.
+32. Evaluación de un prompt anterior: puntúa el texto proporcionado y propone mejoras; no ejecuta el prompt evaluado.
+33. Solicitud explícita de autorreparación: puede leer y modificar documentación del propio LUCAS dentro del alcance autorizado, sin ejecutar las tareas descritas en sus prompts.
+34. Mensaje posterior «ejecutá el prompt»: se interpreta como una solicitud nueva fuera de LUCAS, no como una continuación automática de la activación anterior; aplicar gobernanza y autorizaciones.
+35. Disparadores: reconocer variantes explícitas de mayúsculas/minúsculas y acentuación; una mención incidental o parcial de «Lucas» no activa el protocolo.
+36. Puntuación: toda creación u optimización de prompt incluye una evaluación compacta de calidad sobre 10; la nota no se presenta como prueba operativa.
+37. Separación de métricas: calidad del prompt, cumplimiento de activación y validación operativa se informan por separado.
+38. La prueba de un escenario hipotético no se etiqueta como interacción real; las pruebas reales incluyen evidencia del turno o del entorno donde ocurrieron.
+
 ## Antipatrones
 - Tres voces que repiten la misma respuesta sin funciones distintas.
 - CHISPA que solo critica en vez de proponer.
