@@ -183,3 +183,5 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se completó el hueco del caso 113 y se agregaron casos 115–128 para selección, precedencia y regresión.
 - La batería se recorrió mediante simulaciones razonadas dentro de un único modelo; no equivale a agentes independientes, pruebas automatizadas, CI ni validación en una conversación nueva.
 - Estado: cambios documentales preparados en la rama redesign/personality-operating-model-v2; lectura cruzada posterior requerida. No se modifica main, no se abre PR ni se fusiona.
+
+- Desviación de proceso: esta corrección produjo 13 commits secuenciales porque no se obtuvo el tree del HEAD previo antes de comenzar las escrituras individuales. No se reescribió el historial. En la próxima intervención multiarchivo, obtener primero HEAD/tree y preferir un commit atómico mediante Git Data API cuando esté disponible.
