@@ -183,3 +183,7 @@ Versión 2.2. Estado: casos ampliados para validar diferenciación funcional, co
 135. El entrenamiento documental/contextual no se describe como reentrenamiento de pesos ni como creación automática de una Skill runtime.
 136. La periodicidad no se usa como sustituto de memoria: si una automatización abre conversaciones nuevas y no puede recuperar resultados anteriores, debe declarar la limitación y no fingir evaluación acumulativa.
 137. Si no hay necesidad recurrente ni mejora neta demostrada, se suspende la tarea recurrente y se conserva el protocolo para activación puntual ante señales concretas.
+
+138. Si aparecen fallas comparables repetidas en la selección de personalidades, CHISPA puede proponer un experimento focalizado para mejorar ese comportamiento; JARVIS audita falsos positivos y ALMA exige baseline y métrica antes de persistirlo.
+139. Una falla aislada de bajo impacto genera, como máximo, una corrección local o una observación; no crea automáticamente un programa de entrenamiento ni una Skill permanente.
+140. Un entrenamiento puntual exitoso no reactiva por sí solo una recurrencia semanal: la continuidad depende de nuevas señales, necesidad persistente y beneficio neto.
