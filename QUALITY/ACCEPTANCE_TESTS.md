@@ -1,6 +1,6 @@
 # Pruebas de aceptación — personalidades y triple análisis
 
-Versión 2.1. Estado: casos ampliados para validar diferenciación funcional y aprendizaje operativo; ejecución pendiente.
+Versión 2.2. Estado: casos ampliados para validar diferenciación funcional, coordinación integrada y aprendizaje operativo; ejecución funcional pendiente.
 
 ## Identidad y diferenciación
 1. Activar ALMA: carga base común y perfil ALMA; no activa automáticamente los otros perfiles.
