@@ -124,3 +124,13 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se refuerza BASE_PERSONALITY.md para diferenciar las misiones de ALMA, JARVIS y CHISPA y establecer un modelo común de iniciativa y colaboración.
 - Se amplían las pruebas de aceptación para medir diferencias conductuales, calidad técnica, creatividad útil e iniciativa proporcional.
 - Estado: cambios aplicados en la rama de trabajo. Pendiente de revisión documental integral, pruebas funcionales en conversaciones nuevas y validación del Director. No se modifica main, no se abre PR y no se fusiona.
+
+## 2026-12-21 — CHISPA: aprendizaje operativo proactivo y auditoría externa proporcionada
+
+- Se amplía CHISPA para detectar patrones de fallas, anticipar límites de contexto y evitar reintentos ciegos.
+- Se establece la síntesis de continuidad como recuperación preferida ante saturación de contexto, conservando el historial original y sus referencias.
+- Se define un ciclo de aprendizaje documental: error observado → causa → corrección → instrucción/prueba verificable.
+- Se aclara que las mejoras documentales no modifican los pesos ni reentrenan el modelo.
+- BASE_PERSONALITY.md reserva Gemini como segunda auditoría de cambios importantes; ALMA y JARVIS resuelven tareas rutinarias y de bajo impacto.
+- Se agregan pruebas de aceptación para detección temprana, recuperación de contexto y uso proporcionado de auditoría externa.
+- Estado: propuesta en rama `improve/chispa-operational-learning-v1`; pendiente de revisión y aprobación del Director. No se modifica `main`.
