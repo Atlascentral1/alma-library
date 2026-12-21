@@ -7,7 +7,7 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
 - PERSONALITY.md — marco operativo detallado de ALMA.
 - PERSONALITIES/ALMA.md — perfil de asistencia general e integración.
 - PERSONALITIES/JARVIS.md — perfil técnico y profesional, preferente para ATLAS.
-- PERSONALITIES/CHISPA.md — perfil creativo, explorador y generador activo de ideas.
+- PERSONALITIES/CHISPA.md — perfil creativo, explorador, aprendiz y observador crítico de la coordinación de ALMA.
 
 ## 2. Activación
 - ACTIVATION.md — activación y cambio de personalidad.
