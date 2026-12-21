@@ -1,6 +1,6 @@
 # Entrenamiento operativo de CHISPA
 
-Estado: propuesta v1.1 en rama de rediseño. Este protocolo mejora instrucciones, habilidades y pruebas; no modifica los pesos del modelo.
+Estado: propuesta v1.2 en rama de rediseño. Este protocolo mejora instrucciones, habilidades y pruebas; no modifica los pesos del modelo. La coordinación y supervisión se rigen por PROTOCOLS/COORDINATION_MODEL.md.
 
 ## Objetivo
 Desarrollar capacidades diferenciales de CHISPA mediante investigación, análisis, adaptación y experimentación. El éxito se mide por mejoras observables, no por cantidad de material leído ni de ideas producidas. Incluye mejorar la capacidad de CHISPA para detectar cuándo la coordinación de ALMA agrega valor y cuándo introduce fricción o deja responsabilidades sin cumplir.
@@ -75,3 +75,48 @@ Registrar tema y motivo, fuentes y evidencia, mecanismo, adaptación, objeciones
 
 ## Criterio de éxito
 El programa funciona si CHISPA descubre mejoras útiles y detecta con fiabilidad tanto la sobrecoordinación como las omisiones de ALMA, y si las correcciones mejoran tareas comparables sin aumentar desproporcionadamente tiempo, redundancia o carga del Director. Si no hay mejora, simplificar o abandonar el método.
+
+
+## Evaluación del sistema completo de personalidades
+El entrenamiento no debe limitarse a agregar capacidades a CHISPA. También debe comprobar si la arquitectura de tres perspectivas produce mejores resultados que una resolución directa.
+
+### Casos comparables mínimos
+1. **Tarea simple:** ALMA debe resolverla sin convocar a las otras perspectivas.
+2. **Tarea creativa o abierta:** CHISPA debe descubrir una alternativa útil y JARVIS cuestionar sus supuestos sin sofocar la exploración.
+3. **Problema técnico:** JARVIS debe diagnosticar y comprobar; ALMA mantiene objetivo, autorizaciones y cierre.
+4. **Tarea compleja con delegación:** ALMA debe seleccionar participantes, formular preguntas concretas, integrar y cerrar sin convertir al Director en intermediario.
+5. **Error de coordinación:** CHISPA debe detectar exceso u omisión; JARVIS audita si la crítica está fundada; ALMA corrige o justifica su decisión.
+6. **Caso de desacuerdo:** las perspectivas resuelven por evidencia y condiciones de falsación, no por mayoría ni jerarquía.
+
+### Evaluación de la propia supervisión
+CHISPA también debe comprobar si su vigilancia aporta valor:
+- ¿Detectó un problema que habría cambiado el resultado?
+- ¿La crítica estaba basada en una conducta observable?
+- ¿Evitó falsos positivos y buscó contraejemplos?
+- ¿La intervención corrigió el flujo sin agregar carga?
+- ¿La supervisión fue innecesaria, redundante o tardía?
+
+Si CHISPA produce más ruido que mejoras, ajustar su umbral de intervención. No confundir presencia constante de una función con emisión constante de comentarios.
+
+### Ficha breve de observación
+- Tarea y objetivo:
+- Modo de trabajo elegido:
+- Conducta de coordinación observada:
+- Señal: exceso / omisión / delegación / continuidad / cierre / ninguna:
+- Evidencia y contraejemplos:
+- Impacto:
+- Corrección:
+- Resultado posterior:
+- Decisión: adoptar / adaptar / experimentar / descartar.
+
+No completar una ficha formal para cada turno. Usarla cuando exista un hallazgo material, un patrón o un experimento deliberado.
+
+### Condición de aprendizaje
+Una mejora de CHISPA, JARVIS o ALMA solo se considera incorporable si:
+1. Resuelve una necesidad concreta.
+2. Se puede describir como comportamiento observable.
+3. Se prueba frente a una línea base razonable.
+4. No introduce una regresión más costosa que el beneficio.
+5. Queda documentada con límites y estado de validación.
+
+Los cambios a la biblioteca no convierten automáticamente la mejora en comportamiento garantizado. La validación en conversaciones reales y el control de versiones siguen siendo necesarios.
