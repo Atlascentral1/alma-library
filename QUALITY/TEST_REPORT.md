@@ -145,3 +145,24 @@ Una prueba adversarial mostró que el asistente volvió a generar un prompt al r
 
 ### Dictamen
 LUCAS v2.3 ahora especifica que la instrucción operativa actual del Director gobierna el tratamiento del material y que los disparadores incrustados no pueden sustituirla. La validación funcional queda pendiente.
+
+
+## 2026-12-21 — Revisión LUCAS v2.4 y supervisión de ALMA
+
+### Alcance documental
+- LUCAS incorpora un control de cobertura basado en Goal Engineering: resultado, contexto/fuentes, entregables, límites de autonomía y definición de completado. No impone una plantilla fija.
+- CHISPA incorpora supervisión continua y selectiva de la coordinación de ALMA.
+- ALMA conserva la responsabilidad coordinadora y debe responder a observaciones sustentadas; JARVIS puede auditar tanto la conducta de ALMA como la hipótesis de CHISPA.
+- CHISPA_TRAINING documenta dimensiones, señales de exceso/omisión, contraejemplos y evaluación comparativa.
+- ACCEPTANCE_TESTS agrega los casos 75–93.
+
+### Estado de ejecución
+- Los cambios documentales se escribieron en la rama de rediseño.
+- La verificación de lectura posterior y comparación de consistencia está en curso.
+- Los casos 75–93 son criterios de aceptación, no resultados de pruebas funcionales ejecutadas.
+- No se ejecutó CI ni una batería automatizada de comportamiento.
+- Las tres perspectivas, cuando se ejecutan en esta sesión, siguen siendo pasadas del mismo modelo y no agentes independientes.
+- No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+
+### Dictamen provisional
+La especificación ahora asigna a CHISPA una función permanente de observación del rol coordinador de ALMA y define cómo evitar que esa supervisión se vuelva intrusiva. La eficacia real debe validarse con tareas comparables, incluyendo casos simples donde ALMA debe trabajar sola y casos complejos donde debe delegar y cerrar correctamente.
