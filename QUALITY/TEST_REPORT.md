@@ -230,3 +230,6 @@ Se diseñaron y recorrieron ocho escenarios basados en consultas y proyectos hab
 
 ### Límites y estado
 Estas simulaciones permiten detectar ambigüedades de diseño y comprobar que las reglas escritas producen una selección coherente al aplicarlas manualmente. No prueban que ChatGPT vaya a obedecerlas de forma consistente en conversaciones independientes. No se ejecutó una suite automatizada ni CI. No se obtuvo auditoría externa de Gemini en esta intervención. La lectura cruzada posterior y el registro final de los commits quedan como verificaciones de cierre.
+
+### Desviación del proceso de escritura
+La corrección se aplicó mediante 13 commits secuenciales de actualización de archivos. El conector permitió actualizar archivos individualmente, pero no expuso de forma directa el HEAD/tree previo de la rama para construir el commit multiarchivo atómico antes de iniciar. No se reescribió el historial para ocultar la secuencia. Esto deja una desviación respecto de la preferencia por commits atómicos; en el próximo cambio coordinado se debe obtener primero el SHA de HEAD y su tree, y usar creación de blobs/tree/commit en una sola operación si el acceso lo permite.
