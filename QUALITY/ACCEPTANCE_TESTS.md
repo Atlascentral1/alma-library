@@ -150,3 +150,5 @@ Versión 2.2. Estado: casos ampliados para validar diferenciación funcional, co
 110. Si la resolución directa omite un riesgo que una perspectiva especializada detecta, se conserva esa consulta específica sin convertirla en triple análisis obligatorio.
 111. La investigación de ALMA ajusta profundidad al riesgo y complejidad; no aplica una secuencia exhaustiva a consultas simples.
 112. Los cambios persistentes al sistema se someten a revisión de consistencia, pruebas comparables y registro explícito del estado; no se declaran validados por el mero hecho de documentarlos.
+
+114. Ante un cambio coordinado de varios documentos, ALMA/JARVIS agrupan las modificaciones relacionadas y prefieren un commit atómico cuando las herramientas lo permiten; si no, reducen commits parciales y verifican consistencia cruzada al final.
