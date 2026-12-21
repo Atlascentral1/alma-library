@@ -233,3 +233,57 @@ Estas simulaciones permiten detectar ambigüedades de diseño y comprobar que la
 
 ### Desviación del proceso de escritura
 La corrección se aplicó mediante 13 commits secuenciales de actualización de archivos. El conector permitió actualizar archivos individualmente, pero no expuso de forma directa el HEAD/tree previo de la rama para construir el commit multiarchivo atómico antes de iniciar. No se reescribió el historial para ocultar la secuencia. Esto deja una desviación respecto de la preferencia por commits atómicos; en el próximo cambio coordinado se debe obtener primero el SHA de HEAD y su tree, y usar creación de blobs/tree/commit en una sola operación si el acceso lo permite.
+
+
+## 2026-12-21 — Evaluación del entrenamiento CHISPA y simulaciones de regresión
+
+### Pregunta de decisión
+¿Se justifica una tarea semanal de entrenamiento de CHISPA o conviene conservar el protocolo como mecanismo activado por necesidad?
+
+### Evidencia de la automatización
+- La tarea «Entrenamiento semanal CHISPA» existía y estaba habilitada para los martes a las 08:00 (America/Argentina/Buenos_Aires).
+- El registro consultado muestra cero ejecuciones; no hay resultados, métricas ni habilidades producidas por esa automatización.
+- La tarea abre un chat nuevo en cada ejecución. Su prompt reconoce que no hay memoria persistente garantizada, pero aun así pedía elegir un tema e investigar en cada sesión. Esa instrucción podía forzar actividad aun sin una necesidad nueva.
+- Por tanto, la existencia de la tarea demuestra que se programó, no que haya producido entrenamiento o mejora.
+
+### Argumento a favor
+Un ciclo de aprendizaje puede ser valioso cuando hay una brecha concreta: permite investigar una técnica, adaptarla, someterla a JARVIS, compararla con una línea base y decidir si merece persistirse. La supervisión de CHISPA también puede detectar patrones reales de sobrecoordinación u omisión de ALMA.
+
+### Argumento en contra
+No había una necesidad semanal demostrada; la automatización imponía investigación genérica por calendario, carecía de ejecuciones previas para comparación acumulativa y no existía un catálogo runtime de Skills demostrado. El trabajo documental tampoco modifica pesos del modelo. Sin un disparador y una métrica, el ciclo corre el riesgo de producir informes e ideas sin mejora neta.
+
+### Veredicto
+**No se justifica mantener el entrenamiento como tarea semanal obligatoria.** Se conserva el protocolo como capacidad bajo demanda, activada por errores recurrentes, brechas observables, oportunidades concretas, cambios materiales o solicitud del Director. La automatización semanal fue pausada. Esto no descarta el aprendizaje de CHISPA; elimina la obligación artificial de investigar cada semana.
+
+### Simulaciones comparativas
+Se recorrieron ocho casos, comparando una línea base de respuesta directa con la selección corregida. Los roles son perspectivas simuladas del mismo modelo, no agentes independientes.
+
+| Caso | Línea base / riesgo anterior | Selección corregida | Resultado de simulación |
+|---|---|---|---|
+| Consulta simple («¿cuántos minutos son 2 h 30?») | La coordinación podía añadir etapas sin cambiar la respuesta. | ALMA sola; respuesta 150 minutos. | Pasa: no hay convocatoria superflua. |
+| Diagnóstico técnico de Termux con proceso activo y traceback | La regla antigua de test 65 podía convocar CHISPA primero. | JARVIS solo para reconstruir evidencia, logs, entorno y causa; ALMA integra. | Pasa: selección técnica focalizada. |
+| Explorar alternativas para evitar truncamiento de bloques en Termux | Una respuesta directa podía limitarse a repetir «dividir el texto». | CHISPA sola propone alternativas y experimento pequeño; JARVIS queda fuera hasta implementación. | Pasa: creatividad focalizada, sin triple análisis. |
+| Diseñar canal de propuestas Gemini↔ATLAS | Una propuesta creativa sin auditoría podía omitir controles. | CHISPA propone; JARVIS audita seguridad, idempotencia y aprobaciones; ALMA integra. | Pasa: colaboración dirigida C, no modo D. |
+| «Si lo considerás necesario, consultá a alguien» ante fallo técnico | Riesgo de interpretar autorización condicional como triple análisis. | ALMA decide JARVIS solo; no convoca CHISPA por formalidad. | Pasa: autorización condicional no equivale a triple. |
+| «Pasá esta propuesta por los tres» | Riesgo de no respetar una invocación explícita. | CHISPA → JARVIS → ALMA. | Pasa: modo D explícito. |
+| «¿Hace falta entrenar CHISPA todas las semanas?» sin señal nueva | La automatización anterior ordenaba elegir tema e investigar cada semana. | ALMA evalúa necesidad; JARVIS cuestiona costo/continuidad; CHISPA solo explora una brecha concreta si aparece. Sin señal: no_update. | Pasa: no se inventa una necesidad ni una habilidad. |
+| Corrección de una regla contradictoria en la biblioteca | El caso 65 aún decía que CHISPA debía ser primera ante todo error no trivial, contradiciendo el modelo selectivo y el caso 117. | Se reemplaza test 65 por selección según naturaleza del problema y se añaden pruebas 129–137. | Pasa documentalmente tras corrección; requiere ejecución futura en conversación nueva. |
+
+### Resultado de las simulaciones
+- 8/8 escenarios tienen una ruta de selección coherente con el modelo corregido.
+- 0/8 requieren convocar automáticamente a las tres personalidades.
+- El caso explícito de triple análisis sí activa las tres.
+- Se detectó y corrigió una contradicción que había sobrevivido: el caso 65 de ACCEPTANCE_TESTS seguía imponiendo CHISPA como primera perspectiva ante errores no triviales, aunque el modelo central ya había retirado esa regla.
+- El entrenamiento se justifica como herramienta bajo demanda, no como tarea semanal independiente.
+
+### Correcciones documentales aplicadas
+- PROTOCOLS/CHISPA_TRAINING.md: nuevo disparador basado en necesidad concreta; el calendario no justifica una sesión; sin señal, no_update.
+- QUALITY/ACCEPTANCE_TESTS.md: caso 65 corregido; casos 129–137 para necesidad, baseline, no_update, persistencia y límites.
+- ADAPTERS/CHATGPT.md: la tarea programada deja de ser por sí sola un disparador válido.
+- HISTORY/CHANGELOG.md: registra el motivo, el cambio y el resultado de las simulaciones.
+
+### Estado y límites
+- La automatización fue pausada; no se borró. No hubo ejecuciones previas que perder.
+- La simulación se hizo en esta sesión con perspectivas del mismo modelo. No es prueba independiente en una conversación nueva, ni CI, ni evaluación estadística.
+- No se ejecutó un catálogo de Skills porque no hay runtime de Skills de CHISPA demostrado.
+- No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
