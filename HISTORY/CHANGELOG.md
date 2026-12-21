@@ -155,4 +155,4 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - ALMA mantiene la responsabilidad de coordinar y debe considerar observaciones respaldadas por evidencia; JARVIS puede auditar tanto a ALMA como las hipótesis de CHISPA.
 - CHISPA_TRAINING incorpora dimensiones observables, contraejemplos, pruebas comparativas y criterios para no confundir supervisión con interrupción.
 - QUALITY/ACCEPTANCE_TESTS agrega casos 75–93 para LUCAS y evaluación de la coordinación.
-- Estado: cambios documentales aplicados en la rama de rediseño; verificación posterior y revisión funcional pendientes. No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+- Estado: cambios documentales aplicados y verificados mediante nueva lectura de los diez archivos afectados en la rama de rediseño. La validación funcional sigue pendiente. No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
