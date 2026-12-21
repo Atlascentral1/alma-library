@@ -202,3 +202,30 @@ Estos son escenarios de revisión y simulación razonada dentro de una sesión, 
 
 ### Dictamen
 La arquitectura documental es más coherente y ahora define responsabilidades, selección proporcional, supervisión limitada al contexto real, auditoría mutua y condiciones de cierre. La validación conductual sigue pendiente: la documentación orienta al modelo, pero no garantiza que el comportamiento se cumpla en todas las conversaciones. Antes de integrar a `main`, corresponde probar los escenarios 94–112 y obtener la revisión externa prevista para cambios materiales.
+
+
+## 2026-12-21 — Simulaciones comparativas de selección y coherencia documental
+
+### Alcance y método
+Se diseñaron y recorrieron ocho escenarios basados en consultas y proyectos habituales del Director: consulta sencilla, ideación, diagnóstico técnico de ATLAS, mejora técnico-creativa, autorización condicional para consultar personalidades, solicitud explícita de triple análisis, límite de usar solo ALMA y conflicto entre instrucciones antiguas y correcciones posteriores. Se comparó la resolución directa de ALMA con la selección proporcional definida por el modelo. Las perspectivas se simularon como pasadas diferenciadas dentro de un único modelo; no son agentes independientes, ejecuciones en una conversación nueva ni pruebas automatizadas.
+
+### Resultados
+- **Aprobado en diseño:** consulta sencilla → ALMA sola.
+- **Aprobado en diseño:** ideación abierta → CHISPA como consulta focalizada; ALMA integra.
+- **Hallazgo corregible:** error técnico concreto → JARVIS debe poder intervenir solo. La frase anterior del adaptador «CHISPA primero ante errores no triviales» podía forzar una convocatoria innecesaria. Se reemplazó por selección basada en especialidad y pregunta concreta.
+- **Aprobado en diseño:** problema mixto → colaboración dirigida CHISPA↔JARVIS, sin activar automáticamente el protocolo triple.
+- **Riesgo de ambigüedad reducido:** «si lo considerás necesario, consultá a otras personalidades» delega la selección a ALMA; no equivale a «pasá esto por los tres». Se explicitó la diferencia en activación y adaptador.
+- **Aprobado en diseño:** la solicitud inequívoca del protocolo conserva la secuencia CHISPA → JARVIS → ALMA.
+- **Hallazgo corregible:** la revisión ligera de CHISPA podía confundirse con una convocatoria visible en cada turno. Se explicitó que es una comprobación interna y normalmente silenciosa.
+- **Hallazgo documental:** faltaba el caso 113 y no existía una regla transversal suficiente para resolver contradicciones entre parches antiguos y correcciones nuevas. Se añadió precedencia documental, carga desde una única referencia y obligación de retirar/marcar reglas sustituidas.
+
+### Correcciones documentales aplicadas
+- PROTOCOLS/COORDINATION_MODEL.md: criterios concretos de selección y distinción entre revisión silenciosa y convocatoria.
+- ADAPTERS/CHATGPT.md: despacho corregido y precedencia de instrucciones/versiones.
+- ACTIVATION.md: ejemplos de disparadores explícitos y exclusión de autorizaciones condicionales como activación triple.
+- BASE_PERSONALITY.md: jerarquía documental, vigencia de HEAD, sustitución de reglas y resolución de conflictos.
+- INDEX.md: referencia a la fuente operativa común y a la regla de vigencia.
+- QUALITY/ACCEPTANCE_TESTS.md: casos 113 y 115–128.
+
+### Límites y estado
+Estas simulaciones permiten detectar ambigüedades de diseño y comprobar que las reglas escritas producen una selección coherente al aplicarlas manualmente. No prueban que ChatGPT vaya a obedecerlas de forma consistente en conversaciones independientes. No se ejecutó una suite automatizada ni CI. No se obtuvo auditoría externa de Gemini en esta intervención. La lectura cruzada posterior y el registro final de los commits quedan como verificaciones de cierre.
