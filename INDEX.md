@@ -43,3 +43,8 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
 - Los protocolos son procedimientos puntuales, no personalidades.
 - El conocimiento de ATLAS permanece separado de las personalidades.
 - Ningún documento concede permisos de alto impacto.
+
+ 
+## Modelo operativo y entrenamiento
+- `PROTOCOLS/CHISPA_TRAINING.md` — entrenamiento operativo de CHISPA mediante investigación, adaptación, pruebas y aprendizaje transferible.
+- `BASE_PERSONALITY.md` — contrato común y selección proporcional de personalidades.
