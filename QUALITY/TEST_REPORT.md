@@ -190,7 +190,8 @@ Lectura de INDEX.md, BASE_PERSONALITY.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PE
 Estos son escenarios de revisión y simulación razonada dentro de una sesión, no pruebas automatizadas ni ejecución de tres agentes independientes.
 
 ### Verificación documental
-- Se actualizaron y se recuperaron nuevamente los documentos principales desde la rama para comprobar los cambios.
+- Se recuperaron nuevamente desde la rama los 16 documentos principales (incluido el nuevo modelo de coordinación) y se comprobaron referencias, reglas de coordinación, casos de aceptación y límites de supervisión.
+- Se corrigieron referencias descriptivas que aún presentaban la igualdad de roles como si eliminara la responsabilidad funcional de ALMA.
 - Se añadieron `PROTOCOLS/COORDINATION_MODEL.md` y los casos de aceptación 94–112.
 - Las pruebas 94–112 son criterios definidos; no se ejecutaron como suite automatizada.
 - No se ejecutó CI ni una batería independiente en una conversación nueva.
