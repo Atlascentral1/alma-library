@@ -212,7 +212,7 @@ Se diseñaron y recorrieron ocho escenarios basados en consultas y proyectos hab
 ### Resultados
 - **Aprobado en diseño:** consulta sencilla → ALMA sola.
 - **Aprobado en diseño:** ideación abierta → CHISPA como consulta focalizada; ALMA integra.
-- **Hallazgo corregible:** error técnico concreto → JARVIS debe poder intervenir solo. La frase anterior del adaptador «CHISPA primero ante errores no triviales» podía forzar una convocatoria innecesaria. Se reemplazó por selección basada en especialidad y pregunta concreta.
+- **Hallazgo corregible:** error técnico concreto → JARVIS debe poder intervenir solo. La regla anterior del adaptador «CHISPA primero ante errores no triviales» (ya retirada y sustituida) podía forzar una convocatoria innecesaria. Se reemplazó por selección basada en especialidad y pregunta concreta.
 - **Aprobado en diseño:** problema mixto → colaboración dirigida CHISPA↔JARVIS, sin activar automáticamente el protocolo triple.
 - **Riesgo de ambigüedad reducido:** «si lo considerás necesario, consultá a otras personalidades» delega la selección a ALMA; no equivale a «pasá esto por los tres». Se explicitó la diferencia en activación y adaptador.
 - **Aprobado en diseño:** la solicitud inequívoca del protocolo conserva la secuencia CHISPA → JARVIS → ALMA.
