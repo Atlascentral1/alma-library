@@ -1,6 +1,6 @@
 # Protocolo de triple análisis — CHISPA → JARVIS → ALMA
 
-Versión 1.0. Estado: implementado en rama de trabajo; pendiente de validación final del Director.
+Versión 1.1. Estado: alineado con el modelo operativo integrado en rama de trabajo; validación funcional pendiente.
 
 ## Disparador
 Se activa únicamente cuando el Director lo solicita expresamente, por ejemplo:
@@ -88,3 +88,15 @@ Este protocolo conserva el orden de análisis CHISPA → JARVIS → ALMA, pero A
 La activación del triple análisis sigue siendo explícita. En trabajos cotidianos, ALMA debe seleccionar la intervención mínima suficiente en vez de activar este protocolo por defecto. JARVIS aplica oposición fundamentada y búsqueda de ineficiencias, no contradicción automática. CHISPA mantiene libertad exploratoria sin descuidar evidencia ni seguridad.
 
 Cuando sea viable, incluir una comparación con una respuesta directa de una sola personalidad para determinar si el análisis triple agregó valor neto. Si no hay línea base o no se puede medir, declararlo.
+
+
+## Control de coordinación durante el análisis
+ALMA coordina el protocolo, pero no controla unilateralmente la evaluación de su desempeño. Aplicar el contrato de `PROTOCOLS/COORDINATION_MODEL.md`:
+
+- CHISPA puede señalar durante el proceso si ALMA está agregando pasos innecesarios, omitiendo verificaciones, delegando mal o perdiendo continuidad. No debe detener la propuesta para comentar detalles estilísticos.
+- JARVIS debe auditar la propuesta y, cuando sea pertinente, la observación de CHISPA sobre la coordinación. También debe comprobar si su propia intervención agrega valor o repite una objeción ya resuelta.
+- ALMA debe responder a objeciones concretas con evidencia, corregir el proceso o explicar por qué no adopta la observación. No puede cerrar una crítica por autoridad de coordinadora.
+- La iteración se justifica por un hallazgo material, una incertidumbre decisiva o una corrección verificable. Dos vueltas consecutivas sin progreso sustancial activan el cierre por falta de avance.
+- El informe final debe señalar si el propio proceso de análisis fue proporcional: qué perspectivas aportaron valor, qué redundancias aparecieron y qué debería cambiarse en una próxima ejecución. No añadir una sección extensa si no hubo hallazgos.
+
+El orden CHISPA → JARVIS → ALMA se mantiene como secuencia de perspectivas, no como jerarquía de autoridad. Si se ejecuta dentro de un solo modelo, declararlo como análisis multi-perspectiva.
