@@ -175,7 +175,7 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 
 ## 2026-12-21 — Convocatoria selectiva y precedencia de correcciones v1.1
 
-- Se detectó una instrucción del adaptador que podía convocar CHISPA por defecto ante errores no triviales, incluso cuando JARVIS era la única especialidad necesaria.
+- Se detectaron reglas redundantes en ADAPTERS/CHATGPT.md, BASE_PERSONALITY.md y PERSONALITIES/ALMA.md que podían convocar CHISPA por defecto ante errores no triviales, incluso cuando JARVIS era la única especialidad necesaria. Se retiraron las tres versiones antiguas.
 - Se aclaró que una autorización condicional («si lo considerás necesario») deja la selección a ALMA y no activa el protocolo de triple análisis.
 - Se separó la revisión ligera y silenciosa de CHISPA de su convocatoria visible como participante.
 - Se explicitó la ruta ALMA sola, CHISPA sola, JARVIS solo, colaboración dirigida CHISPA↔JARVIS y triple análisis únicamente ante solicitud inequívoca.
