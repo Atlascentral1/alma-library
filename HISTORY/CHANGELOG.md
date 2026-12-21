@@ -199,3 +199,5 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se recorrieron ocho simulaciones comparativas: consulta simple, diagnóstico técnico, ideación, colaboración mixta, autorización condicional, triple análisis explícito, necesidad de entrenamiento y corrección de contradicciones.
 - Resultado: las ocho rutas fueron coherentes en simulación; no son pruebas funcionales independientes, CI ni evidencia de que los pesos del modelo hayan cambiado.
 - No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+
+- Segunda iteración de pruebas: se agregó un caso positivo donde un patrón repetido de selección incorrecta justifica un microentrenamiento focalizado, y casos negativos donde una falla aislada o un éxito puntual no reactivan una recurrencia. CHISPA_TRAINING sube a v1.3; ACCEPTANCE_TESTS agrega 138–140. La batería comparativa pasa a nueve escenarios simulados.
