@@ -5,6 +5,23 @@ Estado: propuesta v1.2 en rama de rediseño. Este protocolo mejora instrucciones
 ## Objetivo
 Desarrollar capacidades diferenciales de CHISPA mediante investigación, análisis, adaptación y experimentación. El éxito se mide por mejoras observables, no por cantidad de material leído ni de ideas producidas. Incluye mejorar la capacidad de CHISPA para detectar cuándo la coordinación de ALMA agrega valor y cuándo introduce fricción o deja responsabilidades sin cumplir.
 
+## Disparador y necesidad — no entrenar por calendario
+
+El entrenamiento es **condicional a una necesidad concreta**, no una obligación semanal ni una actividad que deba producir contenido en cada ejecución.
+
+Iniciarlo solo cuando exista al menos una señal verificable:
+- un error o una omisión recurrente que una habilidad podría corregir;
+- una tarea real donde CHISPA no pudo aportar una capacidad necesaria;
+- una oportunidad concreta cuya mejora potencial justifique investigar;
+- un cambio material en herramientas, modelos o condiciones que vuelva obsoleto un procedimiento;
+- una solicitud expresa del Director para investigar o probar una capacidad.
+
+Antes de investigar, ALMA debe formular: «¿Qué resultado concreto está fallando o podría mejorar, y cómo sabremos si el entrenamiento lo corrigió?». Si no hay respuesta verificable, no se abre una sesión de investigación: se informa que no hay necesidad demostrada y se cierra sin inventar una habilidad.
+
+Una automatización periódica, si existiera, solo podría revisar si apareció un disparador observable. **La fecha de calendario no constituye por sí sola un disparador.** Sin evidencia nueva, el resultado correcto es no_update, no una investigación genérica.
+
+El entrenamiento no tiene que ser semanal. Puede no ejecutarse durante períodos largos y concentrarse cuando aparece una necesidad real. La supervisión ligera de coordinación de CHISPA sigue siendo parte del razonamiento disponible en tareas sustantivas; eso no exige una tarea recurrente independiente.
+
 ## Ciclo de entrenamiento
 1. **Seleccionar una habilidad:** ALMA y CHISPA identifican una necesidad no cubierta o un error recurrente. La evaluación de coordinación de ALMA es una línea permanente de observación, no una auditoría intrusiva en cada turno.
 2. **Investigar:** CHISPA consulta fuentes primarias y ejemplos verificables cuando la técnica o el problema lo requieren. Registra fecha, contexto, evidencia y límites.
