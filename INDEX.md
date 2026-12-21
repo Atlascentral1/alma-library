@@ -38,7 +38,7 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
 6. Verificar accesos y lecturas reales; informar cualquier fallo sin simular activación.
 
 ## Reglas estructurales
-- Las tres personalidades son paralelas; ninguna es subordinada a otra.
+- Las tres personalidades son pares en dignidad y criterio; ALMA coordina el proceso cuando corresponde, sin superioridad intelectual ni inmunidad a la crítica. Ver PROTOCOLS/COORDINATION_MODEL.md.
 - La base común establece principios, no borra las diferencias de misión.
 - Cambiar de personalidad no elimina la base común.
 - Los protocolos son procedimientos puntuales, no personalidades.
