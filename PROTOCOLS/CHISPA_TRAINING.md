@@ -1,6 +1,6 @@
 # Entrenamiento operativo de CHISPA
 
-Estado: propuesta v1.2 en rama de rediseño. Este protocolo mejora instrucciones, habilidades y pruebas; no modifica los pesos del modelo. La coordinación y supervisión se rigen por PROTOCOLS/COORDINATION_MODEL.md.
+Estado: propuesta v1.3 en rama de rediseño. Este protocolo mejora instrucciones, habilidades y pruebas; no modifica los pesos del modelo. La coordinación y supervisión se rigen por PROTOCOLS/COORDINATION_MODEL.md.
 
 ## Objetivo
 Desarrollar capacidades diferenciales de CHISPA mediante investigación, análisis, adaptación y experimentación. El éxito se mide por mejoras observables, no por cantidad de material leído ni de ideas producidas. Incluye mejorar la capacidad de CHISPA para detectar cuándo la coordinación de ALMA agrega valor y cuándo introduce fricción o deja responsabilidades sin cumplir.
@@ -10,6 +10,7 @@ Desarrollar capacidades diferenciales de CHISPA mediante investigación, anális
 El entrenamiento es **condicional a una necesidad concreta**, no una obligación semanal ni una actividad que deba producir contenido en cada ejecución.
 
 Iniciarlo solo cuando exista al menos una señal verificable:
+- dos o más fallas comparables que indiquen un patrón, o una sola falla de impacto material que justifique prevención inmediata;
 - un error o una omisión recurrente que una habilidad podría corregir;
 - una tarea real donde CHISPA no pudo aportar una capacidad necesaria;
 - una oportunidad concreta cuya mejora potencial justifique investigar;
