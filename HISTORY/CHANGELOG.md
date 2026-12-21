@@ -171,3 +171,15 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se incorpora un procedimiento para agrupar cambios multi-documento y preferir commits atómicos; la auditoría detectó que la granularidad de commits de esta intervención fue excesiva y se registra como aprendizaje para el siguiente ciclo. Son criterios de aceptación pendientes de ejecución funcional, no resultados de pruebas.
 - QUALITY/TEST_REPORT registra hallazgos, correcciones y límites de validación.
 - Estado: cambios documentales aplicados y verificados mediante lectura posterior de los documentos principales en `redesign/personality-operating-model-v2`. La validación funcional y la revisión externa siguen pendientes. No se modificó `main`, no se abrió PR, no se fusionó ni se desplegó.
+
+
+## 2026-12-21 — Convocatoria selectiva y precedencia de correcciones v1.1
+
+- Se detectó una instrucción del adaptador que podía convocar CHISPA por defecto ante errores no triviales, incluso cuando JARVIS era la única especialidad necesaria.
+- Se aclaró que una autorización condicional («si lo considerás necesario») deja la selección a ALMA y no activa el protocolo de triple análisis.
+- Se separó la revisión ligera y silenciosa de CHISPA de su convocatoria visible como participante.
+- Se explicitó la ruta ALMA sola, CHISPA sola, JARVIS solo, colaboración dirigida CHISPA↔JARVIS y triple análisis únicamente ante solicitud inequívoca.
+- Se incorporó una regla transversal para cargar los documentos desde una misma referencia vigente, resolver precedencia y sustituir instrucciones antiguas en lugar de acumular parches contradictorios.
+- Se completó el hueco del caso 113 y se agregaron casos 115–128 para selección, precedencia y regresión.
+- La batería se recorrió mediante simulaciones razonadas dentro de un único modelo; no equivale a agentes independientes, pruebas automatizadas, CI ni validación en una conversación nueva.
+- Estado: cambios documentales preparados en la rama redesign/personality-operating-model-v2; lectura cruzada posterior requerida. No se modifica main, no se abre PR ni se fusiona.
