@@ -4,6 +4,8 @@ Los protocolos son procedimientos específicos que pueden activarse cuando el Di
 
 ## Disponibles
 
+- COORDINATION_MODEL.md — contrato operativo del sistema: selección proporcional de perspectivas, coordinación de ALMA, supervisión de CHISPA, auditoría de JARVIS, iteración y cierre.
+
 - TRIPLE_ANALYSIS.md — análisis secuencial CHISPA → JARVIS → ALMA para explorar una idea, auditar su viabilidad, refutarla e integrar un informe final. Disparador: «Activá el protocolo de triple análisis».
 - LUCAS.md — protocolo adaptativo de creación y optimización de prompts. Convierte una intención en una instrucción clara y lista para usar. Disparador: «Activá LUCAS».
 
