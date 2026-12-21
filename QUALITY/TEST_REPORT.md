@@ -180,7 +180,8 @@ Lectura de INDEX.md, BASE_PERSONALITY.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PE
 4. **Selección de participantes insuficientemente centralizada.** Se definieron cuatro modos: resolución directa, consulta especializada, colaboración dirigida y triple análisis explícito.
 5. **Riesgo de iteraciones improductivas.** Se fijaron criterios de progreso y cierre: detenerse cuando se resuelven hallazgos, la evidencia permite decidir o dos iteraciones consecutivas no aportan progreso.
 6. **Investigación de ALMA potencialmente sobredimensionada.** Se cambió la formulación de secuencia obligatoria exhaustiva por un estándar proporcional al riesgo, actualidad e incertidumbre.
-7. **Pruebas sin cobertura del sistema integrado.** Se agregaron los casos 94–112 para coordinación, supervisión, auditoría, continuidad, selección y cierre.
+7. **Pruebas sin cobertura del sistema integrado.** Se agregaron los casos 94–114 para coordinación, supervisión, auditoría, continuidad, selección, cierre y cambios multi-documento.
+8. **Granularidad de cambios documentales.** Esta revisión produjo aproximadamente 22 commits individuales en una sola rama para una modificación coordinada de varios archivos. Aunque cada escritura quedó registrada, la granularidad fue innecesariamente alta y elevó el riesgo de estados intermedios inconsistentes. Se incorporó una regla para preferir commits atómicos en cambios multiarchivo; no se reescribió el historial existente.
 
 ### Escenarios revisados en esta sesión
 - **Caso de coordinación compleja — auditoría de la propia biblioteca:** se detectaron contradicciones documentales, se definieron correcciones cruzadas y se actualizó la especificación en la rama. La evidencia disponible confirma escrituras y lecturas posteriores; no demuestra por sí sola que el comportamiento futuro del modelo cumpla cada regla.
@@ -192,7 +193,8 @@ Estos son escenarios de revisión y simulación razonada dentro de una sesión, 
 ### Verificación documental
 - Se recuperaron nuevamente desde la rama los 16 documentos principales (incluido el nuevo modelo de coordinación) y se comprobaron referencias, reglas de coordinación, casos de aceptación y límites de supervisión.
 - Se corrigieron referencias descriptivas que aún presentaban la igualdad de roles como si eliminara la responsabilidad funcional de ALMA.
-- Se añadieron `PROTOCOLS/COORDINATION_MODEL.md` y los casos de aceptación 94–112.
+- Se añadió `PROTOCOLS/COORDINATION_MODEL.md` y los casos de aceptación 94–114.
+- Se incorporó una regla de cambios multi-documento: preparar el conjunto completo y preferir un commit atómico cuando las herramientas lo permitan.
 - Las pruebas 94–112 son criterios definidos; no se ejecutaron como suite automatizada.
 - No se ejecutó CI ni una batería independiente en una conversación nueva.
 - No se obtuvo auditoría externa de Gemini en esta sesión.
