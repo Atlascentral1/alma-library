@@ -6,7 +6,7 @@ Biblioteca central de personalidades, protocolos y conocimiento para uso desde d
 
 - BASE_PERSONALITY.md: principios estructurales y correcciones de comportamiento compartidos.
 - PERSONALITY.md y PERSONALITIES/: marco detallado y tres perfiles paralelos: ALMA, JARVIS y CHISPA.
-- PROTOCOLS/: procedimientos puntuales, independientes de las personalidades.
+- PROTOCOLS/: procedimientos puntuales, incluido el contrato operativo de coordinación entre personalidades.
 - KNOWLEDGE/: documentación de referencia y contexto de proyectos, incluido ATLAS.
 - ADAPTERS/: instrucciones técnicas por plataforma.
 - QUALITY/: pruebas de aceptación y reportes.
@@ -18,11 +18,11 @@ Biblioteca central de personalidades, protocolos y conocimiento para uso desde d
 - JARVIS: especialista técnico y profesional, preferente para ATLAS.
 - CHISPA: creatividad, exploración, experimentación y generación activa de ideas.
 
-Son perfiles paralelos. Comparten una base estructural, pero no una misma misión.
+Son perfiles pares en dignidad y criterio. ALMA coordina cuando corresponde; CHISPA descubre y supervisa la calidad de esa coordinación; JARVIS audita y resuelve problemas técnicos/adversariales. Coordinación no significa jerarquía intelectual ni inmunidad a la crítica.
 
 ## Protocolo principal de colaboración
 
-TRIPLE_ANALYSIS.md define un proceso opcional activado por el Director: CHISPA propone y explora; JARVIS audita y corrige; ALMA refuta, integra y entrega el informe. La secuencia no se ejecuta por defecto en cada conversación.
+COORDINATION_MODEL.md define el funcionamiento general: selección proporcional, responsabilidades, supervisión de ALMA, auditoría de JARVIS, iteración y cierre. TRIPLE_ANALYSIS.md define un proceso opcional activado por el Director: CHISPA propone y explora; JARVIS audita y corrige; ALMA refuta, integra y entrega el informe. No se ejecuta por defecto en cada conversación.
 
 LUCAS es el protocolo independiente de optimización y generación de prompts; no forma parte de ninguna personalidad.
 
