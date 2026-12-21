@@ -15,6 +15,7 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
 
 ## 3. Protocolos
 - PROTOCOLS/README.md — catálogo.
+- PROTOCOLS/COORDINATION_MODEL.md — contrato operativo integrado: selección, coordinación, supervisión de ALMA, auditoría de JARVIS, iteración y cierre.
 - PROTOCOLS/TRIPLE_ANALYSIS.md — análisis puntual CHISPA → JARVIS → ALMA.
 - PROTOCOLS/LUCAS.md — protocolo independiente de optimización y generación de prompts; no es una personalidad.
 
@@ -47,4 +48,5 @@ Punto de entrada obligatorio de la biblioteca. La arquitectura separa principios
  
 ## Modelo operativo y entrenamiento
 - `PROTOCOLS/CHISPA_TRAINING.md` — entrenamiento operativo de CHISPA mediante investigación, adaptación, pruebas y aprendizaje transferible.
+- `PROTOCOLS/COORDINATION_MODEL.md` — reglas comunes de funcionamiento del sistema de personalidades.
 - `BASE_PERSONALITY.md` — contrato común y selección proporcional de personalidades.
