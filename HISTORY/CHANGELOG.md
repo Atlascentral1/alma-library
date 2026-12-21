@@ -185,3 +185,17 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Estado: cambios documentales preparados en la rama redesign/personality-operating-model-v2; lectura cruzada posterior requerida. No se modifica main, no se abre PR ni se fusiona.
 
 - Desviación de proceso: esta corrección produjo 13 commits secuenciales porque no se obtuvo el tree del HEAD previo antes de comenzar las escrituras individuales. No se reescribió el historial. En la próxima intervención multiarchivo, obtener primero HEAD/tree y preferir un commit atómico mediante Git Data API cuando esté disponible.
+
+
+## 2026-12-21 — Entrenamiento CHISPA bajo demanda y corrección de regresión
+
+- Se revisó la decisión previa: la tarea semanal se había conservado como experimento para medir mejora frente a una línea base, no porque su utilidad estuviera demostrada.
+- La automatización estaba habilitada, pero el registro mostró cero ejecuciones; por tanto no había resultados ni evidencia de aprendizaje.
+- Se identificó que el prompt obligaba a investigar un tema en cada semana aun sin una necesidad nueva, y que el modo de conversación nueva no garantizaba continuidad acumulativa.
+- Se decidió que el protocolo de entrenamiento se conserva bajo demanda, pero no se justifica una tarea semanal obligatoria. La automatización fue pausada, no eliminada.
+- PROTOCOLS/CHISPA_TRAINING.md ahora exige disparadores concretos; sin necesidad y métrica, no se inicia investigación.
+- Se corrigió el caso 65 de QUALITY/ACCEPTANCE_TESTS.md, que todavía ordenaba convocar primero a CHISPA ante errores no triviales y contradecía el despacho selectivo posterior.
+- Se agregaron casos 129–137 para disparadores, baseline, no_update, ausencia de ejecuciones, Skills runtime y pausa de recurrencias sin valor neto.
+- Se recorrieron ocho simulaciones comparativas: consulta simple, diagnóstico técnico, ideación, colaboración mixta, autorización condicional, triple análisis explícito, necesidad de entrenamiento y corrección de contradicciones.
+- Resultado: las ocho rutas fueron coherentes en simulación; no son pruebas funcionales independientes, CI ni evidencia de que los pesos del modelo hayan cambiado.
+- No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
