@@ -156,3 +156,17 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - CHISPA_TRAINING incorpora dimensiones observables, contraejemplos, pruebas comparativas y criterios para no confundir supervisión con interrupción.
 - QUALITY/ACCEPTANCE_TESTS agrega casos 75–93 para LUCAS y evaluación de la coordinación.
 - Estado: cambios documentales aplicados y verificados mediante nueva lectura de los diez archivos afectados en la rama de rediseño. La validación funcional sigue pendiente. No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+
+
+## 2026-12-21 — Modelo operativo integrado de personalidades v1.0
+
+- Se creó `PROTOCOLS/COORDINATION_MODEL.md` como contrato común de selección proporcional, coordinación, supervisión, auditoría, iteración y cierre.
+- Se aclaró que ALMA, JARVIS y CHISPA son pares en dignidad y criterio, con responsabilidades funcionales distintas; la coordinación de ALMA no implica superioridad ni inmunidad a la crítica.
+- CHISPA incorpora una revisión ligera de las intervenciones sustantivas de coordinación de ALMA y una revisión profunda ante señales materiales; no se promete monitoreo en segundo plano.
+- JARVIS amplía su auditoría al sistema completo, incluidas las hipótesis de CHISPA y su propia contribución.
+- ALMA ajusta la profundidad de investigación al riesgo y deja de tratar una secuencia exhaustiva como requisito para toda consulta.
+- TRIPLE_ANALYSIS y CHISPA_TRAINING se alinean con el modelo común y agregan condiciones de iteración, evaluación y cierre.
+- INDEX, ACTIVATION, ADAPTERS/CHATGPT, perfiles y README actualizados para evitar contradicciones.
+- QUALITY/ACCEPTANCE_TESTS agrega los casos 94–112. Son criterios de aceptación pendientes de ejecución funcional, no resultados de pruebas.
+- QUALITY/TEST_REPORT registra hallazgos, correcciones y límites de validación.
+- Estado: cambios documentales aplicados en `redesign/personality-operating-model-v2`; verificación posterior pendiente de completar. No se modificó `main`, no se abrió PR, no se fusionó ni se desplegó.
