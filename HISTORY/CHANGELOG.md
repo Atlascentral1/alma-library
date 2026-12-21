@@ -167,6 +167,7 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - ALMA ajusta la profundidad de investigación al riesgo y deja de tratar una secuencia exhaustiva como requisito para toda consulta.
 - TRIPLE_ANALYSIS y CHISPA_TRAINING se alinean con el modelo común y agregan condiciones de iteración, evaluación y cierre.
 - INDEX, ACTIVATION, ADAPTERS/CHATGPT, perfiles y README actualizados para evitar contradicciones.
-- QUALITY/ACCEPTANCE_TESTS agrega los casos 94–112. Son criterios de aceptación pendientes de ejecución funcional, no resultados de pruebas.
+- QUALITY/ACCEPTANCE_TESTS agrega los casos 94–114.
+- Se incorpora un procedimiento para agrupar cambios multi-documento y preferir commits atómicos; la auditoría detectó que la granularidad de commits de esta intervención fue excesiva y se registra como aprendizaje para el siguiente ciclo. Son criterios de aceptación pendientes de ejecución funcional, no resultados de pruebas.
 - QUALITY/TEST_REPORT registra hallazgos, correcciones y límites de validación.
-- Estado: cambios documentales aplicados y verificados mediante lectura posterior de los 16 documentos principales en `redesign/personality-operating-model-v2`. La validación funcional y la revisión externa siguen pendientes. No se modificó `main`, no se abrió PR, no se fusionó ni se desplegó.
+- Estado: cambios documentales aplicados y verificados mediante lectura posterior de los documentos principales en `redesign/personality-operating-model-v2`. La validación funcional y la revisión externa siguen pendientes. No se modificó `main`, no se abrió PR, no se fusionó ni se desplegó.
