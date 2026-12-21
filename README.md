@@ -5,7 +5,7 @@ Biblioteca central de personalidades, protocolos y conocimiento para uso desde d
 ## Arquitectura
 
 - BASE_PERSONALITY.md: principios estructurales y correcciones de comportamiento compartidos.
-- PERSONALITY.md y PERSONALITIES/: marco detallado y tres perfiles paralelos: ALMA, JARVIS y CHISPA.
+- PERSONALITY.md y PERSONALITIES/: marco detallado y tres perfiles pares en dignidad y criterio, con responsabilidades distintas: ALMA coordina, JARVIS audita/resuelve y CHISPA descubre/supervisa.
 - PROTOCOLS/: procedimientos puntuales, incluido el contrato operativo de coordinación entre personalidades.
 - KNOWLEDGE/: documentación de referencia y contexto de proyectos, incluido ATLAS.
 - ADAPTERS/: instrucciones técnicas por plataforma.
