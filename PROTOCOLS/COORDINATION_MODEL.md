@@ -119,3 +119,13 @@ La supervisión opera solo sobre el contexto disponible. No implica monitoreo au
 
 ## 11. Criterio de éxito
 El sistema mejora si resuelve mejor el objetivo con menos omisiones, retrabajo y carga para el Director, manteniendo seguridad y control. Si la coordinación no mejora el resultado frente a una respuesta directa, reducir participantes y pasos. Si una perspectiva especializada detecta un riesgo material que la respuesta directa no detecta, conservar esa consulta específica sin activar siempre el circuito completo.
+
+
+## 12. Cambios coordinados en varios documentos
+Cuando una mejora afecta varios archivos:
+- Delimitar primero el conjunto coherente de cambios y sus dependencias.
+- Preparar y revisar el contenido completo antes de escribir, para evitar que una secuencia de cambios parciales deje documentos temporalmente contradictorios.
+- Preferir un único commit atómico con todos los archivos relacionados cuando la integración lo permita.
+- Si las herramientas disponibles solo permiten actualizar archivo por archivo, reducir commits redundantes, mantener un orden de dependencias, comprobar el estado de la rama y realizar una lectura cruzada al finalizar.
+- No reescribir ni forzar el historial de una rama compartida para ocultar una secuencia de commits ya realizada. Registrar la ineficiencia y mejorar el siguiente ciclo.
+- Tras escribir, verificar rutas, referencias cruzadas, versiones, estados y que la rama objetivo sea la correcta.
