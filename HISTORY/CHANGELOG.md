@@ -145,3 +145,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - Se establece comparación con una línea base de respuesta directa para evaluar el beneficio neto del sistema de personalidades.
 - Se incorpora PROTOCOLS/CHISPA_TRAINING.md y pruebas de aceptación 63–74.
 - Estado: cambios en rama aislada `redesign/personality-operating-model-v2`; pendientes revisión integral y pruebas funcionales. No se modifica main ni se fusiona.
+
+
+## 2026-12-21 — LUCAS v2.4 y supervisión continua de la coordinación de ALMA
+
+- Se alinea LUCAS con Goal Engineering mediante cinco controles de cobertura: resultado, contexto/fuentes, entregables, límites de autonomía y definición de completado.
+- Los cinco elementos no constituyen una plantilla rígida; LUCAS conserva adaptación proporcional y libertad de método cuando el Director define el resultado.
+- CHISPA incorpora un mandato continuo, no intrusivo, para evaluar la coordinación de ALMA: sobrecoordinación, omisiones, delegación, continuidad, cierre y carga impuesta al Director.
+- ALMA mantiene la responsabilidad de coordinar y debe considerar observaciones respaldadas por evidencia; JARVIS puede auditar tanto a ALMA como las hipótesis de CHISPA.
+- CHISPA_TRAINING incorpora dimensiones observables, contraejemplos, pruebas comparativas y criterios para no confundir supervisión con interrupción.
+- QUALITY/ACCEPTANCE_TESTS agrega casos 75–93 para LUCAS y evaluación de la coordinación.
+- Estado: cambios documentales aplicados en la rama de rediseño; verificación posterior y revisión funcional pendientes. No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
