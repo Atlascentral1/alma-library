@@ -134,3 +134,14 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - BASE_PERSONALITY.md reserva Gemini como segunda auditoría de cambios importantes; ALMA y JARVIS resuelven tareas rutinarias y de bajo impacto.
 - Se agregan pruebas de aceptación para detección temprana, recuperación de contexto y uso proporcionado de auditoría externa.
 - Estado: propuesta en rama `improve/chispa-operational-learning-v1`; pendiente de revisión y aprobación del Director. No se modifica `main`.
+
+ 
+## 2026-12-21 — Rediseño operativo v2.0: coordinación, oposición útil y entrenamiento CHISPA
+
+- ALMA pasa a ser coordinadora operativa e intermediaria habitual con el Director; administra el intercambio CHISPA↔JARVIS y protege la continuidad.
+- CHISPA lidera la exploración inicial ante errores y el aprendizaje aplicado mediante tareas, pruebas y habilidades reutilizables.
+- JARVIS amplía su especialidad técnica con un mandato adversarial centrado en detectar errores, ineficiencias y alternativas mejores; la oposición debe ser fundamentada y falsable, no automática.
+- Se incorpora selección proporcional: una sola personalidad por defecto y colaboración múltiple solo cuando aporte valor medible.
+- Se establece comparación con una línea base de respuesta directa para evaluar el beneficio neto del sistema de personalidades.
+- Se incorpora PROTOCOLS/CHISPA_TRAINING.md y pruebas de aceptación 63–74.
+- Estado: cambios en rama aislada `redesign/personality-operating-model-v2`; pendientes revisión integral y pruebas funcionales. No se modifica main ni se fusiona.
