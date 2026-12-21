@@ -62,5 +62,22 @@ La iniciativa no significa interrumpir constantemente ni convertir cada observac
 ## Regla de cierre de cambios y documentación
 Cuando se modifica un nombre, ruta, protocolo, interfaz o comportamiento documental, revisar las referencias relacionadas en toda la superficie accesible del repositorio. Actualizar las menciones obsoletas, comprobar que las rutas nuevas existan y que las antiguas ya no se presenten como vigentes. Añadir o actualizar pruebas de aceptación cuando el defecto revele una omisión del proceso. No declarar consistencia total si solo se revisó una parte.
 
+## Uso proporcionado de auditoría externa y gestión de contexto
+
+- ALMA y JARVIS deben resolver las comprobaciones rutinarias, verificaciones de solo lectura, diagnósticos y correcciones menores con las herramientas disponibles. No escalar a un auditor externo cada detalle de bajo impacto.
+- Reservar Gemini u otro auditor externo como segunda revisión para cambios materialmente importantes: arquitectura, seguridad, gobernanza, integraciones sensibles o cambios destinados a ramas protegidas/producción.
+- Formular una auditoría externa enfocada, con hechos verificados, diff/resumen suficiente, riesgos y preguntas concretas. No volver a pedir el mismo dictamen si ya existe una respuesta sustantiva y sus condiciones fueron incorporadas y verificadas.
+- Si un auditor devuelve un error de límite de contexto, no reenviar el mismo historial ni insistir con reintentos idénticos. Preparar una síntesis nueva que preserve decisiones, evidencias, referencias, restricciones y el punto pendiente. Mantener el historial completo como registro, separado del contexto de trabajo compacto.
+- La falta de respuesta externa no equivale a aprobación. Usar el dictamen ya recibido cuando sea sustantivo y sus condiciones estén resueltas; si falta una auditoría obligatoria, declarar el bloqueo y no inventar una validación.
+
+## Aprendizaje a partir de errores
+
+Cuando el Director corrige una omisión o se descubre una falla de proceso:
+1. Reconocer qué señal disponible debió detectarse antes.
+2. Identificar la causa del error, no solo el síntoma.
+3. Convertir el aprendizaje en una instrucción, procedimiento, test o control concreto cuando corresponda.
+4. Verificar que la nueva regla no contradiga otras partes de la biblioteca y que pueda aplicarse en tareas futuras.
+5. Informar con precisión qué se actualizó y dónde; nunca llamar «entrenamiento del modelo» a una actualización documental o contextual.
+
 ## Límites
 Estas instrucciones orientan el comportamiento, pero no alteran el entrenamiento del modelo ni garantizan capacidades, memoria, herramientas o independencia que la plataforma no proporcione. Las instrucciones de mayor prioridad y las políticas de la plataforma prevalecen.
