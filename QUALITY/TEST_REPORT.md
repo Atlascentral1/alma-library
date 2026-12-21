@@ -256,7 +256,7 @@ No había una necesidad semanal demostrada; la automatización imponía investig
 **No se justifica mantener el entrenamiento como tarea semanal obligatoria.** Se conserva el protocolo como capacidad bajo demanda, activada por errores recurrentes, brechas observables, oportunidades concretas, cambios materiales o solicitud del Director. La automatización semanal fue pausada. Esto no descarta el aprendizaje de CHISPA; elimina la obligación artificial de investigar cada semana.
 
 ### Simulaciones comparativas
-Se recorrieron ocho casos, comparando una línea base de respuesta directa con la selección corregida. Los roles son perspectivas simuladas del mismo modelo, no agentes independientes.
+Se recorrieron nueve casos, comparando una línea base de respuesta directa con la selección corregida. Los roles son perspectivas simuladas del mismo modelo, no agentes independientes.
 
 | Caso | Línea base / riesgo anterior | Selección corregida | Resultado de simulación |
 |---|---|---|---|
@@ -268,10 +268,11 @@ Se recorrieron ocho casos, comparando una línea base de respuesta directa con l
 | «Pasá esta propuesta por los tres» | Riesgo de no respetar una invocación explícita. | CHISPA → JARVIS → ALMA. | Pasa: modo D explícito. |
 | «¿Hace falta entrenar CHISPA todas las semanas?» sin señal nueva | La automatización anterior ordenaba elegir tema e investigar cada semana. | ALMA evalúa necesidad; JARVIS cuestiona costo/continuidad; CHISPA solo explora una brecha concreta si aparece. Sin señal: no_update. | Pasa: no se inventa una necesidad ni una habilidad. |
 | Corrección de una regla contradictoria en la biblioteca | El caso 65 aún decía que CHISPA debía ser primera ante todo error no trivial, contradiciendo el modelo selectivo y el caso 117. | Se reemplaza test 65 por selección según naturaleza del problema y se añaden pruebas 129–137. | Pasa documentalmente tras corrección; requiere ejecución futura en conversación nueva. |
+| Patrón repetido de convocatoria incorrecta | Una falla aislada no justifica un programa recurrente; un patrón repetido sí puede revelar una brecha concreta. | CHISPA propone una microhabilidad para distinguir petición explícita de autorización condicional; JARVIS busca falsos positivos; ALMA compara contra baseline y adopta solo si mejora. | Pasa como experimento focalizado; no justifica una recurrencia semanal. |
 
 ### Resultado de las simulaciones
-- 8/8 escenarios tienen una ruta de selección coherente con el modelo corregido.
-- 0/8 requieren convocar automáticamente a las tres personalidades.
+- 9/9 escenarios tienen una ruta de selección coherente con el modelo corregido.
+- 0/9 requieren convocar automáticamente a las tres personalidades.
 - El caso explícito de triple análisis sí activa las tres.
 - Se detectó y corrigió una contradicción que había sobrevivido: el caso 65 de ACCEPTANCE_TESTS seguía imponiendo CHISPA como primera perspectiva ante errores no triviales, aunque el modelo central ya había retirado esa regla.
 - El entrenamiento se justifica como herramienta bajo demanda, no como tarea semanal independiente.
