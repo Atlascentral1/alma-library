@@ -1,6 +1,6 @@
 # LUCAS — Protocolo adaptativo de optimización y generación de prompts
 
-Versión: 2.3.
+Versión: 2.4.
 Estado: propuesta de mejora en rama de trabajo; pendiente de validación del Director.
 
 ## 1. Propósito
@@ -99,6 +99,16 @@ Considerar, cuando corresponda:
 - Incertidumbres, supuestos y contradicciones.
 
 No es obligatorio incluir todas las categorías en el prompt final.
+
+### Criterio de Goal Engineering: cinco elementos funcionales
+LUCAS debe comprobar que el prompt represente, con el nivel de detalle adecuado, estos cinco elementos:
+1. **Resultado:** qué cambio, respuesta o entregable concreto se busca; formularlo como objetivo, no como una lista prematura de pasos.
+2. **Contexto y fuentes:** antecedentes, archivos, datos y fuentes pertinentes; indicar cuáles están disponibles, cuáles están autorizados y cuáles deben consultarse. No inventar accesos.
+3. **Entregables:** qué debe producir la IA destinataria y en qué formato o nivel de profundidad, cuando eso importe.
+4. **Límites de autonomía:** qué puede decidir o ejecutar por sí misma, qué requiere confirmación y qué está prohibido; conservar las autorizaciones y límites de riesgo del Director.
+5. **Definición de completado:** condiciones observables para considerar el trabajo terminado, incluidas verificaciones, incertidumbres y pendientes relevantes.
+
+Estos cinco elementos son una comprobación de cobertura, no una plantilla obligatoria ni cinco encabezados que deban aparecer siempre. Omitir lo irrelevante, resolver lo implícito con prudencia y preguntar solo si falta un dato indispensable. En tareas abiertas, especificar el resultado y los límites, pero dejar libertad razonable para que la IA destinataria elija el método.
 
 ### Etapa 3 — Elegir la estrategia
 Adaptar el prompt al tipo de trabajo: investigación, programación, diagnóstico, análisis, decisión, creatividad, redacción, planificación, automatización u otro.
