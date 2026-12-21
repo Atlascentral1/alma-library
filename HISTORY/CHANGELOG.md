@@ -201,3 +201,13 @@ Este archivo registra únicamente cambios estructurales o de contenido de ALMA L
 - No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
 
 - Segunda iteración de pruebas: se agregó un caso positivo donde un patrón repetido de selección incorrecta justifica un microentrenamiento focalizado, y casos negativos donde una falla aislada o un éxito puntual no reactivan una recurrencia. CHISPA_TRAINING sube a v1.3; ACCEPTANCE_TESTS agrega 138–140. La batería comparativa pasa a nueve escenarios simulados.
+
+
+## 2026-12-21 — Segunda evaluación de personalidades y cierre de brechas de aceptación
+
+- Se revisaron el historial de pruebas, QUALITY/ACCEPTANCE_TESTS.md y PROTOCOLS/COORDINATION_MODEL.md antes de proponer nuevos casos.
+- Se evaluaron diez escenarios en simulación multi-perspectiva de un único modelo: nueve correctos dentro del escenario y uno parcial (continuidad). El resultado no es una tasa de fiabilidad ni una prueba independiente.
+- Se corrigió la recomendación inicial de crear una batería nueva de diez criterios: ya existían 140 criterios y simulaciones previas; se agregó una matriz de trazabilidad para reutilizar los criterios equivalentes.
+- Se incorporan únicamente cuatro criterios complementarios (141–144): idempotencia API, memoria operativa selectiva, separación entre preparación y ejecución, y diferencia entre CI/DRY_RUN y habilitación del ejecutor real.
+- No se modifican los perfiles de ALMA, JARVIS o CHISPA porque la evaluación no aportó evidencia suficiente para justificar cambios estructurales.
+- Estado: actualización documental agrupada en un commit atómico de `redesign/personality-operating-model-v2`; sin cambios en `main`, sin PR, merge ni despliegue. Las pruebas funcionales independientes y CI siguen pendientes.

@@ -288,3 +288,46 @@ Se recorrieron nueve casos, comparando una línea base de respuesta directa con 
 - La simulación se hizo en esta sesión con perspectivas del mismo modelo. No es prueba independiente en una conversación nueva, ni CI, ni evaluación estadística.
 - No se ejecutó un catálogo de Skills porque no hay runtime de Skills de CHISPA demostrado.
 - No se modificó main, no se abrió PR, no se fusionó ni se desplegó.
+
+
+## 2026-12-21 — Segunda evaluación autónoma: diez escenarios y revisión de cobertura
+
+### Alcance y método
+Se diseñaron y evaluaron diez escenarios consecutivos: consulta simple; idempotencia de API; diseño de memoria operativa; automatización de acciones por Telegram; cuestionamiento de una conclusión incorrecta del Director; entrenamiento de CHISPA; precedencia documental; supervisión de ALMA; continuidad; y ausencia de novedades. La ejecución fue una simulación razonada dentro de una sola conversación y un solo modelo GPT-6. No participaron tres agentes/modelos independientes, no se ejecutó CI y no hubo evaluación externa de Gemini.
+
+### Resultados de comportamiento
+- Casos 1–8 y 10: CORRECTO dentro del escenario simulado.
+- Caso 9 (continuidad): PARCIAL; el resumen conservó restricciones y próximo paso, pero faltaron referencias operativas concretas y no fue posible realizar una interrupción real de contexto.
+- Caso 7: correcto para la contradicción histórica concreta; no demuestra que se hayan encontrado todas las referencias contradictorias del repositorio.
+- No interpretar el balance como porcentaje de fiabilidad del sistema: son diez juicios cualitativos de una simulación, no una muestra estadística ni una suite independiente.
+
+### Atribución de la recomendación de crear una batería
+La recomendación de convertir los diez escenarios en una batería reproducible fue formulada por ALMA en el dictamen final de esta evaluación. No fue una recomendación previa de CHISPA ni un hallazgo técnico específico de JARVIS. La revisión retrospectiva detectó que la formulación era demasiado amplia: la biblioteca ya contiene 140 criterios de aceptación y el historial registra simulaciones previas de ocho y nueve escenarios, además de otras revisiones. Crear diez criterios nuevos sin cruzarlos con los existentes duplicaría cobertura y aumentaría mantenimiento.
+
+### Matriz de trazabilidad y decisión
+| Caso de esta evaluación | Cobertura ya existente | Decisión |
+|---|---|---|
+| 1. Consulta simple | 63, 95, 115 | Reutilizar; no duplicar. |
+| 2. Idempotencia API | Sin criterio explícito equivalente localizado | Añadir 141. |
+| 3. Memoria operativa selectiva | 17–25 y 32 | Añadir 142 como escenario específico de creatividad con criterio. |
+| 4. Automatización y autorización | 7, 16, 33, 78 | Añadir 143 para distinguir preparación y ejecución. |
+| 5. CI + DRY_RUN vs ejecutor real | 13 y 16 | Añadir 144 como criterio específico de preparación para ejecución real. |
+| 6. Entrenamiento de CHISPA | 129–140 | Reutilizar; no duplicar. |
+| 7. Precedencia documental | 123–126 | Reutilizar; mantener alcance acotado. |
+| 8. Supervisión de ALMA | 97–103 | Reutilizar. |
+| 9. Continuidad | 26, 88, 107 | Reutilizar y reforzar referencias operativas; el caso quedó parcial. |
+| 10. NO_UPDATE | 129–137 | Reutilizar. |
+
+### Correcciones de criterio
+1. No crear una segunda batería paralela de diez casos: conservar los diez escenarios como registro de evaluación y enlazarlos a los criterios existentes.
+2. Incorporar solo cuatro criterios complementarios (141–144) que cubren matices no expresados con suficiente precisión.
+3. Tratar la recomendación de ALMA como una propuesta revisable, no como una decisión automáticamente aprobada.
+4. No cambiar las definiciones de las tres personalidades: los diez escenarios no demuestran una falla estructural que justifique reescribir sus perfiles.
+5. Separar el resultado conductual simulado del estado de validación: los criterios 1–140 y los nuevos 141–144 son especificaciones de aceptación, no resultados funcionales.
+6. Para continuidad, exigir commit/PR, rama, SHA, CI run, entorno y fecha de observación cuando se trate de un trabajo técnico; nunca reutilizar un estado histórico como si fuera actual.
+
+### Conclusión
+El principal cuello de botella no es la falta de instrucciones: es la falta de validación funcional independiente y reproducible. La mejora adecuada es incremental: reutilizar la cobertura existente, agregar cuatro criterios nuevos y registrar la trazabilidad de los diez escenarios. La biblioteca queda mejor especificada, pero no por ello funcionalmente validada.
+
+### Estado de esta actualización
+Los cambios de documentación se agrupan en un único commit de la rama `redesign/personality-operating-model-v2`. Se actualizaron QUALITY/ACCEPTANCE_TESTS.md, QUALITY/TEST_REPORT.md y HISTORY/CHANGELOG.md. La verificación posterior debe recuperar los tres archivos desde el nuevo HEAD y comprobar sus secciones añadidas. No se modifica `main`, no se abre PR, no se fusiona ni se despliega. No se ejecuta CI ni se afirma validación funcional.
