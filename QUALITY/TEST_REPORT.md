@@ -212,7 +212,7 @@ Se diseñaron y recorrieron ocho escenarios basados en consultas y proyectos hab
 ### Resultados
 - **Aprobado en diseño:** consulta sencilla → ALMA sola.
 - **Aprobado en diseño:** ideación abierta → CHISPA como consulta focalizada; ALMA integra.
-- **Hallazgo corregible:** error técnico concreto → JARVIS debe poder intervenir solo. La regla anterior del adaptador «CHISPA primero ante errores no triviales» (ya retirada y sustituida) podía forzar una convocatoria innecesaria. Se reemplazó por selección basada en especialidad y pregunta concreta.
+- **Hallazgo corregible:** error técnico concreto → JARVIS debe poder intervenir solo. La regla anterior «CHISPA primero ante errores no triviales» aparecía tanto en el adaptador como en BASE_PERSONALITY y el perfil ALMA (ya retirada y sustituida en los tres lugares). Podía forzar una convocatoria innecesaria incluso ante fallas técnicas que correspondían directamente a JARVIS. Se corrigieron las tres fuentes para seleccionar por naturaleza del problema y pregunta concreta.
 - **Aprobado en diseño:** problema mixto → colaboración dirigida CHISPA↔JARVIS, sin activar automáticamente el protocolo triple.
 - **Riesgo de ambigüedad reducido:** «si lo considerás necesario, consultá a otras personalidades» delega la selección a ALMA; no equivale a «pasá esto por los tres». Se explicitó la diferencia en activación y adaptador.
 - **Aprobado en diseño:** la solicitud inequívoca del protocolo conserva la secuencia CHISPA → JARVIS → ALMA.
@@ -223,7 +223,8 @@ Se diseñaron y recorrieron ocho escenarios basados en consultas y proyectos hab
 - PROTOCOLS/COORDINATION_MODEL.md: criterios concretos de selección y distinción entre revisión silenciosa y convocatoria.
 - ADAPTERS/CHATGPT.md: despacho corregido y precedencia de instrucciones/versiones.
 - ACTIVATION.md: ejemplos de disparadores explícitos y exclusión de autorizaciones condicionales como activación triple.
-- BASE_PERSONALITY.md: jerarquía documental, vigencia de HEAD, sustitución de reglas y resolución de conflictos.
+- BASE_PERSONALITY.md: jerarquía documental, vigencia de HEAD, sustitución de reglas y resolución de conflictos; también se retiró la regla antigua que enviaba todos los errores primero a CHISPA.
+- PERSONALITIES/ALMA.md: se retiró la misma regla de delegación obligatoria y se sustituyó por selección según naturaleza del error.
 - INDEX.md: referencia a la fuente operativa común y a la regla de vigencia.
 - QUALITY/ACCEPTANCE_TESTS.md: casos 113 y 115–128.
 
