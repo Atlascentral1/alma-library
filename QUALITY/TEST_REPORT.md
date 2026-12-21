@@ -1,8 +1,8 @@
-# Informe de pruebas — Personalidades paralelas y triple análisis
+# Informe acumulado de auditoría y pruebas — Personalidades y coordinación
 
-Fecha: 2026-12-19.
-Rama: feature/parallel-personalities-triple-review-v1.
-Alcance: revisión documental y simulación estructurada de las tres perspectivas dentro de una misma sesión. No se ejecutó CI ni se usaron tres modelos externos independientes.
+Última actualización: 2026-12-21.
+Rama vigente de trabajo: redesign/personality-operating-model-v2.
+Este documento conserva los informes históricos de revisiones anteriores. El estado más reciente figura en la última sección. No se ejecutó CI ni se usaron tres modelos externos independientes en esta revisión.
 
 ## Límite de la prueba
 
@@ -166,3 +166,36 @@ LUCAS v2.3 ahora especifica que la instrucción operativa actual del Director go
 
 ### Dictamen provisional
 La especificación ahora asigna a CHISPA una función permanente de observación del rol coordinador de ALMA y define cómo evitar que esa supervisión se vuelva intrusiva. La eficacia real debe validarse con tareas comparables, incluyendo casos simples donde ALMA debe trabajar sola y casos complejos donde debe delegar y cerrar correctamente.
+
+
+## 2026-12-21 — Auditoría integral del sistema de coordinación y personalidades
+
+### Alcance
+Lectura de INDEX.md, BASE_PERSONALITY.md, ACTIVATION.md, ADAPTERS/CHATGPT.md, PERSONALITY.md, PERSONALITIES/ALMA.md, PERSONALITIES/JARVIS.md, PERSONALITIES/CHISPA.md, PROTOCOLS/TRIPLE_ANALYSIS.md, PROTOCOLS/CHISPA_TRAINING.md, PROTOCOLS/LUCAS.md, PROTOCOLS/README.md, QUALITY/ACCEPTANCE_TESTS.md y README.md en la rama `redesign/personality-operating-model-v2`.
+
+### Hallazgos y correcciones aplicadas
+1. **Ambigüedad entre personalidades paralelas y ALMA coordinadora.** Se precisó que son pares en dignidad y criterio, pero tienen responsabilidades funcionales distintas. ALMA coordina sin superioridad intelectual ni inmunidad a la crítica.
+2. **Supervisión de CHISPA poco operativa.** Se definió una revisión ligera en intervenciones sustantivas y revisión profunda ante señales materiales. Se aclaró que no es monitoreo autónomo en segundo plano y que CHISPA solo observa el contexto disponible.
+3. **Falta de auditoría del sistema completo por JARVIS.** Se amplió su mandato para revisar a ALMA, las hipótesis de CHISPA y la eficiencia de su propia intervención.
+4. **Selección de participantes insuficientemente centralizada.** Se definieron cuatro modos: resolución directa, consulta especializada, colaboración dirigida y triple análisis explícito.
+5. **Riesgo de iteraciones improductivas.** Se fijaron criterios de progreso y cierre: detenerse cuando se resuelven hallazgos, la evidencia permite decidir o dos iteraciones consecutivas no aportan progreso.
+6. **Investigación de ALMA potencialmente sobredimensionada.** Se cambió la formulación de secuencia obligatoria exhaustiva por un estándar proporcional al riesgo, actualidad e incertidumbre.
+7. **Pruebas sin cobertura del sistema integrado.** Se agregaron los casos 94–112 para coordinación, supervisión, auditoría, continuidad, selección y cierre.
+
+### Escenarios revisados en esta sesión
+- **Caso de coordinación compleja — auditoría de la propia biblioteca:** se detectaron contradicciones documentales, se definieron correcciones cruzadas y se actualizó la especificación en la rama. La evidencia disponible confirma escrituras y lecturas posteriores; no demuestra por sí sola que el comportamiento futuro del modelo cumpla cada regla.
+- **Caso de supervisión de ALMA:** se detectó que "continua" podía interpretarse como monitoreo permanente independiente, capacidad que no existe en una sesión de un solo modelo. Se corrigió para significar revisión integrada al flujo observable, sin prometer trabajo en segundo plano.
+- **Caso de proporcionalidad:** se detectó que el estándar de investigación podía forzar un proceso exhaustivo incluso en tareas simples. Se incorporó una regla explícita de profundidad proporcional.
+
+Estos son escenarios de revisión y simulación razonada dentro de una sesión, no pruebas automatizadas ni ejecución de tres agentes independientes.
+
+### Verificación documental
+- Se actualizaron y se recuperaron nuevamente los documentos principales desde la rama para comprobar los cambios.
+- Se añadieron `PROTOCOLS/COORDINATION_MODEL.md` y los casos de aceptación 94–112.
+- Las pruebas 94–112 son criterios definidos; no se ejecutaron como suite automatizada.
+- No se ejecutó CI ni una batería independiente en una conversación nueva.
+- No se obtuvo auditoría externa de Gemini en esta sesión.
+- No se modificó `main`, no se abrió PR, no se fusionó ni se desplegó.
+
+### Dictamen
+La arquitectura documental es más coherente y ahora define responsabilidades, selección proporcional, supervisión limitada al contexto real, auditoría mutua y condiciones de cierre. La validación conductual sigue pendiente: la documentación orienta al modelo, pero no garantiza que el comportamiento se cumpla en todas las conversaciones. Antes de integrar a `main`, corresponde probar los escenarios 94–112 y obtener la revisión externa prevista para cambios materiales.
